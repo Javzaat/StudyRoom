@@ -1,11 +1,17 @@
-class BookingPolicy:
+from abc import ABC, abstractmethod
+
+
+class BookingPolicy(ABC):
+    @abstractmethod
     def validate_duration(self, minutes: int) -> bool:
-        return False
+        raise NotImplementedError
 
 
 class IndividualBookingPolicy(BookingPolicy):
-    pass
+    def validate_duration(self, minutes: int) -> bool:
+        return 30 <= minutes <= 120
 
 
 class GroupBookingPolicy(BookingPolicy):
-    pass
+    def validate_duration(self, minutes: int) -> bool:
+        return 30 <= minutes <= 90
