@@ -18,3 +18,9 @@ node_modules/
 *.synctex.gz
 *.fls
 *.fdb_latexmk
+
+# Local evidence and generated archives
+/evidence/
+/*.zip
+/test-results/
+/playwright-report/

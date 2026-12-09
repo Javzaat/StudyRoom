@@ -1,0 +1,116 @@
+{% extends "base.html" %}
+
+{% block title %}Өрөө хайх — StudyRoom{% endblock %}
+
+{% block content %}
+<div class="page-heading">
+    <div>
+        <h1>Сургалтын өрөө</h1>
+        <p class="muted">Өрөө ашиглах цаг: 08:00–20:00</p>
+    </div>
+    <a href="{{ url_for('booking.my_bookings') }}">
+        Миний захиалга
+    </a>
+</div>
+
+<section class="panel search-panel">
+    <form method="get" class="search-grid">
+        <div>
+            <label for="date">Огноо</label>
+            <input id="date" name="date" type="date"
+                   value="{{ selected_date }}" min="{{ today }}" required>
+        </div>
+
+        <div>
+            <label for="start">Эхлэх цаг</label>
+            <input id="start" name="start" type="time"
+                   value="{{ start }}" min="08:00"
+                   max="20:00" required>
+        </div>
+
+        <div>
+            <label for="end">Дуусах цаг</label>
+            <input id="end" name="end" type="time"
+                   value="{{ end }}" min="08:00"
+                   max="20:00" required>
+        </div>
+
+        <div>
+            <label for="attendees">Хүний тоо</label>
+            <input id="attendees" name="attendees"
+                   type="number" min="1" max="999999"
+                   value="{{ attendees }}" required>
+        </div>
+
+        <button type="submit">Хайх</button>
+    </form>
+</section>
+
+<div class="section-heading">
+    <h2>Өрөөний жагсаалт</h2>
+    <span class="muted">
+        {{ selected_date }} · {{ start }}–{{ end }}
+    </span>
+</div>
+
+<div class="room-grid">
+    {% for room in rooms %}
+    <section class="panel room-card"
+             id="room-{{ room.id }}">
+        <div class="room-heading">
+            <h2>{{ room.name }}</h2>
+
+            {% if room.available %}
+            <span class="status available">Сул</span>
+            {% else %}
+            <span class="status occupied">Захиалгатай</span>
+            {% endif %}
+        </div>
+
+        <p class="muted">{{ room.capacity }} хүний багтаамжтай</p>
+
+        {% if room.available %}
+        <form method="post"
+              action="{{ url_for('booking.book', room_id=room.id) }}">
+            <input type="hidden" name="csrf_token"
+                   value="{{ csrf_token() }}">
+            <input type="hidden" name="date"
+                   value="{{ selected_date }}">
+            <input type="hidden" name="start" value="{{ start }}">
+            <input type="hidden" name="end" value="{{ end }}">
+
+            <label for="kind-{{ room.id }}">Захиалгын төрөл</label>
+            <select id="kind-{{ room.id }}" name="booking_type">
+                <option value="individual"
+                    {% if attendees == 1 %}selected{% endif %}>
+                    Ганцаарчилсан
+                </option>
+                {% if room.capacity >= 2 %}
+                <option value="group"
+                    {% if attendees > 1 %}selected{% endif %}>
+                    Бүлгийн
+                </option>
+                {% endif %}
+            </select>
+
+            <label for="people-{{ room.id }}">Хүний тоо</label>
+            <input id="people-{{ room.id }}" name="attendees"
+                   type="number" value="{{ attendees }}"
+                   min="1" max="{{ room.capacity }}" required>
+
+            <p class="hint">
+                Ганцаарчилсан: 30–120 минут.
+                Бүлгийн: 30–90 минут.
+            </p>
+
+            <button type="submit">Захиалах</button>
+        </form>
+        {% else %}
+        <p>Өөр цаг сонгож захиалах боломжтой.</p>
+        {% endif %}
+    </section>
+    {% else %}
+    <p class="muted">Сонгосон хүний тоонд тохирох идэвхтэй өрөө олдсонгүй.</p>
+    {% endfor %}
+</div>
+{% endblock %}

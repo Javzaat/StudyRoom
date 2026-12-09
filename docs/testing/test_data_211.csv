@@ -1,0 +1,212 @@
+﻿test_id,input_parameters,precondition_fixtures,source_path,source_lines
+UT-001,minutes=29; expected=False,Тусгай fixture шаардахгүй,tests/unit/test_booking_policy.py,20–22
+UT-002,minutes=30; expected=True,Тусгай fixture шаардахгүй,tests/unit/test_booking_policy.py,20–22
+UT-003,minutes=31; expected=True,Тусгай fixture шаардахгүй,tests/unit/test_booking_policy.py,20–22
+UT-004,minutes=119; expected=True,Тусгай fixture шаардахгүй,tests/unit/test_booking_policy.py,20–22
+UT-005,minutes=120; expected=True,Тусгай fixture шаардахгүй,tests/unit/test_booking_policy.py,20–22
+UT-006,minutes=121; expected=False,Тусгай fixture шаардахгүй,tests/unit/test_booking_policy.py,20–22
+UT-007,minutes=29; expected=False,Тусгай fixture шаардахгүй,tests/unit/test_booking_policy.py,36–38
+UT-008,minutes=30; expected=True,Тусгай fixture шаардахгүй,tests/unit/test_booking_policy.py,36–38
+UT-009,minutes=31; expected=True,Тусгай fixture шаардахгүй,tests/unit/test_booking_policy.py,36–38
+UT-010,minutes=89; expected=True,Тусгай fixture шаардахгүй,tests/unit/test_booking_policy.py,36–38
+UT-011,minutes=90; expected=True,Тусгай fixture шаардахгүй,tests/unit/test_booking_policy.py,36–38
+UT-012,minutes=91; expected=False,Тусгай fixture шаардахгүй,tests/unit/test_booking_policy.py,36–38
+UT-035,kind='individual'; start=480; end=510; attendees=1; capacity=4; expected='OK',Тусгай fixture шаардахгүй,tests/unit/test_booking_request.py,103–109
+UT-036,kind='individual'; start=1080; end=1200; attendees=1; capacity=4; expected='OK',Тусгай fixture шаардахгүй,tests/unit/test_booking_request.py,103–109
+UT-037,kind='group'; start=1110; end=1200; attendees=4; capacity=4; expected='OK',Тусгай fixture шаардахгүй,tests/unit/test_booking_request.py,103–109
+UT-038,kind='group'; start=540; end=570; attendees=2; capacity=4; expected='OK',Тусгай fixture шаардахгүй,tests/unit/test_booking_request.py,103–109
+UT-039,kind='individual'; start=479; end=509; attendees=1; capacity=4; expected='INVALID_TIME',Тусгай fixture шаардахгүй,tests/unit/test_booking_request.py,103–109
+UT-040,kind='individual'; start=1171; end=1201; attendees=1; capacity=4; expected='INVALID_TIME',Тусгай fixture шаардахгүй,tests/unit/test_booking_request.py,103–109
+UT-041,kind='individual'; start=600; end=600; attendees=1; capacity=4; expected='INVALID_TIME',Тусгай fixture шаардахгүй,tests/unit/test_booking_request.py,103–109
+UT-042,kind='individual'; start=660; end=600; attendees=1; capacity=4; expected='INVALID_TIME',Тусгай fixture шаардахгүй,tests/unit/test_booking_request.py,103–109
+UT-043,kind='individual'; start='540'; end=600; attendees=1; capacity=4; expected='INVALID_TIME',Тусгай fixture шаардахгүй,tests/unit/test_booking_request.py,103–109
+UT-044,kind='individual'; start=540; end=600.5; attendees=1; capacity=4; expected='INVALID_TIME',Тусгай fixture шаардахгүй,tests/unit/test_booking_request.py,103–109
+UT-045,kind='individual'; start=540; end=569; attendees=1; capacity=4; expected='INVALID_DURATION',Тусгай fixture шаардахгүй,tests/unit/test_booking_request.py,103–109
+UT-046,kind='individual'; start=540; end=661; attendees=1; capacity=4; expected='INVALID_DURATION',Тусгай fixture шаардахгүй,tests/unit/test_booking_request.py,103–109
+UT-047,kind='group'; start=540; end=631; attendees=2; capacity=4; expected='INVALID_DURATION',Тусгай fixture шаардахгүй,tests/unit/test_booking_request.py,103–109
+UT-048,kind='individual'; start=540; end=600; attendees=2; capacity=4; expected='INVALID_ATTENDEES',Тусгай fixture шаардахгүй,tests/unit/test_booking_request.py,103–109
+UT-049,kind='group'; start=540; end=600; attendees=1; capacity=4; expected='INVALID_ATTENDEES',Тусгай fixture шаардахгүй,tests/unit/test_booking_request.py,103–109
+UT-050,kind='group'; start=540; end=600; attendees=5; capacity=4; expected='INVALID_ATTENDEES',Тусгай fixture шаардахгүй,tests/unit/test_booking_request.py,103–109
+UT-051,kind='group'; start=540; end=600; attendees=0; capacity=4; expected='INVALID_ATTENDEES',Тусгай fixture шаардахгүй,tests/unit/test_booking_request.py,103–109
+UT-052,kind='group'; start=540; end=600; attendees=2; capacity=1; expected='INVALID_ATTENDEES',Тусгай fixture шаардахгүй,tests/unit/test_booking_request.py,103–109
+UT-053,kind='group'; start=540; end=600; attendees='2'; capacity=4; expected='INVALID_ATTENDEES',Тусгай fixture шаардахгүй,tests/unit/test_booking_request.py,103–109
+UT-054,kind='group'; start=540; end=600; attendees=2; capacity=True; expected='INVALID_CAPACITY',Тусгай fixture шаардахгүй,tests/unit/test_booking_request.py,103–109
+UT-055,kind='unknown'; start=540; end=600; attendees=1; capacity=4; expected='INVALID_BOOKING_TYPE',Тусгай fixture шаардахгүй,tests/unit/test_booking_request.py,103–109
+UT-056,kind='group'; start=540; end=600; attendees=True; capacity=4; expected='INVALID_ATTENDEES',Тусгай fixture шаардахгүй,tests/unit/test_booking_request.py,103–109
+UT-057,kind='individual'; start=540; end=600; attendees=1; capacity=0; expected='INVALID_CAPACITY',Тусгай fixture шаардахгүй,tests/unit/test_booking_request.py,103–109
+MS-001,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"service, mock_repository",tests/unit/test_booking_service_mock.py,57–70
+MS-002,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"service, mock_repository",tests/unit/test_booking_service_mock.py,73–85
+MS-003,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"service, mock_repository",tests/unit/test_booking_service_mock.py,88–97
+UT-058,status='pending'; action='approve'; expected='approved',Тусгай fixture шаардахгүй,tests/unit/test_booking_state.py,38–43
+UT-059,status='pending'; action='reject'; expected='rejected',Тусгай fixture шаардахгүй,tests/unit/test_booking_state.py,38–43
+UT-060,status='pending'; action='cancel'; expected='cancelled',Тусгай fixture шаардахгүй,tests/unit/test_booking_state.py,38–43
+UT-061,status='pending'; action='complete'; expected=None,Тусгай fixture шаардахгүй,tests/unit/test_booking_state.py,38–43
+UT-062,status='approved'; action='approve'; expected=None,Тусгай fixture шаардахгүй,tests/unit/test_booking_state.py,38–43
+UT-063,status='approved'; action='reject'; expected=None,Тусгай fixture шаардахгүй,tests/unit/test_booking_state.py,38–43
+UT-064,status='approved'; action='cancel'; expected='cancelled',Тусгай fixture шаардахгүй,tests/unit/test_booking_state.py,38–43
+UT-065,status='approved'; action='complete'; expected='completed',Тусгай fixture шаардахгүй,tests/unit/test_booking_state.py,38–43
+UT-066,status='rejected'; action='approve'; expected=None,Тусгай fixture шаардахгүй,tests/unit/test_booking_state.py,38–43
+UT-067,status='rejected'; action='reject'; expected=None,Тусгай fixture шаардахгүй,tests/unit/test_booking_state.py,38–43
+UT-068,status='rejected'; action='cancel'; expected=None,Тусгай fixture шаардахгүй,tests/unit/test_booking_state.py,38–43
+UT-069,status='rejected'; action='complete'; expected=None,Тусгай fixture шаардахгүй,tests/unit/test_booking_state.py,38–43
+UT-070,status='cancelled'; action='approve'; expected=None,Тусгай fixture шаардахгүй,tests/unit/test_booking_state.py,38–43
+UT-071,status='cancelled'; action='reject'; expected=None,Тусгай fixture шаардахгүй,tests/unit/test_booking_state.py,38–43
+UT-072,status='cancelled'; action='cancel'; expected=None,Тусгай fixture шаардахгүй,tests/unit/test_booking_state.py,38–43
+UT-073,status='cancelled'; action='complete'; expected=None,Тусгай fixture шаардахгүй,tests/unit/test_booking_state.py,38–43
+UT-074,status='completed'; action='approve'; expected=None,Тусгай fixture шаардахгүй,tests/unit/test_booking_state.py,38–43
+UT-075,status='completed'; action='reject'; expected=None,Тусгай fixture шаардахгүй,tests/unit/test_booking_state.py,38–43
+UT-076,status='completed'; action='cancel'; expected=None,Тусгай fixture шаардахгүй,tests/unit/test_booking_state.py,38–43
+UT-077,status='completed'; action='complete'; expected=None,Тусгай fixture шаардахгүй,tests/unit/test_booking_state.py,38–43
+UT-078,status='unknown'; action='approve'; expected=None,Тусгай fixture шаардахгүй,tests/unit/test_booking_state.py,38–43
+UT-079,status='pending'; action='unknown'; expected=None,Тусгай fixture шаардахгүй,tests/unit/test_booking_state.py,38–43
+UT-013,policy=IndividualBookingPolicy(); minutes=60.5,Тусгай fixture шаардахгүй,tests/unit/test_booking_validation.py,39–40
+UT-014,policy=IndividualBookingPolicy(); minutes='60',Тусгай fixture шаардахгүй,tests/unit/test_booking_validation.py,39–40
+UT-015,policy=IndividualBookingPolicy(); minutes=None,Тусгай fixture шаардахгүй,tests/unit/test_booking_validation.py,39–40
+UT-016,policy=IndividualBookingPolicy(); minutes=True,Тусгай fixture шаардахгүй,tests/unit/test_booking_validation.py,39–40
+UT-017,policy=GroupBookingPolicy(); minutes=60.5,Тусгай fixture шаардахгүй,tests/unit/test_booking_validation.py,39–40
+UT-018,policy=GroupBookingPolicy(); minutes='60',Тусгай fixture шаардахгүй,tests/unit/test_booking_validation.py,39–40
+UT-019,policy=GroupBookingPolicy(); minutes=None,Тусгай fixture шаардахгүй,tests/unit/test_booking_validation.py,39–40
+UT-020,policy=GroupBookingPolicy(); minutes=True,Тусгай fixture шаардахгүй,tests/unit/test_booking_validation.py,39–40
+UT-021,start=480; end=570; expected=True,Тусгай fixture шаардахгүй,tests/unit/test_booking_validation.py,57–58
+UT-022,start=630; end=720; expected=True,Тусгай fixture шаардахгүй,tests/unit/test_booking_validation.py,57–58
+UT-023,start=570; end=600; expected=True,Тусгай fixture шаардахгүй,tests/unit/test_booking_validation.py,57–58
+UT-024,start=480; end=720; expected=True,Тусгай fixture шаардахгүй,tests/unit/test_booking_validation.py,57–58
+UT-025,start=540; end=660; expected=True,Тусгай fixture шаардахгүй,tests/unit/test_booking_validation.py,57–58
+UT-026,start=480; end=540; expected=False,Тусгай fixture шаардахгүй,tests/unit/test_booking_validation.py,57–58
+UT-027,start=660; end=720; expected=False,Тусгай fixture шаардахгүй,tests/unit/test_booking_validation.py,57–58
+UT-028,start=420; end=480; expected=False,Тусгай fixture шаардахгүй,tests/unit/test_booking_validation.py,57–58
+UT-029,start=720; end=780; expected=False,Тусгай fixture шаардахгүй,tests/unit/test_booking_validation.py,57–58
+UT-030,first_start=540; first_end=540; second_start=600; second_end=660,Тусгай fixture шаардахгүй,tests/unit/test_booking_validation.py,71–80
+UT-031,first_start=660; first_end=540; second_start=600; second_end=720,Тусгай fixture шаардахгүй,tests/unit/test_booking_validation.py,71–80
+UT-032,first_start=-1; first_end=60; second_start=540; second_end=660,Тусгай fixture шаардахгүй,tests/unit/test_booking_validation.py,71–80
+UT-033,first_start=540; first_end=660; second_start=720; second_end=1441,Тусгай fixture шаардахгүй,tests/unit/test_booking_validation.py,71–80
+UT-034,first_start=540.5; first_end=660; second_start=600; second_end=720,Тусгай fixture шаардахгүй,tests/unit/test_booking_validation.py,71–80
+INH-001,policy_class=IndividualBookingPolicy,Тусгай fixture шаардахгүй,tests/unit/test_inheritance.py,25–34
+INH-002,policy_class=GroupBookingPolicy,Тусгай fixture шаардахгүй,tests/unit/test_inheritance.py,25–34
+INH-003,policy_class=IndividualBookingPolicy; expected=True,Тусгай fixture шаардахгүй,tests/unit/test_inheritance.py,50–53
+INH-004,policy_class=GroupBookingPolicy; expected=False,Тусгай fixture шаардахгүй,tests/unit/test_inheritance.py,50–53
+INH-005,policy_class=IndividualBookingPolicy; booking_type='individual'; attendees=1,monkeypatch,tests/unit/test_inheritance.py,69–97
+INH-006,policy_class=GroupBookingPolicy; booking_type='group'; attendees=2,monkeypatch,tests/unit/test_inheritance.py,69–97
+WB-001,value='09:00'; expected=540,Тусгай fixture шаардахгүй,tests/unit/test_whitebox_time.py,13–14
+WB-002,value='9:00'; expected='INVALID_TIME',Тусгай fixture шаардахгүй,tests/unit/test_whitebox_time.py,13–14
+WB-003,value='24:00'; expected='INVALID_TIME',Тусгай fixture шаардахгүй,tests/unit/test_whitebox_time.py,13–14
+WB-004,value='09:60'; expected='INVALID_TIME',Тусгай fixture шаардахгүй,tests/unit/test_whitebox_time.py,13–14
+AD-001,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,tests/component/test_admin.py,110–118
+AD-002,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client",tests/component/test_admin.py,121–134
+AD-003,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client",tests/component/test_admin.py,137–144
+AD-004,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,tests/component/test_admin.py,147–153
+AD-005,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client",tests/component/test_admin.py,156–163
+AD-006,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client",tests/component/test_admin.py,166–173
+AD-007,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client",tests/component/test_admin.py,176–183
+AD-008,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client",tests/component/test_admin.py,186–197
+AD-009,action='approve'; expected='approved',"app, client",tests/component/test_admin.py,207–216
+AD-010,action='reject'; expected='rejected',"app, client",tests/component/test_admin.py,207–216
+AD-011,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client",tests/component/test_admin.py,219–242
+AD-012,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client",tests/component/test_admin.py,245–271
+AD-013,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client",tests/component/test_admin.py,274–283
+AD-014,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,tests/component/test_admin.py,286–289
+AU-001,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client",tests/component/test_auth.py,70–85
+AU-002,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,tests/component/test_auth.py,88–92
+AU-003,changes={'username': 'ab'},"app, client",tests/component/test_auth.py,104–110
+AU-004,changes={'username': 'bad name'},"app, client",tests/component/test_auth.py,104–110
+AU-005,changes={'display_name': ''},"app, client",tests/component/test_auth.py,104–110
+AU-006,changes={'password': 'short'},"app, client",tests/component/test_auth.py,104–110
+AU-007,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,tests/component/test_auth.py,113–128
+AU-008,username='student1'; password='incorrect-password',client,tests/component/test_auth.py,138–146
+AU-009,username='unknown'; password=PASSWORD,client,tests/component/test_auth.py,138–146
+AU-010,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,tests/component/test_auth.py,149–163
+AU-011,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,tests/component/test_auth.py,166–170
+AU-012,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,tests/component/test_auth.py,173–177
+AU-013,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client",tests/component/test_auth.py,180–194
+AU-014,token=None,client,tests/component/test_auth.py,204–216
+AU-015,token='invalid-token',client,tests/component/test_auth.py,204–216
+AU-016,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,tests/component/test_auth.py,219–224
+AU-017,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,app,tests/component/test_auth.py,227–249
+AU-018,length=14; expected=400,"app, client",tests/component/test_auth.py,261–270
+AU-019,length=15; expected=302,"app, client",tests/component/test_auth.py,261–270
+AU-020,length=128; expected=302,"app, client",tests/component/test_auth.py,261–270
+AU-021,length=129; expected=400,"app, client",tests/component/test_auth.py,261–270
+SV-001,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,service,tests/component/test_booking_service.py,80–88
+SV-002,changes={'attendees': 2}; error='INVALID_ATTENDEES',service,tests/component/test_booking_service.py,121–129
+SV-003,changes={'booking_date': '2030-02-30'}; error='INVALID_DATE',service,tests/component/test_booking_service.py,121–129
+SV-004,changes={'booking_date': '2030-01-14'}; error='BOOKING_IN_PAST',service,tests/component/test_booking_service.py,121–129
+SV-005,changes={'room_id': 2}; error='ROOM_UNAVAILABLE',service,tests/component/test_booking_service.py,121–129
+SV-006,changes={'room_id': 999}; error='ROOM_UNAVAILABLE',service,tests/component/test_booking_service.py,121–129
+SV-007,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,service,tests/component/test_booking_service.py,132–146
+SV-008,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,service,tests/component/test_booking_service.py,149–156
+SV-009,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,service,tests/component/test_booking_service.py,159–167
+SV-010,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,service,tests/component/test_booking_service.py,170–174
+SV-011,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,service,tests/component/test_booking_service.py,177–190
+SV-012,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,service,tests/component/test_booking_service.py,193–203
+SV-013,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,service,tests/component/test_booking_service.py,206–222
+SV-014,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,service,tests/component/test_booking_service.py,225–232
+SV-015,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,database_path,tests/component/test_booking_service.py,235–273
+SV-016,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,service,tests/component/test_booking_service.py,276–280
+SV-017,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,service,tests/component/test_booking_service.py,283–287
+SV-018,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,service,tests/component/test_booking_service.py,290–304
+WEB-001,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,tests/component/test_booking_web.py,109–122
+WEB-002,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,tests/component/test_booking_web.py,125–146
+WEB-003,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client",tests/component/test_booking_web.py,149–162
+WEB-004,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client",tests/component/test_booking_web.py,165–176
+WEB-005,changes={'start': '25:00'},"app, client",tests/component/test_booking_web.py,197–201
+WEB-006,"changes={'booking_type': 'group', 'attendees': '5'}","app, client",tests/component/test_booking_web.py,197–201
+WEB-007,changes={'date': '2030-02-30'},"app, client",tests/component/test_booking_web.py,197–201
+WEB-008,changes={'booking_type': 'unknown'},"app, client",tests/component/test_booking_web.py,197–201
+WEB-009,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client",tests/component/test_booking_web.py,204–224
+WEB-010,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,tests/component/test_booking_web.py,227–235
+WEB-011,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client",tests/component/test_booking_web.py,238–256
+WEB-012,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client",tests/component/test_booking_web.py,259–274
+WEB-013,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,tests/component/test_booking_web.py,277–281
+WEB-014,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client",tests/component/test_booking_web.py,284–289
+WEB-015,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,tests/component/test_booking_web.py,292–312
+WEB-016,attendees='0',client,tests/component/test_booking_web.py,323–331
+WEB-017,attendees='abc',client,tests/component/test_booking_web.py,323–331
+WEB-018,attendees='1000000',client,tests/component/test_booking_web.py,323–331
+WEB-019,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client",tests/component/test_booking_web.py,334–363
+DT-001,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client",tests/component/test_booking_web.py,366–380
+DT-002,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client",tests/component/test_booking_web.py,383–393
+DT-003,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client",tests/component/test_booking_web.py,396–409
+DT-004,action='approve'; previous_status='approved'; expected_http=409; expected_count=1,"app, client",tests/component/test_booking_web.py,425–473
+DT-005,action='reject'; previous_status='rejected'; expected_http=303; expected_count=2,"app, client",tests/component/test_booking_web.py,425–473
+CON-001,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,app,tests/component/test_booking_web.py,477–510
+DB-001,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"db, db_path",tests/component/test_database.py,73–89
+DB-002,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"db, db_path",tests/component/test_database.py,92–103
+DB-003,"sql='\n            INSERT INTO users\n                (username, display_name, password_hash)\n            VALUES (?, ?, ?)\n            '; params=('STUDENT1', 'Duplicate', 'test-only'); error='UNIQUE constraint failed'",db,tests/component/test_database.py,186–188
+DB-004,"sql='INSERT INTO rooms (name, capacity) VALUES (?, ?)'; params=('Invalid room', 0); error='CHECK constraint failed'",db,tests/component/test_database.py,186–188
+DB-005,"sql='UPDATE users SET role = ? WHERE id = 1'; params=('unknown',); error='CHECK constraint failed'",db,tests/component/test_database.py,186–188
+DB-006,"sql='\n            INSERT INTO bookings (\n                user_id, room_id, booking_date,\n                start_minute, end_minute,\n                booking_type, attendees\n            )\n            VALUES (?, ?, ?, ?, ?, ?, ?)\n            '; params=(999, 1, '2030-01-15', 540, 600, 'individual', 1); error='FOREIGN KEY constraint failed'",db,tests/component/test_database.py,186–188
+DB-007,"sql='\n            INSERT INTO bookings (\n                user_id, room_id, booking_date,\n                start_minute, end_minute,\n                booking_type, attendees\n            )\n            VALUES (?, ?, ?, ?, ?, ?, ?)\n            '; params=(1, 999, '2030-01-15', 540, 600, 'individual', 1); error='FOREIGN KEY constraint failed'",db,tests/component/test_database.py,186–188
+DB-008,"sql='\n            INSERT INTO bookings (\n                user_id, room_id, booking_date,\n                start_minute, end_minute,\n                booking_type, attendees\n            )\n            VALUES (?, ?, ?, ?, ?, ?, ?)\n            '; params=(1, 1, '2030-01-15', 600, 540, 'individual', 1); error='CHECK constraint failed'",db,tests/component/test_database.py,186–188
+DB-009,"sql='\n            INSERT INTO bookings (\n                user_id, room_id, booking_date,\n                start_minute, end_minute,\n                booking_type, attendees, status\n            )\n            VALUES (?, ?, ?, ?, ?, ?, ?, ?)\n            '; params=(1, 1, '2030-01-15', 540, 600, 'individual', 1, 'unknown'); error='CHECK constraint failed'",db,tests/component/test_database.py,186–188
+DB-010,status='pending'; conflict=True,db,tests/component/test_database.py,201–220
+DB-011,status='approved'; conflict=True,db,tests/component/test_database.py,201–220
+DB-012,status='rejected'; conflict=False,db,tests/component/test_database.py,201–220
+DB-013,status='cancelled'; conflict=False,db,tests/component/test_database.py,201–220
+DB-014,status='completed'; conflict=False,db,tests/component/test_database.py,201–220
+DB-015,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,db,tests/component/test_database.py,223–229
+DB-016,room_id=2; booking_date='2030-01-15',db,tests/component/test_database.py,239–251
+DB-017,room_id=1; booking_date='2030-01-16',db,tests/component/test_database.py,239–251
+DB-018,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,db,tests/component/test_database.py,254–277
+DB-019,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,db,tests/component/test_database.py,280–293
+HEALTH-001,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,app,tests/component/test_health.py,19–24
+HEALTH-002,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, tmp_path",tests/component/test_health.py,27–37
+HEALTH-003,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, tmp_path",tests/component/test_health.py,40–53
+SEC-001,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"security_app, security_client",tests/component/test_security.py,77–98
+SEC-002,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"security_app, security_client",tests/component/test_security.py,101–130
+SEC-003,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"security_app, security_client",tests/component/test_security.py,133–152
+SEC-004,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,security_app,tests/component/test_security.py,155–178
+SEC-005,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,security_client,tests/component/test_security.py,181–200
+SEC-006,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,security_app,tests/component/test_security.py,203–236
+SEC-007,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,security_client,tests/component/test_security.py,239–254
+SYS-01,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"live_site, new_context",tests/system/test_studyroom_system.py,139–173
+SYS-02,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"live_site, new_context",tests/system/test_studyroom_system.py,176–194
+SYS-03,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"live_site, new_context",tests/system/test_studyroom_system.py,197–225
+SYS-04,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"live_site, new_context",tests/system/test_studyroom_system.py,228–242
+SYS-05,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"live_site, new_context",tests/system/test_studyroom_system.py,245–267
+SYS-06,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"live_site, new_context",tests/system/test_studyroom_system.py,270–278
+SYS-07,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"live_site, new_context",tests/system/test_studyroom_system.py,281–288
+SYS-08,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"live_site, new_context",tests/system/test_studyroom_system.py,291–305
+SYS-09,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"live_site, new_context",tests/system/test_studyroom_system.py,308–331
+SYS-10,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"live_site, new_context",tests/system/test_studyroom_system.py,334–346
+UI-01,width=360; height=800,"live_site, new_context",tests/system/test_studyroom_system.py,354–427
+UI-02,width=1440; height=900,"live_site, new_context",tests/system/test_studyroom_system.py,354–427

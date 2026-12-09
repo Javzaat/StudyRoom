@@ -1,0 +1,2331 @@
+﻿test_id,level,requirement_ids,objective,input_parameters,precondition_fixtures,procedure_source,expected_checks,postcondition,actual_result,duration_s,source_path,source_lines,evidence_path
+UT-001,unit,FR-07,individual duration,minutes=29; expected=False,Тусгай fixture шаардахгүй,"def test_individual_duration(minutes, expected):
+    policy = IndividualBookingPolicy()
+    assert policy.validate_duration(minutes) == expected",policy.validate_duration(minutes) == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.001,tests/unit/test_booking_policy.py,20–22,evidence/final_acceptance/regression.xml
+UT-002,unit,FR-07,individual duration,minutes=30; expected=True,Тусгай fixture шаардахгүй,"def test_individual_duration(minutes, expected):
+    policy = IndividualBookingPolicy()
+    assert policy.validate_duration(minutes) == expected",policy.validate_duration(minutes) == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_policy.py,20–22,evidence/final_acceptance/regression.xml
+UT-003,unit,FR-07,individual duration,minutes=31; expected=True,Тусгай fixture шаардахгүй,"def test_individual_duration(minutes, expected):
+    policy = IndividualBookingPolicy()
+    assert policy.validate_duration(minutes) == expected",policy.validate_duration(minutes) == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_policy.py,20–22,evidence/final_acceptance/regression.xml
+UT-004,unit,FR-07,individual duration,minutes=119; expected=True,Тусгай fixture шаардахгүй,"def test_individual_duration(minutes, expected):
+    policy = IndividualBookingPolicy()
+    assert policy.validate_duration(minutes) == expected",policy.validate_duration(minutes) == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_policy.py,20–22,evidence/final_acceptance/regression.xml
+UT-005,unit,FR-07,individual duration,minutes=120; expected=True,Тусгай fixture шаардахгүй,"def test_individual_duration(minutes, expected):
+    policy = IndividualBookingPolicy()
+    assert policy.validate_duration(minutes) == expected",policy.validate_duration(minutes) == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_policy.py,20–22,evidence/final_acceptance/regression.xml
+UT-006,unit,FR-07,individual duration,minutes=121; expected=False,Тусгай fixture шаардахгүй,"def test_individual_duration(minutes, expected):
+    policy = IndividualBookingPolicy()
+    assert policy.validate_duration(minutes) == expected",policy.validate_duration(minutes) == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_policy.py,20–22,evidence/final_acceptance/regression.xml
+UT-007,unit,FR-07,group duration,minutes=29; expected=False,Тусгай fixture шаардахгүй,"def test_group_duration(minutes, expected):
+    policy = GroupBookingPolicy()
+    assert policy.validate_duration(minutes) == expected",policy.validate_duration(minutes) == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_policy.py,36–38,evidence/final_acceptance/regression.xml
+UT-008,unit,FR-07,group duration,minutes=30; expected=True,Тусгай fixture шаардахгүй,"def test_group_duration(minutes, expected):
+    policy = GroupBookingPolicy()
+    assert policy.validate_duration(minutes) == expected",policy.validate_duration(minutes) == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_policy.py,36–38,evidence/final_acceptance/regression.xml
+UT-009,unit,FR-07,group duration,minutes=31; expected=True,Тусгай fixture шаардахгүй,"def test_group_duration(minutes, expected):
+    policy = GroupBookingPolicy()
+    assert policy.validate_duration(minutes) == expected",policy.validate_duration(minutes) == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_policy.py,36–38,evidence/final_acceptance/regression.xml
+UT-010,unit,FR-07,group duration,minutes=89; expected=True,Тусгай fixture шаардахгүй,"def test_group_duration(minutes, expected):
+    policy = GroupBookingPolicy()
+    assert policy.validate_duration(minutes) == expected",policy.validate_duration(minutes) == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_policy.py,36–38,evidence/final_acceptance/regression.xml
+UT-011,unit,FR-07,group duration,minutes=90; expected=True,Тусгай fixture шаардахгүй,"def test_group_duration(minutes, expected):
+    policy = GroupBookingPolicy()
+    assert policy.validate_duration(minutes) == expected",policy.validate_duration(minutes) == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_policy.py,36–38,evidence/final_acceptance/regression.xml
+UT-012,unit,FR-07,group duration,minutes=91; expected=False,Тусгай fixture шаардахгүй,"def test_group_duration(minutes, expected):
+    policy = GroupBookingPolicy()
+    assert policy.validate_duration(minutes) == expected",policy.validate_duration(minutes) == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_policy.py,36–38,evidence/final_acceptance/regression.xml
+UT-035,unit,FR-07,booking request,kind='individual'; start=480; end=510; attendees=1; capacity=4; expected='OK',Тусгай fixture шаардахгүй,"def test_booking_request(
+    kind, start, end, attendees, capacity, expected
+):
+    result = validate_booking_request(
+        kind, start, end, attendees, capacity
+    )
+    assert result == expected",result == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_request.py,103–109,evidence/final_acceptance/regression.xml
+UT-036,unit,FR-07,booking request,kind='individual'; start=1080; end=1200; attendees=1; capacity=4; expected='OK',Тусгай fixture шаардахгүй,"def test_booking_request(
+    kind, start, end, attendees, capacity, expected
+):
+    result = validate_booking_request(
+        kind, start, end, attendees, capacity
+    )
+    assert result == expected",result == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_request.py,103–109,evidence/final_acceptance/regression.xml
+UT-037,unit,FR-07; FR-08,booking request,kind='group'; start=1110; end=1200; attendees=4; capacity=4; expected='OK',Тусгай fixture шаардахгүй,"def test_booking_request(
+    kind, start, end, attendees, capacity, expected
+):
+    result = validate_booking_request(
+        kind, start, end, attendees, capacity
+    )
+    assert result == expected",result == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_request.py,103–109,evidence/final_acceptance/regression.xml
+UT-038,unit,FR-07; FR-08,booking request,kind='group'; start=540; end=570; attendees=2; capacity=4; expected='OK',Тусгай fixture шаардахгүй,"def test_booking_request(
+    kind, start, end, attendees, capacity, expected
+):
+    result = validate_booking_request(
+        kind, start, end, attendees, capacity
+    )
+    assert result == expected",result == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_request.py,103–109,evidence/final_acceptance/regression.xml
+UT-039,unit,FR-07,booking request,kind='individual'; start=479; end=509; attendees=1; capacity=4; expected='INVALID_TIME',Тусгай fixture шаардахгүй,"def test_booking_request(
+    kind, start, end, attendees, capacity, expected
+):
+    result = validate_booking_request(
+        kind, start, end, attendees, capacity
+    )
+    assert result == expected",result == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_request.py,103–109,evidence/final_acceptance/regression.xml
+UT-040,unit,FR-07,booking request,kind='individual'; start=1171; end=1201; attendees=1; capacity=4; expected='INVALID_TIME',Тусгай fixture шаардахгүй,"def test_booking_request(
+    kind, start, end, attendees, capacity, expected
+):
+    result = validate_booking_request(
+        kind, start, end, attendees, capacity
+    )
+    assert result == expected",result == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_request.py,103–109,evidence/final_acceptance/regression.xml
+UT-041,unit,FR-07,booking request,kind='individual'; start=600; end=600; attendees=1; capacity=4; expected='INVALID_TIME',Тусгай fixture шаардахгүй,"def test_booking_request(
+    kind, start, end, attendees, capacity, expected
+):
+    result = validate_booking_request(
+        kind, start, end, attendees, capacity
+    )
+    assert result == expected",result == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_request.py,103–109,evidence/final_acceptance/regression.xml
+UT-042,unit,FR-07,booking request,kind='individual'; start=660; end=600; attendees=1; capacity=4; expected='INVALID_TIME',Тусгай fixture шаардахгүй,"def test_booking_request(
+    kind, start, end, attendees, capacity, expected
+):
+    result = validate_booking_request(
+        kind, start, end, attendees, capacity
+    )
+    assert result == expected",result == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_request.py,103–109,evidence/final_acceptance/regression.xml
+UT-043,unit,FR-07,booking request,kind='individual'; start='540'; end=600; attendees=1; capacity=4; expected='INVALID_TIME',Тусгай fixture шаардахгүй,"def test_booking_request(
+    kind, start, end, attendees, capacity, expected
+):
+    result = validate_booking_request(
+        kind, start, end, attendees, capacity
+    )
+    assert result == expected",result == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_request.py,103–109,evidence/final_acceptance/regression.xml
+UT-044,unit,FR-07,booking request,kind='individual'; start=540; end=600.5; attendees=1; capacity=4; expected='INVALID_TIME',Тусгай fixture шаардахгүй,"def test_booking_request(
+    kind, start, end, attendees, capacity, expected
+):
+    result = validate_booking_request(
+        kind, start, end, attendees, capacity
+    )
+    assert result == expected",result == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_request.py,103–109,evidence/final_acceptance/regression.xml
+UT-045,unit,FR-07,booking request,kind='individual'; start=540; end=569; attendees=1; capacity=4; expected='INVALID_DURATION',Тусгай fixture шаардахгүй,"def test_booking_request(
+    kind, start, end, attendees, capacity, expected
+):
+    result = validate_booking_request(
+        kind, start, end, attendees, capacity
+    )
+    assert result == expected",result == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_request.py,103–109,evidence/final_acceptance/regression.xml
+UT-046,unit,FR-07,booking request,kind='individual'; start=540; end=661; attendees=1; capacity=4; expected='INVALID_DURATION',Тусгай fixture шаардахгүй,"def test_booking_request(
+    kind, start, end, attendees, capacity, expected
+):
+    result = validate_booking_request(
+        kind, start, end, attendees, capacity
+    )
+    assert result == expected",result == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_request.py,103–109,evidence/final_acceptance/regression.xml
+UT-047,unit,FR-07,booking request,kind='group'; start=540; end=631; attendees=2; capacity=4; expected='INVALID_DURATION',Тусгай fixture шаардахгүй,"def test_booking_request(
+    kind, start, end, attendees, capacity, expected
+):
+    result = validate_booking_request(
+        kind, start, end, attendees, capacity
+    )
+    assert result == expected",result == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_request.py,103–109,evidence/final_acceptance/regression.xml
+UT-048,unit,FR-08,booking request,kind='individual'; start=540; end=600; attendees=2; capacity=4; expected='INVALID_ATTENDEES',Тусгай fixture шаардахгүй,"def test_booking_request(
+    kind, start, end, attendees, capacity, expected
+):
+    result = validate_booking_request(
+        kind, start, end, attendees, capacity
+    )
+    assert result == expected",result == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_request.py,103–109,evidence/final_acceptance/regression.xml
+UT-049,unit,FR-08,booking request,kind='group'; start=540; end=600; attendees=1; capacity=4; expected='INVALID_ATTENDEES',Тусгай fixture шаардахгүй,"def test_booking_request(
+    kind, start, end, attendees, capacity, expected
+):
+    result = validate_booking_request(
+        kind, start, end, attendees, capacity
+    )
+    assert result == expected",result == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_request.py,103–109,evidence/final_acceptance/regression.xml
+UT-050,unit,FR-08,booking request,kind='group'; start=540; end=600; attendees=5; capacity=4; expected='INVALID_ATTENDEES',Тусгай fixture шаардахгүй,"def test_booking_request(
+    kind, start, end, attendees, capacity, expected
+):
+    result = validate_booking_request(
+        kind, start, end, attendees, capacity
+    )
+    assert result == expected",result == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_request.py,103–109,evidence/final_acceptance/regression.xml
+UT-051,unit,FR-08,booking request,kind='group'; start=540; end=600; attendees=0; capacity=4; expected='INVALID_ATTENDEES',Тусгай fixture шаардахгүй,"def test_booking_request(
+    kind, start, end, attendees, capacity, expected
+):
+    result = validate_booking_request(
+        kind, start, end, attendees, capacity
+    )
+    assert result == expected",result == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_request.py,103–109,evidence/final_acceptance/regression.xml
+UT-052,unit,FR-08,booking request,kind='group'; start=540; end=600; attendees=2; capacity=1; expected='INVALID_ATTENDEES',Тусгай fixture шаардахгүй,"def test_booking_request(
+    kind, start, end, attendees, capacity, expected
+):
+    result = validate_booking_request(
+        kind, start, end, attendees, capacity
+    )
+    assert result == expected",result == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_request.py,103–109,evidence/final_acceptance/regression.xml
+UT-053,unit,FR-08,booking request,kind='group'; start=540; end=600; attendees='2'; capacity=4; expected='INVALID_ATTENDEES',Тусгай fixture шаардахгүй,"def test_booking_request(
+    kind, start, end, attendees, capacity, expected
+):
+    result = validate_booking_request(
+        kind, start, end, attendees, capacity
+    )
+    assert result == expected",result == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_request.py,103–109,evidence/final_acceptance/regression.xml
+UT-054,unit,FR-08,booking request,kind='group'; start=540; end=600; attendees=2; capacity=True; expected='INVALID_CAPACITY',Тусгай fixture шаардахгүй,"def test_booking_request(
+    kind, start, end, attendees, capacity, expected
+):
+    result = validate_booking_request(
+        kind, start, end, attendees, capacity
+    )
+    assert result == expected",result == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_request.py,103–109,evidence/final_acceptance/regression.xml
+UT-055,unit,FR-08,booking request,kind='unknown'; start=540; end=600; attendees=1; capacity=4; expected='INVALID_BOOKING_TYPE',Тусгай fixture шаардахгүй,"def test_booking_request(
+    kind, start, end, attendees, capacity, expected
+):
+    result = validate_booking_request(
+        kind, start, end, attendees, capacity
+    )
+    assert result == expected",result == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_request.py,103–109,evidence/final_acceptance/regression.xml
+UT-056,unit,FR-08,booking request,kind='group'; start=540; end=600; attendees=True; capacity=4; expected='INVALID_ATTENDEES',Тусгай fixture шаардахгүй,"def test_booking_request(
+    kind, start, end, attendees, capacity, expected
+):
+    result = validate_booking_request(
+        kind, start, end, attendees, capacity
+    )
+    assert result == expected",result == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_request.py,103–109,evidence/final_acceptance/regression.xml
+UT-057,unit,FR-08,booking request,kind='individual'; start=540; end=600; attendees=1; capacity=0; expected='INVALID_CAPACITY',Тусгай fixture шаардахгүй,"def test_booking_request(
+    kind, start, end, attendees, capacity, expected
+):
+    result = validate_booking_request(
+        kind, start, end, attendees, capacity
+    )
+    assert result == expected",result == expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_request.py,103–109,evidence/final_acceptance/regression.xml
+MS-001,unit,FR-06,successful booking,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"service, mock_repository","def test_MS_001_successful_booking(
+    service, mock_repository
+):
+    assert request_booking(service) == 101
+
+    mock_repository.insert_booking.assert_called_once_with(
+        user_id=1,
+        room_id=1,
+        booking_date=""2030-01-15"",
+        start=540,
+        end=600,
+        booking_type=""individual"",
+        attendees=1,
+    )",request_booking(service) == 101,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.004,tests/unit/test_booking_service_mock.py,57–70,evidence/final_acceptance/regression.xml
+MS-002,unit,FR-09,conflict prevents insert,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"service, mock_repository","def test_MS_002_conflict_prevents_insert(
+    service, mock_repository
+):
+    mock_repository.active_intervals.return_value = [
+        {""start_minute"": 570, ""end_minute"": 630}
+    ]
+
+    with pytest.raises(
+        BookingError, match=""BOOKING_CONFLICT""
+    ):
+        request_booking(service)
+
+    mock_repository.insert_booking.assert_not_called()","pytest.raises(BookingError, match='BOOKING_CONFLICT')",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.004,tests/unit/test_booking_service_mock.py,73–85,evidence/final_acceptance/regression.xml
+MS-003,unit,FR-08,invalid request prevents insert,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"service, mock_repository","def test_MS_003_invalid_request_prevents_insert(
+    service, mock_repository
+):
+    with pytest.raises(
+        BookingError, match=""INVALID_ATTENDEES""
+    ):
+        request_booking(service, attendees=2)
+
+    mock_repository.active_intervals.assert_not_called()
+    mock_repository.insert_booking.assert_not_called()","pytest.raises(BookingError, match='INVALID_ATTENDEES')",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.004,tests/unit/test_booking_service_mock.py,88–97,evidence/final_acceptance/regression.xml
+UT-058,unit,FR-14,booking state transition,status='pending'; action='approve'; expected='approved',Тусгай fixture шаардахгүй,"def test_booking_state_transition(status, action, expected):
+    if expected is None:
+        with pytest.raises(ValueError, match=""INVALID_TRANSITION""):
+            transition_booking(status, action)
+    else:
+        assert transition_booking(status, action) == expected","transition_booking(status, action) == expected; pytest.raises(ValueError, match='INVALID_TRANSITION')",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_state.py,38–43,evidence/final_acceptance/regression.xml
+UT-059,unit,FR-14,booking state transition,status='pending'; action='reject'; expected='rejected',Тусгай fixture шаардахгүй,"def test_booking_state_transition(status, action, expected):
+    if expected is None:
+        with pytest.raises(ValueError, match=""INVALID_TRANSITION""):
+            transition_booking(status, action)
+    else:
+        assert transition_booking(status, action) == expected","transition_booking(status, action) == expected; pytest.raises(ValueError, match='INVALID_TRANSITION')",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_state.py,38–43,evidence/final_acceptance/regression.xml
+UT-060,unit,FR-11,booking state transition,status='pending'; action='cancel'; expected='cancelled',Тусгай fixture шаардахгүй,"def test_booking_state_transition(status, action, expected):
+    if expected is None:
+        with pytest.raises(ValueError, match=""INVALID_TRANSITION""):
+            transition_booking(status, action)
+    else:
+        assert transition_booking(status, action) == expected","transition_booking(status, action) == expected; pytest.raises(ValueError, match='INVALID_TRANSITION')",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_state.py,38–43,evidence/final_acceptance/regression.xml
+UT-061,unit,FR-15,booking state transition,status='pending'; action='complete'; expected=None,Тусгай fixture шаардахгүй,"def test_booking_state_transition(status, action, expected):
+    if expected is None:
+        with pytest.raises(ValueError, match=""INVALID_TRANSITION""):
+            transition_booking(status, action)
+    else:
+        assert transition_booking(status, action) == expected","transition_booking(status, action) == expected; pytest.raises(ValueError, match='INVALID_TRANSITION')",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_state.py,38–43,evidence/final_acceptance/regression.xml
+UT-062,unit,FR-14,booking state transition,status='approved'; action='approve'; expected=None,Тусгай fixture шаардахгүй,"def test_booking_state_transition(status, action, expected):
+    if expected is None:
+        with pytest.raises(ValueError, match=""INVALID_TRANSITION""):
+            transition_booking(status, action)
+    else:
+        assert transition_booking(status, action) == expected","transition_booking(status, action) == expected; pytest.raises(ValueError, match='INVALID_TRANSITION')",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_state.py,38–43,evidence/final_acceptance/regression.xml
+UT-063,unit,FR-14,booking state transition,status='approved'; action='reject'; expected=None,Тусгай fixture шаардахгүй,"def test_booking_state_transition(status, action, expected):
+    if expected is None:
+        with pytest.raises(ValueError, match=""INVALID_TRANSITION""):
+            transition_booking(status, action)
+    else:
+        assert transition_booking(status, action) == expected","transition_booking(status, action) == expected; pytest.raises(ValueError, match='INVALID_TRANSITION')",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_state.py,38–43,evidence/final_acceptance/regression.xml
+UT-064,unit,FR-11,booking state transition,status='approved'; action='cancel'; expected='cancelled',Тусгай fixture шаардахгүй,"def test_booking_state_transition(status, action, expected):
+    if expected is None:
+        with pytest.raises(ValueError, match=""INVALID_TRANSITION""):
+            transition_booking(status, action)
+    else:
+        assert transition_booking(status, action) == expected","transition_booking(status, action) == expected; pytest.raises(ValueError, match='INVALID_TRANSITION')",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_state.py,38–43,evidence/final_acceptance/regression.xml
+UT-065,unit,FR-15,booking state transition,status='approved'; action='complete'; expected='completed',Тусгай fixture шаардахгүй,"def test_booking_state_transition(status, action, expected):
+    if expected is None:
+        with pytest.raises(ValueError, match=""INVALID_TRANSITION""):
+            transition_booking(status, action)
+    else:
+        assert transition_booking(status, action) == expected","transition_booking(status, action) == expected; pytest.raises(ValueError, match='INVALID_TRANSITION')",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_state.py,38–43,evidence/final_acceptance/regression.xml
+UT-066,unit,FR-14,booking state transition,status='rejected'; action='approve'; expected=None,Тусгай fixture шаардахгүй,"def test_booking_state_transition(status, action, expected):
+    if expected is None:
+        with pytest.raises(ValueError, match=""INVALID_TRANSITION""):
+            transition_booking(status, action)
+    else:
+        assert transition_booking(status, action) == expected","transition_booking(status, action) == expected; pytest.raises(ValueError, match='INVALID_TRANSITION')",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_state.py,38–43,evidence/final_acceptance/regression.xml
+UT-067,unit,FR-14,booking state transition,status='rejected'; action='reject'; expected=None,Тусгай fixture шаардахгүй,"def test_booking_state_transition(status, action, expected):
+    if expected is None:
+        with pytest.raises(ValueError, match=""INVALID_TRANSITION""):
+            transition_booking(status, action)
+    else:
+        assert transition_booking(status, action) == expected","transition_booking(status, action) == expected; pytest.raises(ValueError, match='INVALID_TRANSITION')",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_state.py,38–43,evidence/final_acceptance/regression.xml
+UT-068,unit,FR-11,booking state transition,status='rejected'; action='cancel'; expected=None,Тусгай fixture шаардахгүй,"def test_booking_state_transition(status, action, expected):
+    if expected is None:
+        with pytest.raises(ValueError, match=""INVALID_TRANSITION""):
+            transition_booking(status, action)
+    else:
+        assert transition_booking(status, action) == expected","transition_booking(status, action) == expected; pytest.raises(ValueError, match='INVALID_TRANSITION')",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_state.py,38–43,evidence/final_acceptance/regression.xml
+UT-069,unit,FR-15,booking state transition,status='rejected'; action='complete'; expected=None,Тусгай fixture шаардахгүй,"def test_booking_state_transition(status, action, expected):
+    if expected is None:
+        with pytest.raises(ValueError, match=""INVALID_TRANSITION""):
+            transition_booking(status, action)
+    else:
+        assert transition_booking(status, action) == expected","transition_booking(status, action) == expected; pytest.raises(ValueError, match='INVALID_TRANSITION')",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_state.py,38–43,evidence/final_acceptance/regression.xml
+UT-070,unit,FR-14,booking state transition,status='cancelled'; action='approve'; expected=None,Тусгай fixture шаардахгүй,"def test_booking_state_transition(status, action, expected):
+    if expected is None:
+        with pytest.raises(ValueError, match=""INVALID_TRANSITION""):
+            transition_booking(status, action)
+    else:
+        assert transition_booking(status, action) == expected","transition_booking(status, action) == expected; pytest.raises(ValueError, match='INVALID_TRANSITION')",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_state.py,38–43,evidence/final_acceptance/regression.xml
+UT-071,unit,FR-14,booking state transition,status='cancelled'; action='reject'; expected=None,Тусгай fixture шаардахгүй,"def test_booking_state_transition(status, action, expected):
+    if expected is None:
+        with pytest.raises(ValueError, match=""INVALID_TRANSITION""):
+            transition_booking(status, action)
+    else:
+        assert transition_booking(status, action) == expected","transition_booking(status, action) == expected; pytest.raises(ValueError, match='INVALID_TRANSITION')",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_state.py,38–43,evidence/final_acceptance/regression.xml
+UT-072,unit,FR-11,booking state transition,status='cancelled'; action='cancel'; expected=None,Тусгай fixture шаардахгүй,"def test_booking_state_transition(status, action, expected):
+    if expected is None:
+        with pytest.raises(ValueError, match=""INVALID_TRANSITION""):
+            transition_booking(status, action)
+    else:
+        assert transition_booking(status, action) == expected","transition_booking(status, action) == expected; pytest.raises(ValueError, match='INVALID_TRANSITION')",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_state.py,38–43,evidence/final_acceptance/regression.xml
+UT-073,unit,FR-15,booking state transition,status='cancelled'; action='complete'; expected=None,Тусгай fixture шаардахгүй,"def test_booking_state_transition(status, action, expected):
+    if expected is None:
+        with pytest.raises(ValueError, match=""INVALID_TRANSITION""):
+            transition_booking(status, action)
+    else:
+        assert transition_booking(status, action) == expected","transition_booking(status, action) == expected; pytest.raises(ValueError, match='INVALID_TRANSITION')",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_state.py,38–43,evidence/final_acceptance/regression.xml
+UT-074,unit,FR-14,booking state transition,status='completed'; action='approve'; expected=None,Тусгай fixture шаардахгүй,"def test_booking_state_transition(status, action, expected):
+    if expected is None:
+        with pytest.raises(ValueError, match=""INVALID_TRANSITION""):
+            transition_booking(status, action)
+    else:
+        assert transition_booking(status, action) == expected","transition_booking(status, action) == expected; pytest.raises(ValueError, match='INVALID_TRANSITION')",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_state.py,38–43,evidence/final_acceptance/regression.xml
+UT-075,unit,FR-14,booking state transition,status='completed'; action='reject'; expected=None,Тусгай fixture шаардахгүй,"def test_booking_state_transition(status, action, expected):
+    if expected is None:
+        with pytest.raises(ValueError, match=""INVALID_TRANSITION""):
+            transition_booking(status, action)
+    else:
+        assert transition_booking(status, action) == expected","transition_booking(status, action) == expected; pytest.raises(ValueError, match='INVALID_TRANSITION')",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_state.py,38–43,evidence/final_acceptance/regression.xml
+UT-076,unit,FR-11,booking state transition,status='completed'; action='cancel'; expected=None,Тусгай fixture шаардахгүй,"def test_booking_state_transition(status, action, expected):
+    if expected is None:
+        with pytest.raises(ValueError, match=""INVALID_TRANSITION""):
+            transition_booking(status, action)
+    else:
+        assert transition_booking(status, action) == expected","transition_booking(status, action) == expected; pytest.raises(ValueError, match='INVALID_TRANSITION')",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_state.py,38–43,evidence/final_acceptance/regression.xml
+UT-077,unit,FR-15,booking state transition,status='completed'; action='complete'; expected=None,Тусгай fixture шаардахгүй,"def test_booking_state_transition(status, action, expected):
+    if expected is None:
+        with pytest.raises(ValueError, match=""INVALID_TRANSITION""):
+            transition_booking(status, action)
+    else:
+        assert transition_booking(status, action) == expected","transition_booking(status, action) == expected; pytest.raises(ValueError, match='INVALID_TRANSITION')",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_state.py,38–43,evidence/final_acceptance/regression.xml
+UT-078,unit,NFR-06,booking state transition,status='unknown'; action='approve'; expected=None,Тусгай fixture шаардахгүй,"def test_booking_state_transition(status, action, expected):
+    if expected is None:
+        with pytest.raises(ValueError, match=""INVALID_TRANSITION""):
+            transition_booking(status, action)
+    else:
+        assert transition_booking(status, action) == expected","transition_booking(status, action) == expected; pytest.raises(ValueError, match='INVALID_TRANSITION')",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_state.py,38–43,evidence/final_acceptance/regression.xml
+UT-079,unit,NFR-06,booking state transition,status='pending'; action='unknown'; expected=None,Тусгай fixture шаардахгүй,"def test_booking_state_transition(status, action, expected):
+    if expected is None:
+        with pytest.raises(ValueError, match=""INVALID_TRANSITION""):
+            transition_booking(status, action)
+    else:
+        assert transition_booking(status, action) == expected","transition_booking(status, action) == expected; pytest.raises(ValueError, match='INVALID_TRANSITION')",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_state.py,38–43,evidence/final_acceptance/regression.xml
+UT-013,unit,FR-07; NFR-06,invalid duration type,policy=IndividualBookingPolicy(); minutes=60.5,Тусгай fixture шаардахгүй,"def test_invalid_duration_type(policy, minutes):
+    assert policy.validate_duration(minutes) is False",policy.validate_duration(minutes) is False,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_validation.py,39–40,evidence/final_acceptance/regression.xml
+UT-014,unit,FR-07; NFR-06,invalid duration type,policy=IndividualBookingPolicy(); minutes='60',Тусгай fixture шаардахгүй,"def test_invalid_duration_type(policy, minutes):
+    assert policy.validate_duration(minutes) is False",policy.validate_duration(minutes) is False,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_validation.py,39–40,evidence/final_acceptance/regression.xml
+UT-015,unit,FR-07; NFR-06,invalid duration type,policy=IndividualBookingPolicy(); minutes=None,Тусгай fixture шаардахгүй,"def test_invalid_duration_type(policy, minutes):
+    assert policy.validate_duration(minutes) is False",policy.validate_duration(minutes) is False,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_validation.py,39–40,evidence/final_acceptance/regression.xml
+UT-016,unit,FR-07; NFR-06,invalid duration type,policy=IndividualBookingPolicy(); minutes=True,Тусгай fixture шаардахгүй,"def test_invalid_duration_type(policy, minutes):
+    assert policy.validate_duration(minutes) is False",policy.validate_duration(minutes) is False,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_validation.py,39–40,evidence/final_acceptance/regression.xml
+UT-017,unit,FR-07; NFR-06,invalid duration type,policy=GroupBookingPolicy(); minutes=60.5,Тусгай fixture шаардахгүй,"def test_invalid_duration_type(policy, minutes):
+    assert policy.validate_duration(minutes) is False",policy.validate_duration(minutes) is False,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_validation.py,39–40,evidence/final_acceptance/regression.xml
+UT-018,unit,FR-07; NFR-06,invalid duration type,policy=GroupBookingPolicy(); minutes='60',Тусгай fixture шаардахгүй,"def test_invalid_duration_type(policy, minutes):
+    assert policy.validate_duration(minutes) is False",policy.validate_duration(minutes) is False,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_validation.py,39–40,evidence/final_acceptance/regression.xml
+UT-019,unit,FR-07; NFR-06,invalid duration type,policy=GroupBookingPolicy(); minutes=None,Тусгай fixture шаардахгүй,"def test_invalid_duration_type(policy, minutes):
+    assert policy.validate_duration(minutes) is False",policy.validate_duration(minutes) is False,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_validation.py,39–40,evidence/final_acceptance/regression.xml
+UT-020,unit,FR-07; NFR-06,invalid duration type,policy=GroupBookingPolicy(); minutes=True,Тусгай fixture шаардахгүй,"def test_invalid_duration_type(policy, minutes):
+    assert policy.validate_duration(minutes) is False",policy.validate_duration(minutes) is False,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_validation.py,39–40,evidence/final_acceptance/regression.xml
+UT-021,unit,FR-09,booking overlap,start=480; end=570; expected=True,Тусгай fixture шаардахгүй,"def test_booking_overlap(start, end, expected):
+    assert overlaps(540, 660, start, end) is expected","overlaps(540, 660, start, end) is expected",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_validation.py,57–58,evidence/final_acceptance/regression.xml
+UT-022,unit,FR-09,booking overlap,start=630; end=720; expected=True,Тусгай fixture шаардахгүй,"def test_booking_overlap(start, end, expected):
+    assert overlaps(540, 660, start, end) is expected","overlaps(540, 660, start, end) is expected",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_validation.py,57–58,evidence/final_acceptance/regression.xml
+UT-023,unit,FR-09,booking overlap,start=570; end=600; expected=True,Тусгай fixture шаардахгүй,"def test_booking_overlap(start, end, expected):
+    assert overlaps(540, 660, start, end) is expected","overlaps(540, 660, start, end) is expected",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_validation.py,57–58,evidence/final_acceptance/regression.xml
+UT-024,unit,FR-09,booking overlap,start=480; end=720; expected=True,Тусгай fixture шаардахгүй,"def test_booking_overlap(start, end, expected):
+    assert overlaps(540, 660, start, end) is expected","overlaps(540, 660, start, end) is expected",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_validation.py,57–58,evidence/final_acceptance/regression.xml
+UT-025,unit,FR-09,booking overlap,start=540; end=660; expected=True,Тусгай fixture шаардахгүй,"def test_booking_overlap(start, end, expected):
+    assert overlaps(540, 660, start, end) is expected","overlaps(540, 660, start, end) is expected",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_validation.py,57–58,evidence/final_acceptance/regression.xml
+UT-026,unit,FR-09,booking overlap,start=480; end=540; expected=False,Тусгай fixture шаардахгүй,"def test_booking_overlap(start, end, expected):
+    assert overlaps(540, 660, start, end) is expected","overlaps(540, 660, start, end) is expected",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_validation.py,57–58,evidence/final_acceptance/regression.xml
+UT-027,unit,FR-09,booking overlap,start=660; end=720; expected=False,Тусгай fixture шаардахгүй,"def test_booking_overlap(start, end, expected):
+    assert overlaps(540, 660, start, end) is expected","overlaps(540, 660, start, end) is expected",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_validation.py,57–58,evidence/final_acceptance/regression.xml
+UT-028,unit,FR-09,booking overlap,start=420; end=480; expected=False,Тусгай fixture шаардахгүй,"def test_booking_overlap(start, end, expected):
+    assert overlaps(540, 660, start, end) is expected","overlaps(540, 660, start, end) is expected",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_validation.py,57–58,evidence/final_acceptance/regression.xml
+UT-029,unit,FR-09,booking overlap,start=720; end=780; expected=False,Тусгай fixture шаардахгүй,"def test_booking_overlap(start, end, expected):
+    assert overlaps(540, 660, start, end) is expected","overlaps(540, 660, start, end) is expected",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_validation.py,57–58,evidence/final_acceptance/regression.xml
+UT-030,unit,FR-07,invalid time interval,first_start=540; first_end=540; second_start=600; second_end=660,Тусгай fixture шаардахгүй,"def test_invalid_time_interval(
+    first_start, first_end, second_start, second_end
+):
+    with pytest.raises(ValueError):
+        overlaps(
+            first_start,
+            first_end,
+            second_start,
+            second_end,
+        )",pytest.raises(ValueError),Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_validation.py,71–80,evidence/final_acceptance/regression.xml
+UT-031,unit,FR-07,invalid time interval,first_start=660; first_end=540; second_start=600; second_end=720,Тусгай fixture шаардахгүй,"def test_invalid_time_interval(
+    first_start, first_end, second_start, second_end
+):
+    with pytest.raises(ValueError):
+        overlaps(
+            first_start,
+            first_end,
+            second_start,
+            second_end,
+        )",pytest.raises(ValueError),Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_validation.py,71–80,evidence/final_acceptance/regression.xml
+UT-032,unit,FR-07,invalid time interval,first_start=-1; first_end=60; second_start=540; second_end=660,Тусгай fixture шаардахгүй,"def test_invalid_time_interval(
+    first_start, first_end, second_start, second_end
+):
+    with pytest.raises(ValueError):
+        overlaps(
+            first_start,
+            first_end,
+            second_start,
+            second_end,
+        )",pytest.raises(ValueError),Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_validation.py,71–80,evidence/final_acceptance/regression.xml
+UT-033,unit,FR-07,invalid time interval,first_start=540; first_end=660; second_start=720; second_end=1441,Тусгай fixture шаардахгүй,"def test_invalid_time_interval(
+    first_start, first_end, second_start, second_end
+):
+    with pytest.raises(ValueError):
+        overlaps(
+            first_start,
+            first_end,
+            second_start,
+            second_end,
+        )",pytest.raises(ValueError),Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_validation.py,71–80,evidence/final_acceptance/regression.xml
+UT-034,unit,FR-07,invalid time interval,first_start=540.5; first_end=660; second_start=600; second_end=720,Тусгай fixture шаардахгүй,"def test_invalid_time_interval(
+    first_start, first_end, second_start, second_end
+):
+    with pytest.raises(ValueError):
+        overlaps(
+            first_start,
+            first_end,
+            second_start,
+            second_end,
+        )",pytest.raises(ValueError),Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_booking_validation.py,71–80,evidence/final_acceptance/regression.xml
+INH-001,unit,FR-07,inherited validation,policy_class=IndividualBookingPolicy,Тусгай fixture шаардахгүй,"def test_inherited_validation(policy_class):
+    policy = policy_class()
+
+    assert issubclass(policy_class, BookingPolicy)
+    assert isinstance(policy, BookingPolicy)
+
+    assert policy.validate_duration(60) is True
+    assert policy.validate_duration(0) is False
+    assert policy.validate_duration(""60"") is False
+    assert policy.validate_duration(None) is False","issubclass(policy_class, BookingPolicy); isinstance(policy, BookingPolicy); policy.validate_duration(60) is True; policy.validate_duration(0) is False; policy.validate_duration('60') is False; policy.validate_duration(None) is False",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_inheritance.py,25–34,evidence/final_acceptance/regression.xml
+INH-002,unit,FR-07,inherited validation,policy_class=GroupBookingPolicy,Тусгай fixture шаардахгүй,"def test_inherited_validation(policy_class):
+    policy = policy_class()
+
+    assert issubclass(policy_class, BookingPolicy)
+    assert isinstance(policy, BookingPolicy)
+
+    assert policy.validate_duration(60) is True
+    assert policy.validate_duration(0) is False
+    assert policy.validate_duration(""60"") is False
+    assert policy.validate_duration(None) is False","issubclass(policy_class, BookingPolicy); isinstance(policy, BookingPolicy); policy.validate_duration(60) is True; policy.validate_duration(0) is False; policy.validate_duration('60') is False; policy.validate_duration(None) is False",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_inheritance.py,25–34,evidence/final_acceptance/regression.xml
+INH-003,unit,FR-07,polymorphic duration,policy_class=IndividualBookingPolicy; expected=True,Тусгай fixture шаардахгүй,"def test_polymorphic_duration(policy_class, expected):
+    policy: BookingPolicy = policy_class()
+
+    assert policy.validate_duration(100) is expected",policy.validate_duration(100) is expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_inheritance.py,50–53,evidence/final_acceptance/regression.xml
+INH-004,unit,FR-07,polymorphic duration,policy_class=GroupBookingPolicy; expected=False,Тусгай fixture шаардахгүй,"def test_polymorphic_duration(policy_class, expected):
+    policy: BookingPolicy = policy_class()
+
+    assert policy.validate_duration(100) is expected",policy.validate_duration(100) is expected,Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_inheritance.py,50–53,evidence/final_acceptance/regression.xml
+INH-005,unit,FR-07,policy used by booking request,policy_class=IndividualBookingPolicy; booking_type='individual'; attendees=1,monkeypatch,"def test_policy_used_by_booking_request(
+    monkeypatch,
+    policy_class,
+    booking_type,
+    attendees,
+):
+    calls = []
+    original = policy_class.validate_duration
+
+    def tracked_validation(self, minutes):
+        calls.append((type(self), minutes))
+        return original(self, minutes)
+
+    monkeypatch.setattr(
+        policy_class,
+        ""validate_duration"",
+        tracked_validation,
+    )
+
+    result = validate_booking_request(
+        booking_type,
+        540,
+        600,
+        attendees,
+        4,
+    )
+
+    assert result == ""OK""
+    assert calls == [(policy_class, 60)]","result == 'OK'; calls == [(policy_class, 60)]",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_inheritance.py,69–97,evidence/final_acceptance/regression.xml
+INH-006,unit,FR-07,policy used by booking request,policy_class=GroupBookingPolicy; booking_type='group'; attendees=2,monkeypatch,"def test_policy_used_by_booking_request(
+    monkeypatch,
+    policy_class,
+    booking_type,
+    attendees,
+):
+    calls = []
+    original = policy_class.validate_duration
+
+    def tracked_validation(self, minutes):
+        calls.append((type(self), minutes))
+        return original(self, minutes)
+
+    monkeypatch.setattr(
+        policy_class,
+        ""validate_duration"",
+        tracked_validation,
+    )
+
+    result = validate_booking_request(
+        booking_type,
+        540,
+        600,
+        attendees,
+        4,
+    )
+
+    assert result == ""OK""
+    assert calls == [(policy_class, 60)]","result == 'OK'; calls == [(policy_class, 60)]",Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_inheritance.py,69–97,evidence/final_acceptance/regression.xml
+WB-001,unit,FR-07,time parser whitebox,value='09:00'; expected=540,Тусгай fixture шаардахгүй,"def test_time_parser_whitebox(value, expected):
+    run_case(value, expected)
+
+def run_case(value, expected):
+    try:
+        actual = parse_time(value)
+    except BookingError as exc:
+        actual = str(exc)
+
+    assert actual == expected, (value, expected, actual)
+
+    return actual",actual == expected (scripts/whitebox_time.py::run_case),Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_whitebox_time.py,13–14,evidence/final_acceptance/regression.xml
+WB-002,unit,FR-07,time parser whitebox,value='9:00'; expected='INVALID_TIME',Тусгай fixture шаардахгүй,"def test_time_parser_whitebox(value, expected):
+    run_case(value, expected)
+
+def run_case(value, expected):
+    try:
+        actual = parse_time(value)
+    except BookingError as exc:
+        actual = str(exc)
+
+    assert actual == expected, (value, expected, actual)
+
+    return actual",actual == expected (scripts/whitebox_time.py::run_case),Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_whitebox_time.py,13–14,evidence/final_acceptance/regression.xml
+WB-003,unit,FR-07,time parser whitebox,value='24:00'; expected='INVALID_TIME',Тусгай fixture шаардахгүй,"def test_time_parser_whitebox(value, expected):
+    run_case(value, expected)
+
+def run_case(value, expected):
+    try:
+        actual = parse_time(value)
+    except BookingError as exc:
+        actual = str(exc)
+
+    assert actual == expected, (value, expected, actual)
+
+    return actual",actual == expected (scripts/whitebox_time.py::run_case),Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_whitebox_time.py,13–14,evidence/final_acceptance/regression.xml
+WB-004,unit,FR-07,time parser whitebox,value='09:60'; expected='INVALID_TIME',Тусгай fixture шаардахгүй,"def test_time_parser_whitebox(value, expected):
+    run_case(value, expected)
+
+def run_case(value, expected):
+    try:
+        actual = parse_time(value)
+    except BookingError as exc:
+        actual = str(exc)
+
+    assert actual == expected, (value, expected, actual)
+
+    return actual",actual == expected (scripts/whitebox_time.py::run_case),Тест дуусна; Mock объект эсвэл локал утгууд нь тухайн тестийн хүрээнд ашиглагдана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.000,tests/unit/test_whitebox_time.py,13–14,evidence/final_acceptance/regression.xml
+AD-001,component,FR-13,admin dashboard,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,"def test_AD_001_admin_dashboard(client):
+    response = client.get(""/admin"")
+
+    assert response.status_code == 200
+
+    html = response.get_data(as_text=True)
+
+    assert 'id=""admin-booking-1""' in html
+    assert 'id=""admin-room-1""' in html","response.status_code == 200; 'id=""admin-booking-1""' in html; 'id=""admin-room-1""' in html",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.026,tests/component/test_admin.py,110–118,evidence/final_acceptance/regression.xml
+AD-002,component,FR-12,create room,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client","def test_AD_002_create_room(app, client):
+    response = post(
+        client, ""/admin/rooms/create"",
+        name=""B-201"", capacity=""6""
+    )
+
+    assert response.status_code == 303
+
+    room = query(
+        app, ""SELECT * FROM rooms WHERE name = ?"", (""B-201"",)
+    )
+
+    assert room[""capacity""] == 6
+    assert room[""is_active""] == 1",response.status_code == 303; room['capacity'] == 6; room['is_active'] == 1,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.014,tests/component/test_admin.py,121–134,evidence/final_acceptance/regression.xml
+AD-003,component,FR-12,duplicate room,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client","def test_AD_003_duplicate_room(app, client):
+    response = post(
+        client, ""/admin/rooms/create"",
+        name=""a-101"", capacity=""6""
+    )
+
+    assert response.status_code == 409
+    assert query(app, ""SELECT COUNT(*) FROM rooms"")[0] == 2","response.status_code == 409; query(app, 'SELECT COUNT(*) FROM rooms')[0] == 2",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.016,tests/component/test_admin.py,137–144,evidence/final_acceptance/regression.xml
+AD-004,component,FR-12,invalid capacity,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,"def test_AD_004_invalid_capacity(client):
+    response = post(
+        client, ""/admin/rooms/create"",
+        name=""B-201"", capacity=""0""
+    )
+
+    assert response.status_code == 400",response.status_code == 400,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.016,tests/component/test_admin.py,147–153,evidence/final_acceptance/regression.xml
+AD-005,component,FR-13,rename room with booking,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client","def test_AD_005_rename_room_with_booking(app, client):
+    assert edit_room(
+        client, name=""Study A-101""
+    ).status_code == 303
+
+    assert query(
+        app, ""SELECT name FROM rooms WHERE id = 1""
+    )[0] == ""Study A-101""","edit_room(client, name='Study A-101').status_code == 303; query(app, 'SELECT name FROM rooms WHERE id = 1')[0] == 'Study A-101'",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.022,tests/component/test_admin.py,156–163,evidence/final_acceptance/regression.xml
+AD-006,component,FR-13,active booking blocks capacity change,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client","def test_AD_006_active_booking_blocks_capacity_change(app, client):
+    assert edit_room(
+        client, capacity=""2""
+    ).status_code == 409
+
+    assert query(
+        app, ""SELECT capacity FROM rooms WHERE id = 1""
+    )[0] == 4","edit_room(client, capacity='2').status_code == 409; query(app, 'SELECT capacity FROM rooms WHERE id = 1')[0] == 4",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.015,tests/component/test_admin.py,166–173,evidence/final_acceptance/regression.xml
+AD-007,component,FR-13,active booking blocks deactivation,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client","def test_AD_007_active_booking_blocks_deactivation(app, client):
+    assert edit_room(
+        client, is_active=""0""
+    ).status_code == 409
+
+    assert query(
+        app, ""SELECT is_active FROM rooms WHERE id = 1""
+    )[0] == 1","edit_room(client, is_active='0').status_code == 409; query(app, 'SELECT is_active FROM rooms WHERE id = 1')[0] == 1",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.014,tests/component/test_admin.py,176–183,evidence/final_acceptance/regression.xml
+AD-008,component,FR-13,update free room,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client","def test_AD_008_update_free_room(app, client):
+    response = edit_room(
+        client, room_id=2,
+        name=""A-102"", capacity=""10"", is_active=""0""
+    )
+
+    assert response.status_code == 303
+
+    room = query(app, ""SELECT * FROM rooms WHERE id = 2"")
+
+    assert room[""capacity""] == 10
+    assert room[""is_active""] == 0",response.status_code == 303; room['capacity'] == 10; room['is_active'] == 0,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.014,tests/component/test_admin.py,186–197,evidence/final_acceptance/regression.xml
+AD-009,component,FR-14,admin booking decision,action='approve'; expected='approved',"app, client","def test_admin_booking_decision(app, client, action, expected):
+    response = post(
+        client, f""/admin/bookings/1/{action}""
+    )
+
+    assert response.status_code == 303
+
+    assert query(
+        app, ""SELECT status FROM bookings WHERE id = 1""
+    )[0] == expected","response.status_code == 303; query(app, 'SELECT status FROM bookings WHERE id = 1')[0] == expected",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.013,tests/component/test_admin.py,207–216,evidence/final_acceptance/regression.xml
+AD-010,component,FR-14,admin booking decision,action='reject'; expected='rejected',"app, client","def test_admin_booking_decision(app, client, action, expected):
+    response = post(
+        client, f""/admin/bookings/1/{action}""
+    )
+
+    assert response.status_code == 303
+
+    assert query(
+        app, ""SELECT status FROM bookings WHERE id = 1""
+    )[0] == expected","response.status_code == 303; query(app, 'SELECT status FROM bookings WHERE id = 1')[0] == expected",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.013,tests/component/test_admin.py,207–216,evidence/final_acceptance/regression.xml
+AD-011,component,FR-15,completion time,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client","def test_AD_011_completion_time(app, client):
+    assert post(
+        client, ""/admin/bookings/1/approve""
+    ).status_code == 303
+
+    assert post(
+        client, ""/admin/bookings/1/complete""
+    ).status_code == 400
+
+    assert query(
+        app, ""SELECT status FROM bookings WHERE id = 1""
+    )[0] == ""approved""
+
+    app.config[""BOOKING_CLOCK""] = lambda: datetime(
+        2030, 1, 15, 10, 0, tzinfo=LOCAL_ZONE
+    )
+
+    assert post(
+        client, ""/admin/bookings/1/complete""
+    ).status_code == 303
+
+    assert query(
+        app, ""SELECT status FROM bookings WHERE id = 1""
+    )[0] == ""completed""","post(client, '/admin/bookings/1/approve').status_code == 303; post(client, '/admin/bookings/1/complete').status_code == 400; query(app, 'SELECT status FROM bookings WHERE id = 1')[0] == 'approved'; post(client, '/admin/bookings/1/complete').status_code == 303; query(app, 'SELECT status FROM bookings WHERE id = 1')[0] == 'completed'",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.017,tests/component/test_admin.py,219–242,evidence/final_acceptance/regression.xml
+AD-012,component,FR-12; NFR-05,student permission,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client","def test_AD_012_student_permission(app, client):
+    with client.session_transaction() as session:
+        session.clear()
+        session[""user_id""] = 1
+
+    assert client.get(""/admin"").status_code == 403
+
+    assert post(
+        client, ""/admin/rooms/create"",
+        name=""B-201"", capacity=""6""
+    ).status_code == 403
+
+    assert edit_room(
+        client, capacity=""10""
+    ).status_code == 403
+
+    assert post(
+        client, ""/admin/bookings/1/approve""
+    ).status_code == 403
+
+    assert query(
+        app, ""SELECT COUNT(*) FROM rooms""
+    )[0] == 2
+
+    assert query(
+        app, ""SELECT status FROM bookings WHERE id = 1""
+    )[0] == ""pending""","client.get('/admin').status_code == 403; post(client, '/admin/rooms/create', name='B-201', capacity='6').status_code == 403; edit_room(client, capacity='10').status_code == 403; post(client, '/admin/bookings/1/approve').status_code == 403; query(app, 'SELECT COUNT(*) FROM rooms')[0] == 2; query(app, 'SELECT status FROM bookings WHERE id = 1')[0] == 'pending'",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.016,tests/component/test_admin.py,245–271,evidence/final_acceptance/regression.xml
+AD-013,component,NFR-06,csrf protection,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client","def test_AD_013_csrf_protection(app, client):
+    response = client.post(
+        ""/admin/bookings/1/approve""
+    )
+
+    assert response.status_code == 400
+
+    assert query(
+        app, ""SELECT status FROM bookings WHERE id = 1""
+    )[0] == ""pending""","response.status_code == 400; query(app, 'SELECT status FROM bookings WHERE id = 1')[0] == 'pending'",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.011,tests/component/test_admin.py,274–283,evidence/final_acceptance/regression.xml
+AD-014,component,FR-14,unknown booking,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,"def test_AD_014_unknown_booking(client):
+    assert post(
+        client, ""/admin/bookings/999/approve""
+    ).status_code == 404","post(client, '/admin/bookings/999/approve').status_code == 404",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.013,tests/component/test_admin.py,286–289,evidence/final_acceptance/regression.xml
+AU-001,component,FR-01; NFR-04,registration and password hash,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client","def test_AU_001_registration_and_password_hash(app, client):
+    response = register(client, role=""admin"")
+
+    assert response.status_code == 302
+
+    with closing(connect_database(app.config[""DATABASE""])) as db:
+        user = db.execute(
+            ""SELECT * FROM users WHERE username = ?"",
+            (""student1"",),
+        ).fetchone()
+
+        assert user[""role""] == ""student""
+        assert user[""password_hash""] != PASSWORD
+        assert check_password_hash(
+            user[""password_hash""], PASSWORD
+        )","response.status_code == 302; user['role'] == 'student'; user['password_hash'] != PASSWORD; check_password_hash(user['password_hash'], PASSWORD)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.110,tests/component/test_auth.py,70–85,evidence/final_acceptance/regression.xml
+AU-002,component,FR-01,duplicate username,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,"def test_AU_002_duplicate_username(client):
+    assert register(client).status_code == 302
+    assert register(
+        client, username=""STUDENT1""
+    ).status_code == 409","register(client).status_code == 302; register(client, username='STUDENT1').status_code == 409",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.109,tests/component/test_auth.py,88–92,evidence/final_acceptance/regression.xml
+AU-003,component,FR-01; NFR-06,invalid registration,changes={'username': 'ab'},"app, client","def test_invalid_registration(app, client, changes):
+    assert register(client, **changes).status_code == 400
+
+    with closing(connect_database(app.config[""DATABASE""])) as db:
+        assert db.execute(
+            ""SELECT COUNT(*) FROM users""
+        ).fetchone()[0] == 0","register(client, **changes).status_code == 400; db.execute('SELECT COUNT(*) FROM users').fetchone()[0] == 0",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.010,tests/component/test_auth.py,104–110,evidence/final_acceptance/regression.xml
+AU-004,component,FR-01; NFR-06,invalid registration,changes={'username': 'bad name'},"app, client","def test_invalid_registration(app, client, changes):
+    assert register(client, **changes).status_code == 400
+
+    with closing(connect_database(app.config[""DATABASE""])) as db:
+        assert db.execute(
+            ""SELECT COUNT(*) FROM users""
+        ).fetchone()[0] == 0","register(client, **changes).status_code == 400; db.execute('SELECT COUNT(*) FROM users').fetchone()[0] == 0",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.010,tests/component/test_auth.py,104–110,evidence/final_acceptance/regression.xml
+AU-005,component,FR-01; NFR-06,invalid registration,changes={'display_name': ''},"app, client","def test_invalid_registration(app, client, changes):
+    assert register(client, **changes).status_code == 400
+
+    with closing(connect_database(app.config[""DATABASE""])) as db:
+        assert db.execute(
+            ""SELECT COUNT(*) FROM users""
+        ).fetchone()[0] == 0","register(client, **changes).status_code == 400; db.execute('SELECT COUNT(*) FROM users').fetchone()[0] == 0",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.010,tests/component/test_auth.py,104–110,evidence/final_acceptance/regression.xml
+AU-006,component,FR-01; NFR-06,invalid registration,changes={'password': 'short'},"app, client","def test_invalid_registration(app, client, changes):
+    assert register(client, **changes).status_code == 400
+
+    with closing(connect_database(app.config[""DATABASE""])) as db:
+        assert db.execute(
+            ""SELECT COUNT(*) FROM users""
+        ).fetchone()[0] == 0","register(client, **changes).status_code == 400; db.execute('SELECT COUNT(*) FROM users').fetchone()[0] == 0",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.011,tests/component/test_auth.py,104–110,evidence/final_acceptance/regression.xml
+AU-007,component,FR-02; NFR-04,valid login,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,"def test_AU_007_valid_login(client):
+    register(client)
+
+    response = login(client)
+
+    assert response.status_code == 302
+
+    with client.session_transaction() as session:
+        assert session[""user_id""] == 1
+
+    cookie = response.headers[""Set-Cookie""]
+
+    assert ""HttpOnly"" in cookie
+    assert ""SameSite=Lax"" in cookie
+
+    assert client.get(""/dashboard"").status_code == 200",response.status_code == 302; 'HttpOnly' in cookie; 'SameSite=Lax' in cookie; client.get('/dashboard').status_code == 200; session['user_id'] == 1,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.114,tests/component/test_auth.py,113–128,evidence/final_acceptance/regression.xml
+AU-008,component,FR-02; NFR-04,invalid login,username='student1'; password='incorrect-password',client,"def test_invalid_login(client, username, password):
+    register(client)
+
+    response = login(client, username, password)
+
+    assert response.status_code == 401
+
+    with client.session_transaction() as session:
+        assert ""user_id"" not in session",response.status_code == 401; 'user_id' not in session,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.107,tests/component/test_auth.py,138–146,evidence/final_acceptance/regression.xml
+AU-009,component,FR-02; NFR-04,invalid login,username='unknown'; password=PASSWORD,client,"def test_invalid_login(client, username, password):
+    register(client)
+
+    response = login(client, username, password)
+
+    assert response.status_code == 401
+
+    with client.session_transaction() as session:
+        assert ""user_id"" not in session",response.status_code == 401; 'user_id' not in session,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.110,tests/component/test_auth.py,138–146,evidence/final_acceptance/regression.xml
+AU-010,component,FR-03,logout,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,"def test_AU_010_logout(client):
+    register(client)
+    login(client)
+
+    response = client.post(
+        ""/logout"",
+        data={""csrf_token"": csrf_token(client, ""/dashboard"")},
+    )
+
+    assert response.status_code == 302
+
+    with client.session_transaction() as session:
+        assert ""user_id"" not in session
+
+    assert client.get(""/dashboard"").status_code == 302",response.status_code == 302; client.get('/dashboard').status_code == 302; 'user_id' not in session,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.115,tests/component/test_auth.py,149–163,evidence/final_acceptance/regression.xml
+AU-011,component,NFR-05,anonymous access,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,"def test_AU_011_anonymous_access(client):
+    response = client.get(""/dashboard"")
+
+    assert response.status_code == 302
+    assert response.location == ""/login""",response.status_code == 302; response.location == '/login',Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.005,tests/component/test_auth.py,166–170,evidence/final_acceptance/regression.xml
+AU-012,component,NFR-05,student admin access,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,"def test_AU_012_student_admin_access(client):
+    register(client)
+    login(client)
+
+    assert client.get(""/admin"").status_code == 403",client.get('/admin').status_code == 403,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.126,tests/component/test_auth.py,173–177,evidence/final_acceptance/regression.xml
+AU-013,component,NFR-05,admin access,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client","def test_AU_013_admin_access(app, client):
+    with closing(connect_database(app.config[""DATABASE""])) as db:
+        db.execute(
+            """"""
+            INSERT INTO users (
+                username, display_name, password_hash, role
+            )
+            VALUES (?, ?, ?, ?)
+            """""",
+            (""admin"", ""Admin"",
+             generate_password_hash(PASSWORD), ""admin""),
+        )
+
+    assert login(client, ""admin"").status_code == 302
+    assert client.get(""/admin"").status_code == 200","login(client, 'admin').status_code == 302; client.get('/admin').status_code == 200",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.115,tests/component/test_auth.py,180–194,evidence/final_acceptance/regression.xml
+AU-014,component,NFR-06,csrf rejection,token=None,client,"def test_csrf_rejection(client, token):
+    data = {
+        ""username"": ""student1"",
+        ""display_name"": ""Student"",
+        ""password"": PASSWORD,
+    }
+
+    if token is not None:
+        data[""csrf_token""] = token
+
+    assert client.post(
+        ""/register"", data=data
+    ).status_code == 400","client.post('/register', data=data).status_code == 400",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.009,tests/component/test_auth.py,204–216,evidence/final_acceptance/regression.xml
+AU-015,component,NFR-06,csrf rejection,token='invalid-token',client,"def test_csrf_rejection(client, token):
+    data = {
+        ""username"": ""student1"",
+        ""display_name"": ""Student"",
+        ""password"": PASSWORD,
+    }
+
+    if token is not None:
+        data[""csrf_token""] = token
+
+    assert client.post(
+        ""/register"", data=data
+    ).status_code == 400","client.post('/register', data=data).status_code == 400",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.009,tests/component/test_auth.py,204–216,evidence/final_acceptance/regression.xml
+AU-016,component,FR-03,logout requires post,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,"def test_AU_016_logout_requires_post(client):
+    register(client)
+    login(client)
+
+    assert client.get(""/logout"").status_code == 405
+    assert client.get(""/dashboard"").status_code == 200",client.get('/logout').status_code == 405; client.get('/dashboard').status_code == 200,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.112,tests/component/test_auth.py,219–224,evidence/final_acceptance/regression.xml
+AU-017,component,NFR-05,create admin cli,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,app,"def test_AU_017_create_admin_cli(app):
+    runner = app.test_cli_runner()
+
+    result = runner.invoke(
+        args=[
+            ""create-admin"",
+            ""--username"", ""admin"",
+            ""--display-name"", ""Administrator"",
+        ],
+        input=f""{PASSWORD}\n{PASSWORD}\n"",
+    )
+
+    assert result.exit_code == 0, result.output
+
+    with closing(connect_database(app.config[""DATABASE""])) as db:
+        user = db.execute(
+            ""SELECT * FROM users WHERE username = 'admin'""
+        ).fetchone()
+
+        assert user[""role""] == ""admin""
+        assert check_password_hash(
+            user[""password_hash""], PASSWORD
+        )","result.exit_code == 0; user['role'] == 'admin'; check_password_hash(user['password_hash'], PASSWORD)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.104,tests/component/test_auth.py,227–249,evidence/final_acceptance/regression.xml
+AU-018,component,FR-01; NFR-06,password length boundaries,length=14; expected=400,"app, client","def test_password_length_boundaries(app, client, length, expected):
+    password = ""x"" * length
+    response = register(client, password=password)
+    assert response.status_code == expected
+    with closing(connect_database(app.config[""DATABASE""])) as db:
+        users = db.execute(""SELECT password_hash FROM users"").fetchall()
+        assert len(users) == (1 if expected == 302 else 0)
+        if users:
+            assert users[0][""password_hash""] != password
+            assert check_password_hash(users[0][""password_hash""], password)","response.status_code == expected; len(users) == (1 if expected == 302 else 0); users[0]['password_hash'] != password; check_password_hash(users[0]['password_hash'], password)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.010,tests/component/test_auth.py,261–270,evidence/final_acceptance/regression.xml
+AU-019,component,FR-01,password length boundaries,length=15; expected=302,"app, client","def test_password_length_boundaries(app, client, length, expected):
+    password = ""x"" * length
+    response = register(client, password=password)
+    assert response.status_code == expected
+    with closing(connect_database(app.config[""DATABASE""])) as db:
+        users = db.execute(""SELECT password_hash FROM users"").fetchall()
+        assert len(users) == (1 if expected == 302 else 0)
+        if users:
+            assert users[0][""password_hash""] != password
+            assert check_password_hash(users[0][""password_hash""], password)","response.status_code == expected; len(users) == (1 if expected == 302 else 0); users[0]['password_hash'] != password; check_password_hash(users[0]['password_hash'], password)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.104,tests/component/test_auth.py,261–270,evidence/final_acceptance/regression.xml
+AU-020,component,FR-01,password length boundaries,length=128; expected=302,"app, client","def test_password_length_boundaries(app, client, length, expected):
+    password = ""x"" * length
+    response = register(client, password=password)
+    assert response.status_code == expected
+    with closing(connect_database(app.config[""DATABASE""])) as db:
+        users = db.execute(""SELECT password_hash FROM users"").fetchall()
+        assert len(users) == (1 if expected == 302 else 0)
+        if users:
+            assert users[0][""password_hash""] != password
+            assert check_password_hash(users[0][""password_hash""], password)","response.status_code == expected; len(users) == (1 if expected == 302 else 0); users[0]['password_hash'] != password; check_password_hash(users[0]['password_hash'], password)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.116,tests/component/test_auth.py,261–270,evidence/final_acceptance/regression.xml
+AU-021,component,FR-01; NFR-06,password length boundaries,length=129; expected=400,"app, client","def test_password_length_boundaries(app, client, length, expected):
+    password = ""x"" * length
+    response = register(client, password=password)
+    assert response.status_code == expected
+    with closing(connect_database(app.config[""DATABASE""])) as db:
+        users = db.execute(""SELECT password_hash FROM users"").fetchall()
+        assert len(users) == (1 if expected == 302 else 0)
+        if users:
+            assert users[0][""password_hash""] != password
+            assert check_password_hash(users[0][""password_hash""], password)","response.status_code == expected; len(users) == (1 if expected == 302 else 0); users[0]['password_hash'] != password; check_password_hash(users[0]['password_hash'], password)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.010,tests/component/test_auth.py,261–270,evidence/final_acceptance/regression.xml
+SV-001,component,FR-06,create booking,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,service,"def test_SV_001_create_booking(service):
+    booking_id = create_booking(service)
+
+    row = service.repository.get_booking(booking_id)
+
+    assert row[""user_id""] == 1
+    assert row[""status""] == ""pending""
+    assert row[""start_minute""] == 540
+    assert row[""end_minute""] == 600",row['user_id'] == 1; row['status'] == 'pending'; row['start_minute'] == 540; row['end_minute'] == 600,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.003,tests/component/test_booking_service.py,80–88,evidence/final_acceptance/regression.xml
+SV-002,component,FR-08,invalid booking,changes={'attendees': 2}; error='INVALID_ATTENDEES',service,"def test_invalid_booking(service, changes, error):
+    with pytest.raises(BookingError, match=error):
+        create_booking(service, **changes)
+
+    count = service.repository.db.execute(
+        ""SELECT COUNT(*) FROM bookings""
+    ).fetchone()[0]
+
+    assert count == 0","count == 0; pytest.raises(BookingError, match=error)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.003,tests/component/test_booking_service.py,121–129,evidence/final_acceptance/regression.xml
+SV-003,component,FR-07,invalid booking,changes={'booking_date': '2030-02-30'}; error='INVALID_DATE',service,"def test_invalid_booking(service, changes, error):
+    with pytest.raises(BookingError, match=error):
+        create_booking(service, **changes)
+
+    count = service.repository.db.execute(
+        ""SELECT COUNT(*) FROM bookings""
+    ).fetchone()[0]
+
+    assert count == 0","count == 0; pytest.raises(BookingError, match=error)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.003,tests/component/test_booking_service.py,121–129,evidence/final_acceptance/regression.xml
+SV-004,component,FR-07,invalid booking,changes={'booking_date': '2030-01-14'}; error='BOOKING_IN_PAST',service,"def test_invalid_booking(service, changes, error):
+    with pytest.raises(BookingError, match=error):
+        create_booking(service, **changes)
+
+    count = service.repository.db.execute(
+        ""SELECT COUNT(*) FROM bookings""
+    ).fetchone()[0]
+
+    assert count == 0","count == 0; pytest.raises(BookingError, match=error)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.003,tests/component/test_booking_service.py,121–129,evidence/final_acceptance/regression.xml
+SV-005,component,FR-04,invalid booking,changes={'room_id': 2}; error='ROOM_UNAVAILABLE',service,"def test_invalid_booking(service, changes, error):
+    with pytest.raises(BookingError, match=error):
+        create_booking(service, **changes)
+
+    count = service.repository.db.execute(
+        ""SELECT COUNT(*) FROM bookings""
+    ).fetchone()[0]
+
+    assert count == 0","count == 0; pytest.raises(BookingError, match=error)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.003,tests/component/test_booking_service.py,121–129,evidence/final_acceptance/regression.xml
+SV-006,component,FR-04,invalid booking,changes={'room_id': 999}; error='ROOM_UNAVAILABLE',service,"def test_invalid_booking(service, changes, error):
+    with pytest.raises(BookingError, match=error):
+        create_booking(service, **changes)
+
+    count = service.repository.db.execute(
+        ""SELECT COUNT(*) FROM bookings""
+    ).fetchone()[0]
+
+    assert count == 0","count == 0; pytest.raises(BookingError, match=error)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.003,tests/component/test_booking_service.py,121–129,evidence/final_acceptance/regression.xml
+SV-007,component,FR-09,booking conflict,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,service,"def test_SV_007_booking_conflict(service):
+    create_booking(service)
+
+    with pytest.raises(
+        BookingError, match=""BOOKING_CONFLICT""
+    ):
+        create_booking(
+            service, actor=2, start=570, end=630
+        )
+
+    count = service.repository.db.execute(
+        ""SELECT COUNT(*) FROM bookings""
+    ).fetchone()[0]
+
+    assert count == 1","count == 1; pytest.raises(BookingError, match='BOOKING_CONFLICT')",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.003,tests/component/test_booking_service.py,132–146,evidence/final_acceptance/regression.xml
+SV-008,component,FR-09,adjacent booking,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,service,"def test_SV_008_adjacent_booking(service):
+    first = create_booking(service)
+
+    second = create_booking(
+        service, actor=2, start=600, end=660
+    )
+
+    assert first != second",first != second,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.003,tests/component/test_booking_service.py,149–156,evidence/final_acceptance/regression.xml
+SV-009,component,FR-11; NFR-05,cancel other users booking,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,service,"def test_SV_009_cancel_other_users_booking(service):
+    booking_id = create_booking(service)
+
+    with pytest.raises(BookingError, match=""FORBIDDEN""):
+        service.change_status(2, booking_id, ""cancel"")
+
+    assert service.repository.get_booking(
+        booking_id
+    )[""status""] == ""pending""","service.repository.get_booking(booking_id)['status'] == 'pending'; pytest.raises(BookingError, match='FORBIDDEN')",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.003,tests/component/test_booking_service.py,159–167,evidence/final_acceptance/regression.xml
+SV-010,component,FR-14; NFR-05,student cannot approve,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,service,"def test_SV_010_student_cannot_approve(service):
+    booking_id = create_booking(service)
+
+    with pytest.raises(BookingError, match=""FORBIDDEN""):
+        service.change_status(1, booking_id, ""approve"")","pytest.raises(BookingError, match='FORBIDDEN')",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.003,tests/component/test_booking_service.py,170–174,evidence/final_acceptance/regression.xml
+SV-011,component,FR-11; FR-14,approve and cancel,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,service,"def test_SV_011_approve_and_cancel(service):
+    booking_id = create_booking(service)
+
+    assert service.change_status(
+        3, booking_id, ""approve""
+    ) == ""approved""
+
+    assert service.change_status(
+        1, booking_id, ""cancel""
+    ) == ""cancelled""
+
+    assert service.repository.get_booking(
+        booking_id
+    )[""status""] == ""cancelled""","service.change_status(3, booking_id, 'approve') == 'approved'; service.change_status(1, booking_id, 'cancel') == 'cancelled'; service.repository.get_booking(booking_id)['status'] == 'cancelled'",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.003,tests/component/test_booking_service.py,177–190,evidence/final_acceptance/regression.xml
+SV-012,component,FR-11,late cancellation,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,service,"def test_SV_012_late_cancellation(service):
+    booking_id = create_booking(service)
+
+    service.clock = lambda: datetime(
+        2030, 1, 15, 9, 0, tzinfo=LOCAL_ZONE
+    )
+
+    with pytest.raises(
+        BookingError, match=""BOOKING_ALREADY_STARTED""
+    ):
+        service.change_status(1, booking_id, ""cancel"")","pytest.raises(BookingError, match='BOOKING_ALREADY_STARTED')",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.003,tests/component/test_booking_service.py,193–203,evidence/final_acceptance/regression.xml
+SV-013,component,FR-15,completion time,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,service,"def test_SV_013_completion_time(service):
+    booking_id = create_booking(service)
+
+    service.change_status(3, booking_id, ""approve"")
+
+    with pytest.raises(
+        BookingError, match=""BOOKING_NOT_ENDED""
+    ):
+        service.change_status(3, booking_id, ""complete"")
+
+    service.clock = lambda: datetime(
+        2030, 1, 15, 10, 0, tzinfo=LOCAL_ZONE
+    )
+
+    assert service.change_status(
+        3, booking_id, ""complete""
+    ) == ""completed""","service.change_status(3, booking_id, 'complete') == 'completed'; pytest.raises(BookingError, match='BOOKING_NOT_ENDED')",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.003,tests/component/test_booking_service.py,206–222,evidence/final_acceptance/regression.xml
+SV-014,component,FR-14,rejected booking releases slot,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,service,"def test_SV_014_rejected_booking_releases_slot(service):
+    first = create_booking(service)
+
+    service.change_status(3, first, ""reject"")
+
+    second = create_booking(service, actor=2)
+
+    assert first != second",first != second,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.003,tests/component/test_booking_service.py,225–232,evidence/final_acceptance/regression.xml
+SV-015,component,NFR-07,concurrent booking,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,database_path,"def test_SV_015_concurrent_booking(database_path):
+    barrier = Barrier(2, timeout=10)
+
+    def worker(actor):
+        with closing(connect_database(database_path)) as db:
+            service = BookingService(
+                BookingRepository(db),
+                clock=fixed_now,
+            )
+
+            barrier.wait()
+
+            try:
+                create_booking(service, actor=actor)
+                return ""CREATED""
+            except BookingError as exc:
+                return str(exc)
+
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        results = list(pool.map(worker, [1, 2]))
+
+    assert sorted(results) == [
+        ""BOOKING_CONFLICT"", ""CREATED""
+    ]
+
+    with closing(connect_database(database_path)) as db:
+        count = db.execute(
+            ""SELECT COUNT(*) FROM bookings""
+        ).fetchone()[0]
+
+        assert count == 1
+        assert db.execute(
+            ""PRAGMA integrity_check""
+        ).fetchone()[0] == ""ok""
+
+    print(""Concurrent requests: 2"")
+    print(""Created bookings: 1"")
+    print(""Rejected conflicts: 1"")
+    print(""Database bookings: 1"")","sorted(results) == ['BOOKING_CONFLICT', 'CREATED']; count == 1; db.execute('PRAGMA integrity_check').fetchone()[0] == 'ok'",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.005,tests/component/test_booking_service.py,235–273,evidence/final_acceptance/regression.xml
+SV-016,component,NFR-05,unknown user,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,service,"def test_SV_016_unknown_user(service):
+    with pytest.raises(
+        BookingError, match=""UNAUTHENTICATED""
+    ):
+        create_booking(service, actor=999)","pytest.raises(BookingError, match='UNAUTHENTICATED')",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.003,tests/component/test_booking_service.py,276–280,evidence/final_acceptance/regression.xml
+SV-017,component,NFR-05,admin booking permission,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,service,"def test_SV_017_admin_booking_permission(service):
+    with pytest.raises(
+        BookingError, match=""FORBIDDEN""
+    ):
+        create_booking(service, actor=3)","pytest.raises(BookingError, match='FORBIDDEN')",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.002,tests/component/test_booking_service.py,283–287,evidence/final_acceptance/regression.xml
+SV-018,component,FR-14,late rejection,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,service,"def test_SV_018_late_rejection(service):
+    booking_id = create_booking(service)
+
+    service.clock = lambda: datetime(
+        2030, 1, 15, 9, 0, tzinfo=LOCAL_ZONE
+    )
+
+    with pytest.raises(
+        BookingError, match=""BOOKING_ALREADY_STARTED""
+    ):
+        service.change_status(3, booking_id, ""reject"")
+
+    assert service.repository.get_booking(
+        booking_id
+    )[""status""] == ""pending""","service.repository.get_booking(booking_id)['status'] == 'pending'; pytest.raises(BookingError, match='BOOKING_ALREADY_STARTED')",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.003,tests/component/test_booking_service.py,290–304,evidence/final_acceptance/regression.xml
+WEB-001,component,FR-04,active rooms,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,"def test_WEB_001_active_rooms(client):
+    sign_in(client)
+
+    response = client.get(
+        ""/rooms?date=2030-01-15&start=09:00&end=10:00""
+    )
+
+    assert response.status_code == 200
+
+    html = response.get_data(as_text=True)
+
+    assert 'id=""room-1""' in html
+    assert 'id=""room-3""' in html
+    assert 'id=""room-2""' not in html","response.status_code == 200; 'id=""room-1""' in html; 'id=""room-3""' in html; 'id=""room-2""' not in html",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.016,tests/component/test_booking_web.py,109–122,evidence/final_acceptance/regression.xml
+WEB-002,component,FR-04; FR-05,availability search,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,"def test_WEB_002_availability_search(client):
+    sign_in(client)
+    assert book(client).status_code == 303
+
+    response = client.get(
+        ""/rooms?date=2030-01-15&start=09:30&end=10:30""
+    )
+
+    html = response.get_data(as_text=True)
+
+    assert response.status_code == 200
+    assert ""Захиалгатай"" in html
+    assert 'action=""/rooms/1/book""' not in html
+    assert 'action=""/rooms/3/book""' in html
+
+    response = client.get(
+        ""/rooms?date=2030-01-15&start=10:00&end=11:00""
+    )
+
+    assert 'action=""/rooms/1/book""' in response.get_data(
+        as_text=True
+    )","book(client).status_code == 303; response.status_code == 200; 'Захиалгатай' in html; 'action=""/rooms/1/book""' not in html; 'action=""/rooms/3/book""' in html; 'action=""/rooms/1/book""' in response.get_data(as_text=True)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.020,tests/component/test_booking_web.py,125–146,evidence/final_acceptance/regression.xml
+WEB-003,component,FR-06; FR-10,create booking,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client","def test_WEB_003_create_booking(app, client):
+    sign_in(client)
+
+    response = book(client)
+
+    assert response.status_code == 303
+    assert response.location == ""/bookings""
+    assert count_bookings(app) == 1
+
+    html = client.get(""/bookings"").get_data(as_text=True)
+
+    assert ""A-101"" in html
+    assert ""Хүлээгдэж буй"" in html
+    assert ""09:00–10:00"" in html",response.status_code == 303; response.location == '/bookings'; count_bookings(app) == 1; 'A-101' in html; 'Хүлээгдэж буй' in html; '09:00–10:00' in html,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.018,tests/component/test_booking_web.py,149–162,evidence/final_acceptance/regression.xml
+WEB-004,component,FR-09,conflicting booking,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client","def test_WEB_004_conflicting_booking(app, client):
+    sign_in(client, 1)
+    assert book(client).status_code == 303
+
+    sign_in(client, 2)
+
+    response = book(
+        client, start=""09:30"", end=""10:30""
+    )
+
+    assert response.status_code == 409
+    assert count_bookings(app) == 1",book(client).status_code == 303; response.status_code == 409; count_bookings(app) == 1,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.016,tests/component/test_booking_web.py,165–176,evidence/final_acceptance/regression.xml
+WEB-005,component,NFR-06,invalid booking,changes={'start': '25:00'},"app, client","def test_invalid_booking(app, client, changes):
+    sign_in(client)
+
+    assert book(client, **changes).status_code == 400
+    assert count_bookings(app) == 0","book(client, **changes).status_code == 400; count_bookings(app) == 0",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.015,tests/component/test_booking_web.py,197–201,evidence/final_acceptance/regression.xml
+WEB-006,component,FR-08; NFR-06,invalid booking,"changes={'booking_type': 'group', 'attendees': '5'}","app, client","def test_invalid_booking(app, client, changes):
+    sign_in(client)
+
+    assert book(client, **changes).status_code == 400
+    assert count_bookings(app) == 0","book(client, **changes).status_code == 400; count_bookings(app) == 0",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.015,tests/component/test_booking_web.py,197–201,evidence/final_acceptance/regression.xml
+WEB-007,component,NFR-06,invalid booking,changes={'date': '2030-02-30'},"app, client","def test_invalid_booking(app, client, changes):
+    sign_in(client)
+
+    assert book(client, **changes).status_code == 400
+    assert count_bookings(app) == 0","book(client, **changes).status_code == 400; count_bookings(app) == 0",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.014,tests/component/test_booking_web.py,197–201,evidence/final_acceptance/regression.xml
+WEB-008,component,NFR-06,invalid booking,changes={'booking_type': 'unknown'},"app, client","def test_invalid_booking(app, client, changes):
+    sign_in(client)
+
+    assert book(client, **changes).status_code == 400
+    assert count_bookings(app) == 0","book(client, **changes).status_code == 400; count_bookings(app) == 0",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.013,tests/component/test_booking_web.py,197–201,evidence/final_acceptance/regression.xml
+WEB-009,component,FR-09; FR-11,cancel booking,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client","def test_WEB_009_cancel_booking(app, client):
+    sign_in(client)
+    assert book(client).status_code == 303
+
+    response = client.post(
+        ""/bookings/1/cancel"",
+        data={""csrf_token"": csrf(client)},
+    )
+
+    assert response.status_code == 303
+
+    with closing(
+        connect_database(app.config[""DATABASE""])
+    ) as db:
+        row = db.execute(
+            ""SELECT status FROM bookings WHERE id = 1""
+        ).fetchone()
+
+        assert row[""status""] == ""cancelled""
+
+    assert book(client).status_code == 303",book(client).status_code == 303; response.status_code == 303; row['status'] == 'cancelled',Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.016,tests/component/test_booking_web.py,204–224,evidence/final_acceptance/regression.xml
+WEB-010,component,FR-10; NFR-05,private booking history,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,"def test_WEB_010_private_booking_history(client):
+    sign_in(client, 1)
+    assert book(client).status_code == 303
+
+    sign_in(client, 2)
+
+    html = client.get(""/bookings"").get_data(as_text=True)
+
+    assert 'id=""booking-1""' not in html","book(client).status_code == 303; 'id=""booking-1""' not in html",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.017,tests/component/test_booking_web.py,227–235,evidence/final_acceptance/regression.xml
+WEB-011,component,FR-11; NFR-05,cancel other booking,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client","def test_WEB_011_cancel_other_booking(app, client):
+    sign_in(client, 1)
+    assert book(client).status_code == 303
+
+    sign_in(client, 2)
+
+    response = client.post(
+        ""/bookings/1/cancel"",
+        data={""csrf_token"": csrf(client)},
+    )
+
+    assert response.status_code == 404
+
+    with closing(
+        connect_database(app.config[""DATABASE""])
+    ) as db:
+        assert db.execute(
+            ""SELECT status FROM bookings WHERE id = 1""
+        ).fetchone()[0] == ""pending""",book(client).status_code == 303; response.status_code == 404; db.execute('SELECT status FROM bookings WHERE id = 1').fetchone()[0] == 'pending',Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.015,tests/component/test_booking_web.py,238–256,evidence/final_acceptance/regression.xml
+WEB-012,component,NFR-06,csrf protection,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client","def test_WEB_012_csrf_protection(app, client):
+    sign_in(client)
+
+    response = client.post(
+        ""/rooms/1/book"",
+        data={
+            ""date"": DAY,
+            ""start"": ""09:00"",
+            ""end"": ""10:00"",
+            ""booking_type"": ""individual"",
+            ""attendees"": ""1"",
+        },
+    )
+
+    assert response.status_code == 400
+    assert count_bookings(app) == 0",response.status_code == 400; count_bookings(app) == 0,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.011,tests/component/test_booking_web.py,259–274,evidence/final_acceptance/regression.xml
+WEB-013,component,NFR-05,anonymous access,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,"def test_WEB_013_anonymous_access(client):
+    response = client.get(""/rooms"")
+
+    assert response.status_code == 302
+    assert response.location == ""/login""",response.status_code == 302; response.location == '/login',Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.006,tests/component/test_booking_web.py,277–281,evidence/final_acceptance/regression.xml
+WEB-014,component,NFR-05,admin booking restriction,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client","def test_WEB_014_admin_booking_restriction(app, client):
+    sign_in(client, 3)
+
+    assert client.get(""/rooms"").status_code == 403
+    assert book(client).status_code == 403
+    assert count_bookings(app) == 0",client.get('/rooms').status_code == 403; book(client).status_code == 403; count_bookings(app) == 0,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.014,tests/component/test_booking_web.py,284–289,evidence/final_acceptance/regression.xml
+WEB-015,component,FR-05,search capacity,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,client,"def test_WEB_015_search_capacity(client):
+    sign_in(client)
+
+    response = client.get(
+        ""/rooms"",
+        query_string={
+            ""date"": DAY,
+            ""start"": ""09:00"",
+            ""end"": ""10:00"",
+            ""attendees"": ""5"",
+        },
+    )
+
+    assert response.status_code == 200
+
+    html = response.get_data(as_text=True)
+
+    assert 'id=""room-1""' not in html
+    assert 'id=""room-2""' not in html
+    assert 'id=""room-3""' in html
+    assert 'action=""/rooms/3/book""' in html","response.status_code == 200; 'id=""room-1""' not in html; 'id=""room-2""' not in html; 'id=""room-3""' in html; 'action=""/rooms/3/book""' in html",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.015,tests/component/test_booking_web.py,292–312,evidence/final_acceptance/regression.xml
+WEB-016,component,FR-05; NFR-06,search invalid attendees,attendees='0',client,"def test_search_invalid_attendees(client, attendees):
+    sign_in(client)
+
+    response = client.get(
+        ""/rooms"",
+        query_string={""attendees"": attendees},
+    )
+
+    assert response.status_code == 400",response.status_code == 400,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.011,tests/component/test_booking_web.py,323–331,evidence/final_acceptance/regression.xml
+WEB-017,component,FR-05; NFR-06,search invalid attendees,attendees='abc',client,"def test_search_invalid_attendees(client, attendees):
+    sign_in(client)
+
+    response = client.get(
+        ""/rooms"",
+        query_string={""attendees"": attendees},
+    )
+
+    assert response.status_code == 400",response.status_code == 400,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.011,tests/component/test_booking_web.py,323–331,evidence/final_acceptance/regression.xml
+WEB-018,component,FR-05; NFR-06,search invalid attendees,attendees='1000000',client,"def test_search_invalid_attendees(client, attendees):
+    sign_in(client)
+
+    response = client.get(
+        ""/rooms"",
+        query_string={""attendees"": attendees},
+    )
+
+    assert response.status_code == 400",response.status_code == 400,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.012,tests/component/test_booking_web.py,323–331,evidence/final_acceptance/regression.xml
+WEB-019,component,NFR-05,hidden booking,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client","def test_WEB_019_hidden_booking(app, client):
+    sign_in(client, 1)
+    assert book(client).status_code == 303
+
+    sign_in(client, 2)
+
+    token = csrf(client)
+
+    foreign = client.post(
+        ""/bookings/1/cancel"",
+        data={""csrf_token"": token},
+    )
+
+    missing = client.post(
+        ""/bookings/999/cancel"",
+        data={""csrf_token"": token},
+    )
+
+    assert foreign.status_code == 404
+    assert missing.status_code == 404
+
+    assert foreign.get_data(as_text=True) == \
+           missing.get_data(as_text=True)
+
+    with closing(
+        connect_database(app.config[""DATABASE""])
+    ) as db:
+        assert db.execute(
+            ""SELECT status FROM bookings WHERE id = 1""
+        ).fetchone()[0] == ""pending""",book(client).status_code == 303; foreign.status_code == 404; missing.status_code == 404; foreign.get_data(as_text=True) == missing.get_data(as_text=True); db.execute('SELECT status FROM bookings WHERE id = 1').fetchone()[0] == 'pending',Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.016,tests/component/test_booking_web.py,334–363,evidence/final_acceptance/regression.xml
+DT-001,component,FR-09,adjacent booking,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client","def test_DT_001_adjacent_booking(app, client):
+    sign_in(client, 1)
+
+    assert book(client).status_code == 303
+
+    sign_in(client, 2)
+
+    response = book(
+        client,
+        start=""10:00"",
+        end=""11:00"",
+    )
+
+    assert response.status_code == 303
+    assert count_bookings(app) == 2",book(client).status_code == 303; response.status_code == 303; count_bookings(app) == 2,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.015,tests/component/test_booking_web.py,366–380,evidence/final_acceptance/regression.xml
+DT-002,component,FR-09,different room,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client","def test_DT_002_different_room(app, client):
+    sign_in(client, 1)
+
+    assert book(client, room_id=1).status_code == 303
+
+    sign_in(client, 2)
+
+    response = book(client, room_id=3)
+
+    assert response.status_code == 303
+    assert count_bookings(app) == 2","book(client, room_id=1).status_code == 303; response.status_code == 303; count_bookings(app) == 2",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.014,tests/component/test_booking_web.py,383–393,evidence/final_acceptance/regression.xml
+DT-003,component,FR-09,different date,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, client","def test_DT_003_different_date(app, client):
+    sign_in(client, 1)
+
+    assert book(client).status_code == 303
+
+    sign_in(client, 2)
+
+    response = book(
+        client,
+        date=""2030-01-16"",
+    )
+
+    assert response.status_code == 303
+    assert count_bookings(app) == 2",book(client).status_code == 303; response.status_code == 303; count_bookings(app) == 2,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.014,tests/component/test_booking_web.py,396–409,evidence/final_acceptance/regression.xml
+DT-004,component,FR-09,decision table booking status,action='approve'; previous_status='approved'; expected_http=409; expected_count=1,"app, client","def test_decision_table_booking_status(
+    app,
+    client,
+    action,
+    previous_status,
+    expected_http,
+    expected_count,
+):
+    sign_in(client, 1)
+
+    assert book(client).status_code == 303
+
+    sign_in(client, 3)
+
+    response = client.post(
+        f""/admin/bookings/1/{action}"",
+        data={""csrf_token"": csrf(client)},
+    )
+
+    assert response.status_code == 303
+
+    with closing(
+        connect_database(app.config[""DATABASE""])
+    ) as db:
+        status = db.execute(
+            ""SELECT status FROM bookings WHERE id = 1""
+        ).fetchone()[0]
+
+    assert status == previous_status
+
+    sign_in(client, 2)
+
+    response = book(
+        client,
+        start=""09:30"",
+        end=""10:30"",
+    )
+
+    assert response.status_code == expected_http
+    assert count_bookings(app) == expected_count
+
+    with closing(
+        connect_database(app.config[""DATABASE""])
+    ) as db:
+        status = db.execute(
+            ""SELECT status FROM bookings WHERE id = 1""
+        ).fetchone()[0]
+
+    assert status == previous_status",book(client).status_code == 303; response.status_code == 303; status == previous_status; response.status_code == expected_http; count_bookings(app) == expected_count,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.017,tests/component/test_booking_web.py,425–473,evidence/final_acceptance/regression.xml
+DT-005,component,FR-09,decision table booking status,action='reject'; previous_status='rejected'; expected_http=303; expected_count=2,"app, client","def test_decision_table_booking_status(
+    app,
+    client,
+    action,
+    previous_status,
+    expected_http,
+    expected_count,
+):
+    sign_in(client, 1)
+
+    assert book(client).status_code == 303
+
+    sign_in(client, 3)
+
+    response = client.post(
+        f""/admin/bookings/1/{action}"",
+        data={""csrf_token"": csrf(client)},
+    )
+
+    assert response.status_code == 303
+
+    with closing(
+        connect_database(app.config[""DATABASE""])
+    ) as db:
+        status = db.execute(
+            ""SELECT status FROM bookings WHERE id = 1""
+        ).fetchone()[0]
+
+    assert status == previous_status
+
+    sign_in(client, 2)
+
+    response = book(
+        client,
+        start=""09:30"",
+        end=""10:30"",
+    )
+
+    assert response.status_code == expected_http
+    assert count_bookings(app) == expected_count
+
+    with closing(
+        connect_database(app.config[""DATABASE""])
+    ) as db:
+        status = db.execute(
+            ""SELECT status FROM bookings WHERE id = 1""
+        ).fetchone()[0]
+
+    assert status == previous_status",book(client).status_code == 303; response.status_code == 303; status == previous_status; response.status_code == expected_http; count_bookings(app) == expected_count,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.016,tests/component/test_booking_web.py,425–473,evidence/final_acceptance/regression.xml
+CON-001,component,FR-09; NFR-07,concurrent http booking,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,app,"def test_CON_001_concurrent_http_booking(app):
+    from concurrent.futures import ThreadPoolExecutor
+    from threading import Barrier
+
+    barrier = Barrier(2, timeout=10)
+
+    def worker(user_id):
+        with app.test_client() as c:
+            sign_in(c, user_id)
+            data = {
+                ""date"": DAY,
+                ""start"": ""09:00"",
+                ""end"": ""10:00"",
+                ""booking_type"": ""individual"",
+                ""attendees"": ""1"",
+                ""csrf_token"": csrf(c),
+            }
+            barrier.wait()
+            response = c.post(""/rooms/1/book"", data=data)
+            return user_id, response.status_code
+
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        results = list(pool.map(worker, [1, 2]))
+
+    assert sorted(code for _, code in results) == [303, 409]
+    winner = next(uid for uid, code in results if code == 303)
+    with closing(connect_database(app.config[""DATABASE""])) as db:
+        rows = db.execute(""SELECT user_id, status FROM bookings"").fetchall()
+        assert len(rows) == 1
+        assert rows[0][""user_id""] == winner
+        assert rows[0][""status""] == ""pending""
+        assert db.execute(""PRAGMA integrity_check"").fetchone()[0] == ""ok""
+    print(""Concurrent HTTP results:"", sorted(code for _, code in results))
+    print(""Persisted bookings: 1 | Integrity: ok"")","sorted((code for _, code in results)) == [303, 409]; len(rows) == 1; rows[0]['user_id'] == winner; rows[0]['status'] == 'pending'; db.execute('PRAGMA integrity_check').fetchone()[0] == 'ok'",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.020,tests/component/test_booking_web.py,477–510,evidence/final_acceptance/regression.xml
+DB-001,component,NFR-07,schema and integrity,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"db, db_path","def test_DB_001_schema_and_integrity(db, db_path):
+    initialize_database(db_path)
+
+    tables = {
+        row[0]
+        for row in db.execute(""""""
+            SELECT name
+            FROM sqlite_master
+            WHERE type = 'table'
+        """""")
+    }
+
+    assert tables == {""users"", ""rooms"", ""bookings""}
+    assert db.execute(""PRAGMA foreign_keys"").fetchone()[0] == 1
+    assert db.execute(""PRAGMA integrity_check"").fetchone()[0] == ""ok""
+    assert db.execute(""PRAGMA foreign_key_check"").fetchall() == []
+    assert db.execute(""SELECT COUNT(*) FROM users"").fetchone()[0] == 2","tables == {'users', 'rooms', 'bookings'}; db.execute('PRAGMA foreign_keys').fetchone()[0] == 1; db.execute('PRAGMA integrity_check').fetchone()[0] == 'ok'; db.execute('PRAGMA foreign_key_check').fetchall() == []; db.execute('SELECT COUNT(*) FROM users').fetchone()[0] == 2",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.003,tests/component/test_database.py,73–89,evidence/final_acceptance/regression.xml
+DB-002,component,FR-06; NFR-07,persistence,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"db, db_path","def test_DB_002_persistence(db, db_path):
+    booking_id = add_booking(db)
+
+    with closing(connect_database(db_path)) as reopened:
+        row = reopened.execute(
+            ""SELECT * FROM bookings WHERE id = ?"",
+            (booking_id,),
+        ).fetchone()
+
+        assert row is not None
+        assert row[""status""] == ""pending""
+        assert row[""room_id""] == 1",row is not None; row['status'] == 'pending'; row['room_id'] == 1,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.003,tests/component/test_database.py,92–103,evidence/final_acceptance/regression.xml
+DB-003,component,FR-01; NFR-07,database constraints,"sql='\n            INSERT INTO users\n                (username, display_name, password_hash)\n            VALUES (?, ?, ?)\n            '; params=('STUDENT1', 'Duplicate', 'test-only'); error='UNIQUE constraint failed'",db,"def test_database_constraints(db, sql, params, error):
+    with pytest.raises(sqlite3.IntegrityError, match=error):
+        db.execute(sql, params)","pytest.raises(sqlite3.IntegrityError, match=error)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.002,tests/component/test_database.py,186–188,evidence/final_acceptance/regression.xml
+DB-004,component,FR-12; NFR-07,database constraints,"sql='INSERT INTO rooms (name, capacity) VALUES (?, ?)'; params=('Invalid room', 0); error='CHECK constraint failed'",db,"def test_database_constraints(db, sql, params, error):
+    with pytest.raises(sqlite3.IntegrityError, match=error):
+        db.execute(sql, params)","pytest.raises(sqlite3.IntegrityError, match=error)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.002,tests/component/test_database.py,186–188,evidence/final_acceptance/regression.xml
+DB-005,component,NFR-07,database constraints,"sql='UPDATE users SET role = ? WHERE id = 1'; params=('unknown',); error='CHECK constraint failed'",db,"def test_database_constraints(db, sql, params, error):
+    with pytest.raises(sqlite3.IntegrityError, match=error):
+        db.execute(sql, params)","pytest.raises(sqlite3.IntegrityError, match=error)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.002,tests/component/test_database.py,186–188,evidence/final_acceptance/regression.xml
+DB-006,component,NFR-07,database constraints,"sql='\n            INSERT INTO bookings (\n                user_id, room_id, booking_date,\n                start_minute, end_minute,\n                booking_type, attendees\n            )\n            VALUES (?, ?, ?, ?, ?, ?, ?)\n            '; params=(999, 1, '2030-01-15', 540, 600, 'individual', 1); error='FOREIGN KEY constraint failed'",db,"def test_database_constraints(db, sql, params, error):
+    with pytest.raises(sqlite3.IntegrityError, match=error):
+        db.execute(sql, params)","pytest.raises(sqlite3.IntegrityError, match=error)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.002,tests/component/test_database.py,186–188,evidence/final_acceptance/regression.xml
+DB-007,component,NFR-07,database constraints,"sql='\n            INSERT INTO bookings (\n                user_id, room_id, booking_date,\n                start_minute, end_minute,\n                booking_type, attendees\n            )\n            VALUES (?, ?, ?, ?, ?, ?, ?)\n            '; params=(1, 999, '2030-01-15', 540, 600, 'individual', 1); error='FOREIGN KEY constraint failed'",db,"def test_database_constraints(db, sql, params, error):
+    with pytest.raises(sqlite3.IntegrityError, match=error):
+        db.execute(sql, params)","pytest.raises(sqlite3.IntegrityError, match=error)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.002,tests/component/test_database.py,186–188,evidence/final_acceptance/regression.xml
+DB-008,component,NFR-07,database constraints,"sql='\n            INSERT INTO bookings (\n                user_id, room_id, booking_date,\n                start_minute, end_minute,\n                booking_type, attendees\n            )\n            VALUES (?, ?, ?, ?, ?, ?, ?)\n            '; params=(1, 1, '2030-01-15', 600, 540, 'individual', 1); error='CHECK constraint failed'",db,"def test_database_constraints(db, sql, params, error):
+    with pytest.raises(sqlite3.IntegrityError, match=error):
+        db.execute(sql, params)","pytest.raises(sqlite3.IntegrityError, match=error)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.002,tests/component/test_database.py,186–188,evidence/final_acceptance/regression.xml
+DB-009,component,NFR-07,database constraints,"sql='\n            INSERT INTO bookings (\n                user_id, room_id, booking_date,\n                start_minute, end_minute,\n                booking_type, attendees, status\n            )\n            VALUES (?, ?, ?, ?, ?, ?, ?, ?)\n            '; params=(1, 1, '2030-01-15', 540, 600, 'individual', 1, 'unknown'); error='CHECK constraint failed'",db,"def test_database_constraints(db, sql, params, error):
+    with pytest.raises(sqlite3.IntegrityError, match=error):
+        db.execute(sql, params)","pytest.raises(sqlite3.IntegrityError, match=error)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.002,tests/component/test_database.py,186–188,evidence/final_acceptance/regression.xml
+DB-010,component,FR-09; NFR-07,overlap by status,status='pending'; conflict=True,db,"def test_overlap_by_status(db, status, conflict):
+    add_booking(db, status=status)
+
+    if conflict:
+        with pytest.raises(
+            sqlite3.IntegrityError,
+            match=""BOOKING_CONFLICT"",
+        ):
+            add_booking(db, user_id=2, start=570, end=630)
+
+        assert db.execute(
+            ""SELECT COUNT(*) FROM bookings""
+        ).fetchone()[0] == 1
+
+    else:
+        add_booking(db, user_id=2, start=570, end=630)
+
+        assert db.execute(
+            ""SELECT COUNT(*) FROM bookings""
+        ).fetchone()[0] == 2","db.execute('SELECT COUNT(*) FROM bookings').fetchone()[0] == 1; db.execute('SELECT COUNT(*) FROM bookings').fetchone()[0] == 2; pytest.raises(sqlite3.IntegrityError, match='BOOKING_CONFLICT')",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.002,tests/component/test_database.py,201–220,evidence/final_acceptance/regression.xml
+DB-011,component,FR-09; NFR-07,overlap by status,status='approved'; conflict=True,db,"def test_overlap_by_status(db, status, conflict):
+    add_booking(db, status=status)
+
+    if conflict:
+        with pytest.raises(
+            sqlite3.IntegrityError,
+            match=""BOOKING_CONFLICT"",
+        ):
+            add_booking(db, user_id=2, start=570, end=630)
+
+        assert db.execute(
+            ""SELECT COUNT(*) FROM bookings""
+        ).fetchone()[0] == 1
+
+    else:
+        add_booking(db, user_id=2, start=570, end=630)
+
+        assert db.execute(
+            ""SELECT COUNT(*) FROM bookings""
+        ).fetchone()[0] == 2","db.execute('SELECT COUNT(*) FROM bookings').fetchone()[0] == 1; db.execute('SELECT COUNT(*) FROM bookings').fetchone()[0] == 2; pytest.raises(sqlite3.IntegrityError, match='BOOKING_CONFLICT')",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.002,tests/component/test_database.py,201–220,evidence/final_acceptance/regression.xml
+DB-012,component,FR-09; NFR-07,overlap by status,status='rejected'; conflict=False,db,"def test_overlap_by_status(db, status, conflict):
+    add_booking(db, status=status)
+
+    if conflict:
+        with pytest.raises(
+            sqlite3.IntegrityError,
+            match=""BOOKING_CONFLICT"",
+        ):
+            add_booking(db, user_id=2, start=570, end=630)
+
+        assert db.execute(
+            ""SELECT COUNT(*) FROM bookings""
+        ).fetchone()[0] == 1
+
+    else:
+        add_booking(db, user_id=2, start=570, end=630)
+
+        assert db.execute(
+            ""SELECT COUNT(*) FROM bookings""
+        ).fetchone()[0] == 2","db.execute('SELECT COUNT(*) FROM bookings').fetchone()[0] == 1; db.execute('SELECT COUNT(*) FROM bookings').fetchone()[0] == 2; pytest.raises(sqlite3.IntegrityError, match='BOOKING_CONFLICT')",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.003,tests/component/test_database.py,201–220,evidence/final_acceptance/regression.xml
+DB-013,component,FR-09; NFR-07,overlap by status,status='cancelled'; conflict=False,db,"def test_overlap_by_status(db, status, conflict):
+    add_booking(db, status=status)
+
+    if conflict:
+        with pytest.raises(
+            sqlite3.IntegrityError,
+            match=""BOOKING_CONFLICT"",
+        ):
+            add_booking(db, user_id=2, start=570, end=630)
+
+        assert db.execute(
+            ""SELECT COUNT(*) FROM bookings""
+        ).fetchone()[0] == 1
+
+    else:
+        add_booking(db, user_id=2, start=570, end=630)
+
+        assert db.execute(
+            ""SELECT COUNT(*) FROM bookings""
+        ).fetchone()[0] == 2","db.execute('SELECT COUNT(*) FROM bookings').fetchone()[0] == 1; db.execute('SELECT COUNT(*) FROM bookings').fetchone()[0] == 2; pytest.raises(sqlite3.IntegrityError, match='BOOKING_CONFLICT')",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.002,tests/component/test_database.py,201–220,evidence/final_acceptance/regression.xml
+DB-014,component,FR-09; NFR-07,overlap by status,status='completed'; conflict=False,db,"def test_overlap_by_status(db, status, conflict):
+    add_booking(db, status=status)
+
+    if conflict:
+        with pytest.raises(
+            sqlite3.IntegrityError,
+            match=""BOOKING_CONFLICT"",
+        ):
+            add_booking(db, user_id=2, start=570, end=630)
+
+        assert db.execute(
+            ""SELECT COUNT(*) FROM bookings""
+        ).fetchone()[0] == 1
+
+    else:
+        add_booking(db, user_id=2, start=570, end=630)
+
+        assert db.execute(
+            ""SELECT COUNT(*) FROM bookings""
+        ).fetchone()[0] == 2","db.execute('SELECT COUNT(*) FROM bookings').fetchone()[0] == 1; db.execute('SELECT COUNT(*) FROM bookings').fetchone()[0] == 2; pytest.raises(sqlite3.IntegrityError, match='BOOKING_CONFLICT')",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.003,tests/component/test_database.py,201–220,evidence/final_acceptance/regression.xml
+DB-015,component,FR-09; NFR-07,adjacent booking,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,db,"def test_DB_015_adjacent_booking(db):
+    add_booking(db, start=540, end=600)
+    add_booking(db, user_id=2, start=600, end=660)
+
+    assert db.execute(
+        ""SELECT COUNT(*) FROM bookings""
+    ).fetchone()[0] == 2",db.execute('SELECT COUNT(*) FROM bookings').fetchone()[0] == 2,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.002,tests/component/test_database.py,223–229,evidence/final_acceptance/regression.xml
+DB-016,component,FR-09; NFR-07,independent booking,room_id=2; booking_date='2030-01-15',db,"def test_independent_booking(db, room_id, booking_date):
+    add_booking(db)
+
+    add_booking(
+        db,
+        user_id=2,
+        room_id=room_id,
+        booking_date=booking_date,
+    )
+
+    assert db.execute(
+        ""SELECT COUNT(*) FROM bookings""
+    ).fetchone()[0] == 2",db.execute('SELECT COUNT(*) FROM bookings').fetchone()[0] == 2,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.003,tests/component/test_database.py,239–251,evidence/final_acceptance/regression.xml
+DB-017,component,FR-09; NFR-07,independent booking,room_id=1; booking_date='2030-01-16',db,"def test_independent_booking(db, room_id, booking_date):
+    add_booking(db)
+
+    add_booking(
+        db,
+        user_id=2,
+        room_id=room_id,
+        booking_date=booking_date,
+    )
+
+    assert db.execute(
+        ""SELECT COUNT(*) FROM bookings""
+    ).fetchone()[0] == 2",db.execute('SELECT COUNT(*) FROM bookings').fetchone()[0] == 2,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.002,tests/component/test_database.py,239–251,evidence/final_acceptance/regression.xml
+DB-018,component,FR-09; NFR-07,update conflict,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,db,"def test_DB_018_update_conflict(db):
+    add_booking(db)
+
+    booking_id = add_booking(
+        db,
+        user_id=2,
+        status=""cancelled"",
+    )
+
+    with pytest.raises(
+        sqlite3.IntegrityError,
+        match=""BOOKING_CONFLICT"",
+    ):
+        db.execute(
+            ""UPDATE bookings SET status = ? WHERE id = ?"",
+            (""approved"", booking_id),
+        )
+
+    status = db.execute(
+        ""SELECT status FROM bookings WHERE id = ?"",
+        (booking_id,),
+    ).fetchone()[0]
+
+    assert status == ""cancelled""","status == 'cancelled'; pytest.raises(sqlite3.IntegrityError, match='BOOKING_CONFLICT')",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.003,tests/component/test_database.py,254–277,evidence/final_acceptance/regression.xml
+DB-019,component,NFR-07,transaction rollback,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,db,"def test_DB_019_transaction_rollback(db):
+    db.execute(""BEGIN"")
+
+    add_booking(db)
+
+    assert db.execute(
+        ""SELECT COUNT(*) FROM bookings""
+    ).fetchone()[0] == 1
+
+    db.execute(""ROLLBACK"")
+
+    assert db.execute(
+        ""SELECT COUNT(*) FROM bookings""
+    ).fetchone()[0] == 0",db.execute('SELECT COUNT(*) FROM bookings').fetchone()[0] == 1; db.execute('SELECT COUNT(*) FROM bookings').fetchone()[0] == 0,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.002,tests/component/test_database.py,280–293,evidence/final_acceptance/regression.xml
+HEALTH-001,component,NFR-03,available,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,app,"def test_HEALTH_001_available(app):
+    response = app.test_client().get(""/health"")
+
+    assert response.status_code == 200
+    assert response.get_json() == {""status"": ""ok""}
+    assert response.headers[""Cache-Control""] == ""no-store""",response.status_code == 200; response.get_json() == {'status': 'ok'}; response.headers['Cache-Control'] == 'no-store',Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.005,tests/component/test_health.py,19–24,evidence/final_acceptance/regression.xml
+HEALTH-002,component,NFR-03,missing database,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, tmp_path","def test_HEALTH_002_missing_database(app, tmp_path):
+    missing = tmp_path / ""missing.db""
+    app.config[""DATABASE""] = str(missing)
+
+    response = app.test_client().get(""/health"")
+
+    assert response.status_code == 503
+    assert response.get_json() == {
+        ""status"": ""unavailable""
+    }
+    assert not missing.exists()",response.status_code == 503; response.get_json() == {'status': 'unavailable'}; not missing.exists(),Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.005,tests/component/test_health.py,27–37,evidence/final_acceptance/regression.xml
+HEALTH-003,component,NFR-03,incomplete schema,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"app, tmp_path","def test_HEALTH_003_incomplete_schema(app, tmp_path):
+    incomplete = tmp_path / ""incomplete.db""
+
+    with closing(sqlite3.connect(incomplete)):
+        pass
+
+    app.config[""DATABASE""] = str(incomplete)
+
+    response = app.test_client().get(""/health"")
+
+    assert response.status_code == 503
+    assert response.get_json() == {
+        ""status"": ""unavailable""
+    }",response.status_code == 503; response.get_json() == {'status': 'unavailable'},Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.004,tests/component/test_health.py,40–53,evidence/final_acceptance/regression.xml
+SEC-001,component,NFR-06,sql injection,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"security_app, security_client","def test_SEC_001_sql_injection(
+    security_app, security_client
+):
+    client = security_client
+
+    assert register(client).status_code == 302
+
+    response = login(
+        client,
+        username=""' OR 1=1 --"",
+        password=""invalid-password"",
+    )
+
+    assert response.status_code == 401
+
+    with client.session_transaction() as session:
+        assert ""user_id"" not in session
+
+    assert query(
+        security_app,
+        ""SELECT COUNT(*) FROM users"",
+    )[0] == 1","register(client).status_code == 302; response.status_code == 401; query(security_app, 'SELECT COUNT(*) FROM users')[0] == 1; 'user_id' not in session",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.108,tests/component/test_security.py,77–98,evidence/final_acceptance/regression.xml
+SEC-002,component,NFR-06,html escaping,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"security_app, security_client","def test_SEC_002_html_escaping(
+    security_app, security_client
+):
+    client = security_client
+
+    marker = '<b id=""security-marker"">Test</b>'
+
+    assert register(
+        client,
+        display_name=marker,
+    ).status_code == 302
+
+    assert login(client).status_code == 302
+
+    response = client.get(""/dashboard"")
+    html = response.get_data(as_text=True)
+
+    assert response.status_code == 200
+
+    assert marker not in html
+    assert str(escape(marker)) in html
+
+    stored = query(
+        security_app,
+        ""SELECT display_name FROM users ""
+        ""WHERE username = ?"",
+        (""security_student"",),
+    )
+
+    assert stored[0] == marker","register(client, display_name=marker).status_code == 302; login(client).status_code == 302; response.status_code == 200; marker not in html; str(escape(marker)) in html; stored[0] == marker",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.108,tests/component/test_security.py,101–130,evidence/final_acceptance/regression.xml
+SEC-003,component,NFR-05,role assignment,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"security_app, security_client","def test_SEC_003_role_assignment(
+    security_app, security_client
+):
+    client = security_client
+
+    assert register(
+        client,
+        role=""admin"",
+    ).status_code == 302
+
+    user = query(
+        security_app,
+        ""SELECT role FROM users WHERE username = ?"",
+        (""security_student"",),
+    )
+
+    assert user[0] == ""student""
+
+    assert login(client).status_code == 302
+    assert client.get(""/admin"").status_code == 403","register(client, role='admin').status_code == 302; user[0] == 'student'; login(client).status_code == 302; client.get('/admin').status_code == 403",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.109,tests/component/test_security.py,133–152,evidence/final_acceptance/regression.xml
+SEC-004,component,NFR-06,cross session csrf,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,security_app,"def test_SEC_004_cross_session_csrf(security_app):
+    first = security_app.test_client()
+    second = security_app.test_client()
+
+    assert register(first).status_code == 302
+
+    first_token = csrf(first)
+    second_token = csrf(second)
+
+    assert first_token != second_token
+
+    response = second.post(
+        ""/login"",
+        data={
+            ""username"": ""security_student"",
+            ""password"": PASSWORD,
+            ""csrf_token"": first_token,
+        },
+    )
+
+    assert response.status_code == 400
+
+    with second.session_transaction() as session:
+        assert ""user_id"" not in session",register(first).status_code == 302; first_token != second_token; response.status_code == 400; 'user_id' not in session,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.061,tests/component/test_security.py,155–178,evidence/final_acceptance/regression.xml
+SEC-005,component,NFR-04,security headers,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,security_client,"def test_SEC_005_security_headers(security_client):
+    response = security_client.get(""/login"")
+
+    assert response.status_code == 200
+
+    expected = {
+        ""X-Content-Type-Options"": ""nosniff"",
+        ""X-Frame-Options"": ""DENY"",
+        ""Cache-Control"": ""no-store"",
+    }
+
+    for name, value in expected.items():
+        assert response.headers.get(name) == value
+        print(f""{name}: {value}"")
+
+    assert login(
+        security_client,
+        username=""unknown"",
+        password=PASSWORD,
+    ).status_code == 401","response.status_code == 200; login(security_client, username='unknown', password=PASSWORD).status_code == 401; response.headers.get(name) == value",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.058,tests/component/test_security.py,181–200,evidence/final_acceptance/regression.xml
+SEC-006,component,NFR-04,secure cookie,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,security_app,"def test_SEC_006_secure_cookie(security_app):
+    security_app.config[""SESSION_COOKIE_SECURE""] = True
+
+    client = security_app.test_client()
+
+    response = client.get(
+        ""/login"",
+        base_url=""https://localhost"",
+    )
+
+    assert response.status_code == 200
+
+    cookies = response.headers.getlist(""Set-Cookie"")
+
+    session_cookie = next(
+        value for value in cookies
+        if value.startswith(
+            security_app.config[""SESSION_COOKIE_NAME""]
+            + ""=""
+        )
+    )
+
+    attributes = {
+        part.strip().lower()
+        for part in session_cookie.split("";"")[1:]
+    }
+
+    assert ""secure"" in attributes
+    assert ""httponly"" in attributes
+    assert ""samesite=lax"" in attributes
+
+    print(""Secure: True"")
+    print(""HttpOnly: True"")
+    print(""SameSite: Lax"")",response.status_code == 200; 'secure' in attributes; 'httponly' in attributes; 'samesite=lax' in attributes,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.009,tests/component/test_security.py,203–236,evidence/final_acceptance/regression.xml
+SEC-007,component,NFR-06,request size,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,security_client,"def test_SEC_007_request_size(security_client):
+    token = csrf(security_client)
+
+    response = security_client.post(
+        ""/login"",
+        data={
+            ""username"": ""security_student"",
+            ""password"": ""x"" * (70 * 1024),
+            ""csrf_token"": token,
+        },
+    )
+
+    assert response.status_code == 413
+
+    with security_client.session_transaction() as session:
+        assert ""user_id"" not in session",response.status_code == 413; 'user_id' not in session,Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.010,tests/component/test_security.py,239–254,evidence/final_acceptance/regression.xml
+SYS-01,system,FR-01; FR-02; FR-06; FR-08; FR-10,registration login booking,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"live_site, new_context","def test_SYS_01_registration_login_booking(live_site, new_context):
+    site = live_site
+    page = browser_page(new_context)
+    assert page.goto(site.url + '/register').status == 200
+    page.locator('#display_name').fill('Туршилтын оюутан')
+    page.locator('#username').fill('newstudent')
+    page.locator('#password').fill(PASSWORD)
+    post_click(page, page.get_by_role('button', name='Бүртгүүлэх', exact=True),
+               '/register', 302)
+    expect(page).to_have_url(site.url + '/login')
+    expect(page.get_by_role('status')).to_contain_text('Бүртгэл амжилттай')
+    user, = rows(site, 'SELECT * FROM users WHERE username = ?', ('newstudent',))
+    assert user['role'] == 'student'
+    assert user['password_hash'] != PASSWORD
+    assert check_password_hash(user['password_hash'], PASSWORD)
+    login(page, site, 'newstudent')
+    expect(page.get_by_role('heading', name='Сайн байна уу, Туршилтын оюутан!')).to_be_visible()
+    # Search with capacity filtering, then book as a group of five.
+    search(page, site, attendees=5)
+    expect(page.locator('#room-1')).to_have_count(0)
+    expect(page.locator('#room-2')).to_have_count(0)
+    expect(page.locator('#room-3')).to_contain_text('6 хүний багтаамжтай')
+    expect(page.locator('#room-3 .status')).to_have_text('Сул')
+    expect(page.locator('#kind-3')).to_have_value('group')
+    expect(page.locator('#people-3')).to_have_value('5')
+    submit_booking(page, 3)
+    expect(page).to_have_url(site.url + '/bookings')
+    expect(page.get_by_role('status')).to_contain_text('амжилттай үүслээ')
+    booking, = bookings(site)
+    assert (booking['user_id'], booking['room_id'], booking['booking_date'],
+            booking['start_minute'], booking['end_minute'], booking['booking_type'],
+            booking['attendees'], booking['status']) == (
+                user['id'], 3, DAY, 540, 600, 'group', 5, 'pending')
+    expect(check_status(page, booking['id'], 'pending')).to_contain_text('B-201')
+    screenshot(page, '017_successful_booking.png')","page.goto(site.url + '/register').status == 200; user['role'] == 'student'; user['password_hash'] != PASSWORD; check_password_hash(user['password_hash'], PASSWORD); (booking['user_id'], booking['room_id'], booking['booking_date'], booking['start_minute'], booking['end_minute'], booking['booking_type'], booking['attendees'], booking['status']) == (user['id'], 3, DAY, 540, 600, 'group', 5, 'pending'); expect(page).to_have_url(site.url + '/login'); expect(page.get_by_role('status')).to_contain_text('Бүртгэл амжилттай'); expect(page.get_by_role('heading', name='Сайн байна уу, Туршилтын оюутан!')).to_be_visible(); expect(page.locator('#room-1')).to_have_count(0); expect(page.locator('#room-2')).to_have_count(0); expect(page.locator('#room-3')).to_contain_text('6 хүний багтаамжтай'); expect(page.locator('#room-3 .status')).to_have_text('Сул'); expect(page.locator('#kind-3')).to_have_value('group'); expect(page.locator('#people-3')).to_have_value('5'); expect(page).to_have_url(site.url + '/bookings'); expect(page.get_by_role('status')).to_contain_text('амжилттай үүслээ'); expect(check_status(page, booking['id'], 'pending')).to_contain_text('B-201'); post_click(page, page.get_by_role('button', name='Бүртгүүлэх', exact=True), '/register', 302); login(page, site, 'newstudent'); search(page, site, attendees=5)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),1.736,tests/system/test_studyroom_system.py,139–173,evidence/final_acceptance/regression.xml
+SYS-02,system,FR-09,conflicting booking,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"live_site, new_context","def test_SYS_02_conflicting_booking(live_site, new_context):
+    site = live_site
+    first, second = browser_page(new_context), browser_page(new_context)
+    login(first, site, 'student1')
+    login(second, site, 'student2')
+    # Both users open the available slot before either submits the form.
+    search(first, site)
+    search(second, site)
+    submit_booking(first)
+    expect(first).to_have_url(site.url + '/bookings')
+    submit_booking(second, status=409)
+    expect(second.get_by_role('heading', name='Анхааруулга')).to_be_visible()
+    expect(second.get_by_text('Сонгосон цаг захиалгатай байна. Өөр цаг сонгоно уу.', exact=True)).to_be_visible()
+    booking, = bookings(site)
+    assert (booking['user_id'], booking['room_id'], booking['status']) == (1, 1, 'pending')
+    screenshot(second, '018_booking_conflict.png')
+    search(second, site)
+    expect(second.locator('#room-1 .status')).to_have_text('Захиалгатай')
+    expect(second.locator('#room-1 form')).to_have_count(0)","(booking['user_id'], booking['room_id'], booking['status']) == (1, 1, 'pending'); expect(first).to_have_url(site.url + '/bookings'); expect(second.get_by_role('heading', name='Анхааруулга')).to_be_visible(); expect(second.get_by_text('Сонгосон цаг захиалгатай байна. Өөр цаг сонгоно уу.', exact=True)).to_be_visible(); expect(second.locator('#room-1 .status')).to_have_text('Захиалгатай'); expect(second.locator('#room-1 form')).to_have_count(0); login(first, site, 'student1'); login(second, site, 'student2'); search(first, site); search(second, site)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),1.359,tests/system/test_studyroom_system.py,176–194,evidence/final_acceptance/regression.xml
+SYS-03,system,FR-14; FR-15,approve and complete,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"live_site, new_context","def test_SYS_03_approve_and_complete(live_site, new_context):
+    site = live_site
+    student, admin = browser_page(new_context), browser_page(new_context)
+    login(student, site, 'student1')
+    create_booking(student, site)
+    booking, = bookings(site)
+    bid = booking['id']
+    login(admin, site, 'admin')
+    assert admin.goto(site.url + '/admin').status == 200
+    row = check_status(admin, bid, 'pending', admin=True)
+    post_click(admin, row.get_by_role('button', name='Батлах', exact=True),
+               f'/admin/bookings/{bid}/approve', 303)
+    expect(admin).to_have_url(site.url + '/admin')
+    row = check_status(admin, bid, 'approved', admin=True)
+    expect(row.get_by_role('button', name='Дуусгах', exact=True)).to_have_count(0)
+    assert student.reload().status == 200
+    check_status(student, bid, 'approved')
+    assert bookings(site)[0]['status'] == 'approved'
+    screenshot(admin, '019_admin_approval.png')
+    # Advance only the injected test clock, then complete the booking.
+    site.clock['now'] = datetime(2030, 1, 15, 10, 0, tzinfo=LOCAL_ZONE)
+    assert admin.reload().status == 200
+    row = check_status(admin, bid, 'approved', admin=True)
+    post_click(admin, row.get_by_role('button', name='Дуусгах', exact=True),
+               f'/admin/bookings/{bid}/complete', 303)
+    check_status(admin, bid, 'completed', admin=True)
+    assert student.reload().status == 200
+    check_status(student, bid, 'completed')
+    assert bookings(site)[0]['status'] == 'completed'","admin.goto(site.url + '/admin').status == 200; student.reload().status == 200; bookings(site)[0]['status'] == 'approved'; admin.reload().status == 200; bookings(site)[0]['status'] == 'completed'; expect(admin).to_have_url(site.url + '/admin'); expect(row.get_by_role('button', name='Дуусгах', exact=True)).to_have_count(0); login(student, site, 'student1'); login(admin, site, 'admin'); post_click(admin, row.get_by_role('button', name='Батлах', exact=True), f'/admin/bookings/{bid}/approve', 303); post_click(admin, row.get_by_role('button', name='Дуусгах', exact=True), f'/admin/bookings/{bid}/complete', 303)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),1.356,tests/system/test_studyroom_system.py,197–225,evidence/final_acceptance/regression.xml
+SYS-04,system,FR-11,cancel booking,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"live_site, new_context","def test_SYS_04_cancel_booking(live_site, new_context):
+    site = live_site
+    page = browser_page(new_context)
+    login(page, site, 'student1')
+    create_booking(page, site)
+    booking, = bookings(site)
+    bid = booking['id']
+    row = check_status(page, bid, 'pending')
+    post_click(page, row.get_by_role('button', name='Цуцлах', exact=True),
+               f'/bookings/{bid}/cancel', 303)
+    row = check_status(page, bid, 'cancelled')
+    expect(row.get_by_role('button', name='Цуцлах', exact=True)).to_have_count(0)
+    assert bookings(site)[0]['status'] == 'cancelled'
+    search(page, site)
+    expect(page.locator('#room-1 .status')).to_have_text('Сул')","bookings(site)[0]['status'] == 'cancelled'; expect(row.get_by_role('button', name='Цуцлах', exact=True)).to_have_count(0); expect(page.locator('#room-1 .status')).to_have_text('Сул'); login(page, site, 'student1'); post_click(page, row.get_by_role('button', name='Цуцлах', exact=True), f'/bookings/{bid}/cancel', 303); search(page, site)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),1.072,tests/system/test_studyroom_system.py,228–242,evidence/final_acceptance/regression.xml
+SYS-05,system,FR-09; FR-14,reject and reuse slot,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"live_site, new_context","def test_SYS_05_reject_and_reuse_slot(live_site, new_context):
+    site = live_site
+    first, admin, second = [browser_page(new_context) for _ in range(3)]
+    login(first, site, 'student1')
+    create_booking(first, site)
+    original, = bookings(site)
+    bid = original['id']
+    login(admin, site, 'admin')
+    assert admin.goto(site.url + '/admin').status == 200
+    row = check_status(admin, bid, 'pending', admin=True)
+    post_click(admin, row.get_by_role('button', name='Татгалзах', exact=True),
+               f'/admin/bookings/{bid}/reject', 303)
+    check_status(admin, bid, 'rejected', admin=True)
+    assert first.reload().status == 200
+    check_status(first, bid, 'rejected')
+    login(second, site, 'student2')
+    create_booking(second, site)
+    original, replacement = bookings(site)
+    assert (original['status'], replacement['status']) == ('rejected', 'pending')
+    assert (replacement['user_id'], replacement['room_id'], replacement['booking_date'],
+            replacement['start_minute'], replacement['end_minute']) == (2, 1, DAY, 540, 600)
+    check_status(second, replacement['id'], 'pending')
+    expect(second.locator(f'#booking-{bid}')).to_have_count(0)","admin.goto(site.url + '/admin').status == 200; first.reload().status == 200; (original['status'], replacement['status']) == ('rejected', 'pending'); (replacement['user_id'], replacement['room_id'], replacement['booking_date'], replacement['start_minute'], replacement['end_minute']) == (2, 1, DAY, 540, 600); expect(second.locator(f'#booking-{bid}')).to_have_count(0); login(first, site, 'student1'); login(admin, site, 'admin'); post_click(admin, row.get_by_role('button', name='Татгалзах', exact=True), f'/admin/bookings/{bid}/reject', 303); login(second, site, 'student2')",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),1.530,tests/system/test_studyroom_system.py,245–267,evidence/final_acceptance/regression.xml
+SYS-06,system,FR-07,invalid duration,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"live_site, new_context","def test_SYS_06_invalid_duration(live_site, new_context):
+    site = live_site
+    page = browser_page(new_context)
+    login(page, site, 'student1')
+    search(page, site, end='09:29')
+    submit_booking(page, status=400)
+    expect(page.get_by_role('heading', name='Анхааруулга')).to_be_visible()
+    expect(page.get_by_text('Захиалгын хугацааг тохируулна уу.', exact=True)).to_be_visible()
+    assert bookings(site) == []","bookings(site) == []; expect(page.get_by_role('heading', name='Анхааруулга')).to_be_visible(); expect(page.get_by_text('Захиалгын хугацааг тохируулна уу.', exact=True)).to_be_visible(); login(page, site, 'student1'); search(page, site, end='09:29')",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.928,tests/system/test_studyroom_system.py,270–278,evidence/final_acceptance/regression.xml
+SYS-07,system,FR-02,invalid login,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"live_site, new_context","def test_SYS_07_invalid_login(live_site, new_context):
+    site = live_site
+    page = browser_page(new_context)
+    login(page, site, 'student1', password='incorrect-test-password', status=401)
+    expect(page.get_by_role('alert')).to_contain_text('Хэрэглэгчийн нэр эсвэл нууц үг буруу байна.')
+    expect(page.get_by_role('button', name='Гарах', exact=True)).to_have_count(0)
+    page.goto(site.url + '/dashboard')
+    expect(page).to_have_url(site.url + '/login')","expect(page.get_by_role('alert')).to_contain_text('Хэрэглэгчийн нэр эсвэл нууц үг буруу байна.'); expect(page.get_by_role('button', name='Гарах', exact=True)).to_have_count(0); expect(page).to_have_url(site.url + '/login'); login(page, site, 'student1', password='incorrect-test-password', status=401)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.767,tests/system/test_studyroom_system.py,281–288,evidence/final_acceptance/regression.xml
+SYS-08,system,NFR-05,access control,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"live_site, new_context","def test_SYS_08_access_control(live_site, new_context):
+    site = live_site
+    anonymous, student = browser_page(new_context), browser_page(new_context)
+    with anonymous.expect_response(lambda response:
+            urlsplit(response.url).path == '/rooms'
+            and response.request.method == 'GET') as info:
+        anonymous.goto(site.url + '/rooms')
+    assert info.value.status == 302
+    expect(anonymous).to_have_url(site.url + '/login')
+    login(student, site, 'student1')
+    expect(student.get_by_role('link', name='Удирдлага', exact=True)).to_have_count(0)
+    assert student.goto(site.url + '/admin').status == 403
+    expect(student.get_by_text('Энэ хэсэгт хандах эрх хүрэлцэхгүй байна.', exact=True)).to_be_visible()
+    expect(student.locator('#new-name')).to_have_count(0)
+    assert bookings(site) == []","info.value.status == 302; student.goto(site.url + '/admin').status == 403; bookings(site) == []; expect(anonymous).to_have_url(site.url + '/login'); expect(student.get_by_role('link', name='Удирдлага', exact=True)).to_have_count(0); expect(student.get_by_text('Энэ хэсэгт хандах эрх хүрэлцэхгүй байна.', exact=True)).to_be_visible(); expect(student.locator('#new-name')).to_have_count(0); login(student, site, 'student1')",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.860,tests/system/test_studyroom_system.py,291–305,evidence/final_acceptance/regression.xml
+SYS-09,system,FR-04; FR-12; FR-13,room management,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"live_site, new_context","def test_SYS_09_room_management(live_site, new_context):
+    site = live_site
+    admin, student = browser_page(new_context), browser_page(new_context)
+    login(admin, site, 'admin')
+    assert admin.goto(site.url + '/admin').status == 200
+    admin.locator('#new-name').fill('C-301')
+    admin.locator('#new-capacity').fill('6')
+    post_click(admin, admin.get_by_role('button', name='Өрөө нэмэх', exact=True),
+               '/admin/rooms/create', 303)
+    room, = rows(site, 'SELECT * FROM rooms WHERE name = ?', ('C-301',))
+    rid = room['id']
+    assert (room['capacity'], room['is_active']) == (6, 1)
+    expect(admin.locator(f'#admin-room-{rid} .status')).to_have_text('Идэвхтэй')
+    login(student, site, 'student1')
+    search(student, site, attendees=5)
+    expect(student.locator(f'#room-{rid}')).to_be_visible()
+    card = admin.locator(f'#admin-room-{rid}')
+    card.locator('select[name=is_active]').select_option('0')
+    post_click(admin, card.get_by_role('button', name='Хадгалах', exact=True),
+               f'/admin/rooms/{rid}/update', 303)
+    expect(admin.locator(f'#admin-room-{rid} .status')).to_have_text('Идэвхгүй')
+    assert rows(site, 'SELECT is_active FROM rooms WHERE id = ?', (rid,))[0]['is_active'] == 0
+    assert student.reload().status == 200
+    expect(student.locator(f'#room-{rid}')).to_have_count(0)","admin.goto(site.url + '/admin').status == 200; (room['capacity'], room['is_active']) == (6, 1); rows(site, 'SELECT is_active FROM rooms WHERE id = ?', (rid,))[0]['is_active'] == 0; student.reload().status == 200; expect(admin.locator(f'#admin-room-{rid} .status')).to_have_text('Идэвхтэй'); expect(student.locator(f'#room-{rid}')).to_be_visible(); expect(admin.locator(f'#admin-room-{rid} .status')).to_have_text('Идэвхгүй'); expect(student.locator(f'#room-{rid}')).to_have_count(0); login(admin, site, 'admin'); post_click(admin, admin.get_by_role('button', name='Өрөө нэмэх', exact=True), '/admin/rooms/create', 303); login(student, site, 'student1'); search(student, site, attendees=5); post_click(admin, card.get_by_role('button', name='Хадгалах', exact=True), f'/admin/rooms/{rid}/update', 303)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),1.201,tests/system/test_studyroom_system.py,308–331,evidence/final_acceptance/regression.xml
+SYS-10,system,FR-03,logout,Тестийн биед өгсөн өгөгдөл; эх кодыг үзнэ.,"live_site, new_context","def test_SYS_10_logout(live_site, new_context):
+    site = live_site
+    page = browser_page(new_context)
+    login(page, site, 'student1')
+    post_click(page, page.get_by_role('button', name='Гарах', exact=True), '/logout', 302)
+    expect(page).to_have_url(site.url + '/login')
+    expect(page.get_by_role('button', name='Гарах', exact=True)).to_have_count(0)
+    with page.expect_response(lambda response:
+            urlsplit(response.url).path == '/bookings'
+            and response.request.method == 'GET') as info:
+        page.goto(site.url + '/bookings')
+    assert info.value.status == 302
+    expect(page).to_have_url(site.url + '/login')","info.value.status == 302; expect(page).to_have_url(site.url + '/login'); expect(page.get_by_role('button', name='Гарах', exact=True)).to_have_count(0); login(page, site, 'student1'); post_click(page, page.get_by_role('button', name='Гарах', exact=True), '/logout', 302)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),0.846,tests/system/test_studyroom_system.py,334–346,evidence/final_acceptance/regression.xml
+UI-01,system,NFR-08,UI registration to booking,width=360; height=800,"live_site, new_context","def test_UI_registration_to_booking(live_site, new_context, width, height):
+    import json
+    site = live_site
+    page = new_context(viewport={'width': width, 'height': height},
+                       device_scale_factor=1,
+                       is_mobile=(width == 360),
+                       has_touch=(width == 360)).new_page()
+    measurements = []
+
+    def measure(stage):
+        page.wait_for_load_state('load')
+        data = page.evaluate('''() => ({
+            viewport: window.innerWidth,
+            rootWidth: document.documentElement.clientWidth,
+            documentWidth: Math.max(document.documentElement.scrollWidth,
+                                    document.body.scrollWidth),
+            language: document.documentElement.lang
+        })''')
+        overflow = max(0, data['documentWidth'] - data['rootWidth'])
+        data.update(stage=stage, expectedWidth=width, overflow=overflow)
+        print('UI measurement:', json.dumps(data, ensure_ascii=False))
+        measurements.append(data)
+        assert data['viewport'] == width, data
+        assert 0 < data['rootWidth'] <= width, data
+        assert overflow <= 1, data
+        assert data['language'] == 'mn', data
+
+    assert page.goto(site.url + '/register').status == 200
+    expect(page.get_by_role('heading', name='Бүртгэл үүсгэх')).to_be_visible()
+    measure('register')
+    page.get_by_label('Таны нэр', exact=True).fill('Дэлгэцийн тест')
+    page.get_by_label('Хэрэглэгчийн нэр', exact=True).fill('viewportstudent')
+    page.keyboard.press('Tab')
+    expect(page.locator('#password')).to_be_focused()
+    page.keyboard.type(PASSWORD)
+    post_click(page, page.get_by_role('button', name='Бүртгүүлэх', exact=True),
+               '/register', 302)
+    expect(page).to_have_url(site.url + '/login')
+    expect(page.get_by_role('status')).to_contain_text('Бүртгэл амжилттай')
+    measure('login')
+    login(page, site, 'viewportstudent')
+    expect(page.get_by_role('heading', name='Сайн байна уу, Дэлгэцийн тест!')).to_be_visible()
+    measure('dashboard')
+    page.locator('nav').get_by_role('link', name='Өрөө хайх', exact=True).click()
+    expect(page).to_have_url(site.url + '/rooms')
+    search(page, site, attendees=1)
+    expect(page.locator('#room-1 .status')).to_have_text('Сул')
+    expect(page.locator('#room-3 .status')).to_have_text('Сул')
+    expect(page.locator('#room-2')).to_have_count(0)
+    measure('rooms')
+    page.evaluate('window.scrollTo(0, 0)')
+    picture = page.screenshot(full_page=True, animations='disabled')
+    submit_booking(page, room_id=1)
+    expect(page).to_have_url(site.url + '/bookings')
+    expect(page.get_by_role('status')).to_contain_text('амжилттай үүслээ')
+    booking, = bookings(site)
+    user, = rows(site, 'SELECT id FROM users WHERE username = ?', ('viewportstudent',))
+    assert (booking['user_id'], booking['room_id'], booking['booking_date'],
+            booking['start_minute'], booking['end_minute'], booking['booking_type'],
+            booking['attendees'], booking['status']) == (
+                user['id'], 1, DAY, 540, 600, 'individual', 1, 'pending')
+    check_status(page, booking['id'], 'pending')
+    measure('bookings')
+    SHOTS.mkdir(parents=True, exist_ok=True)
+    name = '020_responsive_360.png' if width == 360 else '021_responsive_1440.png'
+    (SHOTS / name).write_bytes(picture)
+    out = ROOT / 'evidence/responsive'
+    out.mkdir(parents=True, exist_ok=True)
+    (out / f'viewport_{width}.json').write_text(json.dumps({
+        'test_id': 'UI-01' if width == 360 else 'UI-02',
+        'width': width, 'height': height, 'pages': measurements,
+        'booking_status': booking['status'], 'result': 'PASS',
+        'screenshot': name,
+    }, ensure_ascii=False, indent=2), encoding='utf-8')","page.goto(site.url + '/register').status == 200; (booking['user_id'], booking['room_id'], booking['booking_date'], booking['start_minute'], booking['end_minute'], booking['booking_type'], booking['attendees'], booking['status']) == (user['id'], 1, DAY, 540, 600, 'individual', 1, 'pending'); data['viewport'] == width; 0 < data['rootWidth'] <= width; overflow <= 1; data['language'] == 'mn'; expect(page.get_by_role('heading', name='Бүртгэл үүсгэх')).to_be_visible(); expect(page.locator('#password')).to_be_focused(); expect(page).to_have_url(site.url + '/login'); expect(page.get_by_role('status')).to_contain_text('Бүртгэл амжилттай'); expect(page.get_by_role('heading', name='Сайн байна уу, Дэлгэцийн тест!')).to_be_visible(); expect(page).to_have_url(site.url + '/rooms'); expect(page.locator('#room-1 .status')).to_have_text('Сул'); expect(page.locator('#room-3 .status')).to_have_text('Сул'); expect(page.locator('#room-2')).to_have_count(0); expect(page).to_have_url(site.url + '/bookings'); expect(page.get_by_role('status')).to_contain_text('амжилттай үүслээ'); post_click(page, page.get_by_role('button', name='Бүртгүүлэх', exact=True), '/register', 302); login(page, site, 'viewportstudent'); search(page, site, attendees=1)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),1.192,tests/system/test_studyroom_system.py,354–427,evidence/final_acceptance/regression.xml
+UI-02,system,NFR-08,UI registration to booking,width=1440; height=900,"live_site, new_context","def test_UI_registration_to_booking(live_site, new_context, width, height):
+    import json
+    site = live_site
+    page = new_context(viewport={'width': width, 'height': height},
+                       device_scale_factor=1,
+                       is_mobile=(width == 360),
+                       has_touch=(width == 360)).new_page()
+    measurements = []
+
+    def measure(stage):
+        page.wait_for_load_state('load')
+        data = page.evaluate('''() => ({
+            viewport: window.innerWidth,
+            rootWidth: document.documentElement.clientWidth,
+            documentWidth: Math.max(document.documentElement.scrollWidth,
+                                    document.body.scrollWidth),
+            language: document.documentElement.lang
+        })''')
+        overflow = max(0, data['documentWidth'] - data['rootWidth'])
+        data.update(stage=stage, expectedWidth=width, overflow=overflow)
+        print('UI measurement:', json.dumps(data, ensure_ascii=False))
+        measurements.append(data)
+        assert data['viewport'] == width, data
+        assert 0 < data['rootWidth'] <= width, data
+        assert overflow <= 1, data
+        assert data['language'] == 'mn', data
+
+    assert page.goto(site.url + '/register').status == 200
+    expect(page.get_by_role('heading', name='Бүртгэл үүсгэх')).to_be_visible()
+    measure('register')
+    page.get_by_label('Таны нэр', exact=True).fill('Дэлгэцийн тест')
+    page.get_by_label('Хэрэглэгчийн нэр', exact=True).fill('viewportstudent')
+    page.keyboard.press('Tab')
+    expect(page.locator('#password')).to_be_focused()
+    page.keyboard.type(PASSWORD)
+    post_click(page, page.get_by_role('button', name='Бүртгүүлэх', exact=True),
+               '/register', 302)
+    expect(page).to_have_url(site.url + '/login')
+    expect(page.get_by_role('status')).to_contain_text('Бүртгэл амжилттай')
+    measure('login')
+    login(page, site, 'viewportstudent')
+    expect(page.get_by_role('heading', name='Сайн байна уу, Дэлгэцийн тест!')).to_be_visible()
+    measure('dashboard')
+    page.locator('nav').get_by_role('link', name='Өрөө хайх', exact=True).click()
+    expect(page).to_have_url(site.url + '/rooms')
+    search(page, site, attendees=1)
+    expect(page.locator('#room-1 .status')).to_have_text('Сул')
+    expect(page.locator('#room-3 .status')).to_have_text('Сул')
+    expect(page.locator('#room-2')).to_have_count(0)
+    measure('rooms')
+    page.evaluate('window.scrollTo(0, 0)')
+    picture = page.screenshot(full_page=True, animations='disabled')
+    submit_booking(page, room_id=1)
+    expect(page).to_have_url(site.url + '/bookings')
+    expect(page.get_by_role('status')).to_contain_text('амжилттай үүслээ')
+    booking, = bookings(site)
+    user, = rows(site, 'SELECT id FROM users WHERE username = ?', ('viewportstudent',))
+    assert (booking['user_id'], booking['room_id'], booking['booking_date'],
+            booking['start_minute'], booking['end_minute'], booking['booking_type'],
+            booking['attendees'], booking['status']) == (
+                user['id'], 1, DAY, 540, 600, 'individual', 1, 'pending')
+    check_status(page, booking['id'], 'pending')
+    measure('bookings')
+    SHOTS.mkdir(parents=True, exist_ok=True)
+    name = '020_responsive_360.png' if width == 360 else '021_responsive_1440.png'
+    (SHOTS / name).write_bytes(picture)
+    out = ROOT / 'evidence/responsive'
+    out.mkdir(parents=True, exist_ok=True)
+    (out / f'viewport_{width}.json').write_text(json.dumps({
+        'test_id': 'UI-01' if width == 360 else 'UI-02',
+        'width': width, 'height': height, 'pages': measurements,
+        'booking_status': booking['status'], 'result': 'PASS',
+        'screenshot': name,
+    }, ensure_ascii=False, indent=2), encoding='utf-8')","page.goto(site.url + '/register').status == 200; (booking['user_id'], booking['room_id'], booking['booking_date'], booking['start_minute'], booking['end_minute'], booking['booking_type'], booking['attendees'], booking['status']) == (user['id'], 1, DAY, 540, 600, 'individual', 1, 'pending'); data['viewport'] == width; 0 < data['rootWidth'] <= width; overflow <= 1; data['language'] == 'mn'; expect(page.get_by_role('heading', name='Бүртгэл үүсгэх')).to_be_visible(); expect(page.locator('#password')).to_be_focused(); expect(page).to_have_url(site.url + '/login'); expect(page.get_by_role('status')).to_contain_text('Бүртгэл амжилттай'); expect(page.get_by_role('heading', name='Сайн байна уу, Дэлгэцийн тест!')).to_be_visible(); expect(page).to_have_url(site.url + '/rooms'); expect(page.locator('#room-1 .status')).to_have_text('Сул'); expect(page.locator('#room-3 .status')).to_have_text('Сул'); expect(page.locator('#room-2')).to_have_count(0); expect(page).to_have_url(site.url + '/bookings'); expect(page.get_by_role('status')).to_contain_text('амжилттай үүслээ'); post_click(page, page.get_by_role('button', name='Бүртгүүлэх', exact=True), '/register', 302); login(page, site, 'viewportstudent'); search(page, site, attendees=1)",Тестийн fixture-ийн teardown; түр өгөгдлийн сан/браузерын context-ийг тухайн тестийн кодын дагуу тусгаарлана.,PASS (XML: failure/error/skipped байхгүй; хүлээгдсэн шалгалтууд биелсэн),1.176,tests/system/test_studyroom_system.py,354–427,evidence/final_acceptance/regression.xml

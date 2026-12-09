@@ -1,0 +1,5 @@
+﻿scenario_id,requirement_ids,result,evidence_folder,observed_result
+PERF-01,NFR-01,PASS,evidence/performance/load50_20261209_183913,5765 хүсэлт; 5665 унших; унших P95 13 ms; 0 алдаа; оргил 50 хэрэглэгч
+REL-01,NFR-02,PASS,evidence/reliability/endurance_20261209_185807,88593 хүсэлт; 88493 унших; унших P95 16 ms; 0 алдаа; оргил 50 хэрэглэгч
+REL-02,NFR-03,PASS,evidence/reliability/endurance_20261209_185807,1800/1800 HTTP 200; 100%; процессын өөрчлөлт 0; 30 минут
+REC-01,NFR-03,PASS,evidence/reliability/recovery_20261209_193849_537749,3/3; гар аргаар сэргээсэн; 36 HTTP 503; integrity ба мөрийн тоо хадгалагдсан

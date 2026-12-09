@@ -1,0 +1,80 @@
+﻿test_id,method,source,function,input,expected,result
+UT-001,EP / BVA,tests/unit/test_booking_policy.py,test_individual_duration,minutes=29,False,PASS
+UT-002,EP / BVA,tests/unit/test_booking_policy.py,test_individual_duration,minutes=30,True,PASS
+UT-003,EP / BVA,tests/unit/test_booking_policy.py,test_individual_duration,minutes=31,True,PASS
+UT-004,EP / BVA,tests/unit/test_booking_policy.py,test_individual_duration,minutes=119,True,PASS
+UT-005,EP / BVA,tests/unit/test_booking_policy.py,test_individual_duration,minutes=120,True,PASS
+UT-006,EP / BVA,tests/unit/test_booking_policy.py,test_individual_duration,minutes=121,False,PASS
+UT-007,EP / BVA,tests/unit/test_booking_policy.py,test_group_duration,minutes=29,False,PASS
+UT-008,EP / BVA,tests/unit/test_booking_policy.py,test_group_duration,minutes=30,True,PASS
+UT-009,EP / BVA,tests/unit/test_booking_policy.py,test_group_duration,minutes=31,True,PASS
+UT-010,EP / BVA,tests/unit/test_booking_policy.py,test_group_duration,minutes=89,True,PASS
+UT-011,EP / BVA,tests/unit/test_booking_policy.py,test_group_duration,minutes=90,True,PASS
+UT-012,EP / BVA,tests/unit/test_booking_policy.py,test_group_duration,minutes=91,False,PASS
+UT-013,EP,tests/unit/test_booking_validation.py,test_invalid_duration_type,policy=IndividualBookingPolicy(); minutes=60.5,False,PASS
+UT-014,EP,tests/unit/test_booking_validation.py,test_invalid_duration_type,policy=IndividualBookingPolicy(); minutes='60',False,PASS
+UT-015,EP,tests/unit/test_booking_validation.py,test_invalid_duration_type,policy=IndividualBookingPolicy(); minutes=None,False,PASS
+UT-016,EP,tests/unit/test_booking_validation.py,test_invalid_duration_type,policy=IndividualBookingPolicy(); minutes=True,False,PASS
+UT-017,EP,tests/unit/test_booking_validation.py,test_invalid_duration_type,policy=GroupBookingPolicy(); minutes=60.5,False,PASS
+UT-018,EP,tests/unit/test_booking_validation.py,test_invalid_duration_type,policy=GroupBookingPolicy(); minutes='60',False,PASS
+UT-019,EP,tests/unit/test_booking_validation.py,test_invalid_duration_type,policy=GroupBookingPolicy(); minutes=None,False,PASS
+UT-020,EP,tests/unit/test_booking_validation.py,test_invalid_duration_type,policy=GroupBookingPolicy(); minutes=True,False,PASS
+UT-021,Overlap testing,tests/unit/test_booking_validation.py,test_booking_overlap,start=480; end=570,True,PASS
+UT-022,Overlap testing,tests/unit/test_booking_validation.py,test_booking_overlap,start=630; end=720,True,PASS
+UT-023,Overlap testing,tests/unit/test_booking_validation.py,test_booking_overlap,start=570; end=600,True,PASS
+UT-024,Overlap testing,tests/unit/test_booking_validation.py,test_booking_overlap,start=480; end=720,True,PASS
+UT-025,Overlap testing,tests/unit/test_booking_validation.py,test_booking_overlap,start=540; end=660,True,PASS
+UT-026,Overlap testing,tests/unit/test_booking_validation.py,test_booking_overlap,start=480; end=540,False,PASS
+UT-027,Overlap testing,tests/unit/test_booking_validation.py,test_booking_overlap,start=660; end=720,False,PASS
+UT-028,Overlap testing,tests/unit/test_booking_validation.py,test_booking_overlap,start=420; end=480,False,PASS
+UT-029,Overlap testing,tests/unit/test_booking_validation.py,test_booking_overlap,start=720; end=780,False,PASS
+UT-030,EP,tests/unit/test_booking_validation.py,test_invalid_time_interval,first_start=540; first_end=540; second_start=600; second_end=660,ValueError,PASS
+UT-031,EP,tests/unit/test_booking_validation.py,test_invalid_time_interval,first_start=660; first_end=540; second_start=600; second_end=720,ValueError,PASS
+UT-032,EP,tests/unit/test_booking_validation.py,test_invalid_time_interval,first_start=-1; first_end=60; second_start=540; second_end=660,ValueError,PASS
+UT-033,EP,tests/unit/test_booking_validation.py,test_invalid_time_interval,first_start=540; first_end=660; second_start=720; second_end=1441,ValueError,PASS
+UT-034,EP,tests/unit/test_booking_validation.py,test_invalid_time_interval,first_start=540.5; first_end=660; second_start=600; second_end=720,ValueError,PASS
+UT-035,Input validation,tests/unit/test_booking_request.py,test_booking_request,kind='individual'; start=480; end=510; attendees=1; capacity=4,'OK',PASS
+UT-036,Input validation,tests/unit/test_booking_request.py,test_booking_request,kind='individual'; start=1080; end=1200; attendees=1; capacity=4,'OK',PASS
+UT-037,Input validation,tests/unit/test_booking_request.py,test_booking_request,kind='group'; start=1110; end=1200; attendees=4; capacity=4,'OK',PASS
+UT-038,Input validation,tests/unit/test_booking_request.py,test_booking_request,kind='group'; start=540; end=570; attendees=2; capacity=4,'OK',PASS
+UT-039,Input validation,tests/unit/test_booking_request.py,test_booking_request,kind='individual'; start=479; end=509; attendees=1; capacity=4,'INVALID_TIME',PASS
+UT-040,Input validation,tests/unit/test_booking_request.py,test_booking_request,kind='individual'; start=1171; end=1201; attendees=1; capacity=4,'INVALID_TIME',PASS
+UT-041,Input validation,tests/unit/test_booking_request.py,test_booking_request,kind='individual'; start=600; end=600; attendees=1; capacity=4,'INVALID_TIME',PASS
+UT-042,Input validation,tests/unit/test_booking_request.py,test_booking_request,kind='individual'; start=660; end=600; attendees=1; capacity=4,'INVALID_TIME',PASS
+UT-043,Input validation,tests/unit/test_booking_request.py,test_booking_request,kind='individual'; start='540'; end=600; attendees=1; capacity=4,'INVALID_TIME',PASS
+UT-044,Input validation,tests/unit/test_booking_request.py,test_booking_request,kind='individual'; start=540; end=600.5; attendees=1; capacity=4,'INVALID_TIME',PASS
+UT-045,Input validation,tests/unit/test_booking_request.py,test_booking_request,kind='individual'; start=540; end=569; attendees=1; capacity=4,'INVALID_DURATION',PASS
+UT-046,Input validation,tests/unit/test_booking_request.py,test_booking_request,kind='individual'; start=540; end=661; attendees=1; capacity=4,'INVALID_DURATION',PASS
+UT-047,Input validation,tests/unit/test_booking_request.py,test_booking_request,kind='group'; start=540; end=631; attendees=2; capacity=4,'INVALID_DURATION',PASS
+UT-048,Input validation,tests/unit/test_booking_request.py,test_booking_request,kind='individual'; start=540; end=600; attendees=2; capacity=4,'INVALID_ATTENDEES',PASS
+UT-049,Input validation,tests/unit/test_booking_request.py,test_booking_request,kind='group'; start=540; end=600; attendees=1; capacity=4,'INVALID_ATTENDEES',PASS
+UT-050,Input validation,tests/unit/test_booking_request.py,test_booking_request,kind='group'; start=540; end=600; attendees=5; capacity=4,'INVALID_ATTENDEES',PASS
+UT-051,Input validation,tests/unit/test_booking_request.py,test_booking_request,kind='group'; start=540; end=600; attendees=0; capacity=4,'INVALID_ATTENDEES',PASS
+UT-052,Input validation,tests/unit/test_booking_request.py,test_booking_request,kind='group'; start=540; end=600; attendees=2; capacity=1,'INVALID_ATTENDEES',PASS
+UT-053,Input validation,tests/unit/test_booking_request.py,test_booking_request,kind='group'; start=540; end=600; attendees='2'; capacity=4,'INVALID_ATTENDEES',PASS
+UT-054,Input validation,tests/unit/test_booking_request.py,test_booking_request,kind='group'; start=540; end=600; attendees=2; capacity=True,'INVALID_CAPACITY',PASS
+UT-055,Input validation,tests/unit/test_booking_request.py,test_booking_request,kind='unknown'; start=540; end=600; attendees=1; capacity=4,'INVALID_BOOKING_TYPE',PASS
+UT-056,Input validation,tests/unit/test_booking_request.py,test_booking_request,kind='group'; start=540; end=600; attendees=True; capacity=4,'INVALID_ATTENDEES',PASS
+UT-057,Input validation,tests/unit/test_booking_request.py,test_booking_request,kind='individual'; start=540; end=600; attendees=1; capacity=0,'INVALID_CAPACITY',PASS
+UT-058,State transition,tests/unit/test_booking_state.py,test_booking_state_transition,status='pending'; action='approve','approved',PASS
+UT-059,State transition,tests/unit/test_booking_state.py,test_booking_state_transition,status='pending'; action='reject','rejected',PASS
+UT-060,State transition,tests/unit/test_booking_state.py,test_booking_state_transition,status='pending'; action='cancel','cancelled',PASS
+UT-061,State transition,tests/unit/test_booking_state.py,test_booking_state_transition,status='pending'; action='complete',ValueError: INVALID_TRANSITION,PASS
+UT-062,State transition,tests/unit/test_booking_state.py,test_booking_state_transition,status='approved'; action='approve',ValueError: INVALID_TRANSITION,PASS
+UT-063,State transition,tests/unit/test_booking_state.py,test_booking_state_transition,status='approved'; action='reject',ValueError: INVALID_TRANSITION,PASS
+UT-064,State transition,tests/unit/test_booking_state.py,test_booking_state_transition,status='approved'; action='cancel','cancelled',PASS
+UT-065,State transition,tests/unit/test_booking_state.py,test_booking_state_transition,status='approved'; action='complete','completed',PASS
+UT-066,State transition,tests/unit/test_booking_state.py,test_booking_state_transition,status='rejected'; action='approve',ValueError: INVALID_TRANSITION,PASS
+UT-067,State transition,tests/unit/test_booking_state.py,test_booking_state_transition,status='rejected'; action='reject',ValueError: INVALID_TRANSITION,PASS
+UT-068,State transition,tests/unit/test_booking_state.py,test_booking_state_transition,status='rejected'; action='cancel',ValueError: INVALID_TRANSITION,PASS
+UT-069,State transition,tests/unit/test_booking_state.py,test_booking_state_transition,status='rejected'; action='complete',ValueError: INVALID_TRANSITION,PASS
+UT-070,State transition,tests/unit/test_booking_state.py,test_booking_state_transition,status='cancelled'; action='approve',ValueError: INVALID_TRANSITION,PASS
+UT-071,State transition,tests/unit/test_booking_state.py,test_booking_state_transition,status='cancelled'; action='reject',ValueError: INVALID_TRANSITION,PASS
+UT-072,State transition,tests/unit/test_booking_state.py,test_booking_state_transition,status='cancelled'; action='cancel',ValueError: INVALID_TRANSITION,PASS
+UT-073,State transition,tests/unit/test_booking_state.py,test_booking_state_transition,status='cancelled'; action='complete',ValueError: INVALID_TRANSITION,PASS
+UT-074,State transition,tests/unit/test_booking_state.py,test_booking_state_transition,status='completed'; action='approve',ValueError: INVALID_TRANSITION,PASS
+UT-075,State transition,tests/unit/test_booking_state.py,test_booking_state_transition,status='completed'; action='reject',ValueError: INVALID_TRANSITION,PASS
+UT-076,State transition,tests/unit/test_booking_state.py,test_booking_state_transition,status='completed'; action='cancel',ValueError: INVALID_TRANSITION,PASS
+UT-077,State transition,tests/unit/test_booking_state.py,test_booking_state_transition,status='completed'; action='complete',ValueError: INVALID_TRANSITION,PASS
+UT-078,State transition,tests/unit/test_booking_state.py,test_booking_state_transition,status='unknown'; action='approve',ValueError: INVALID_TRANSITION,PASS
+UT-079,State transition,tests/unit/test_booking_state.py,test_booking_state_transition,status='pending'; action='unknown',ValueError: INVALID_TRANSITION,PASS

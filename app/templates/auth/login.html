@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block title %}Нэвтрэх — StudyRoom{% endblock %}
+
+{% block content %}
+<section class="auth-card">
+    <p class="eyebrow">StudyRoom</p>
+    <h1>Сайн байна уу!</h1>
+    <p class="muted">Сургалтын өрөөгөө захиалахын тулд нэвтэрнэ үү.</p>
+
+    <form method="post">
+        <input type="hidden" name="csrf_token"
+               value="{{ csrf_token() }}">
+
+        <label for="username">Хэрэглэгчийн нэр</label>
+        <input id="username" name="username" required
+               maxlength="32" autocomplete="username">
+
+        <label for="password">Нууц үг</label>
+        <input id="password" name="password" type="password"
+               required maxlength="128"
+               autocomplete="current-password">
+
+        <button type="submit">Нэвтрэх</button>
+    </form>
+
+    <p class="bottom-link">
+        Шинэ хэрэглэгч үү?
+        <a href="{{ url_for('auth.register') }}">Бүртгүүлэх</a>
+    </p>
+</section>
+{% endblock %}

@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+
+{% block title %}Миний захиалга — StudyRoom{% endblock %}
+
+{% block content %}
+<div class="page-heading">
+    <div>
+        <h1>Миний захиалга</h1>
+        <p class="muted">Захиалгын түүх болон одоогийн төлөв.</p>
+    </div>
+
+    <a class="button-link" href="{{ url_for('booking.rooms') }}">
+        Шинэ захиалга
+    </a>
+</div>
+
+<section class="panel">
+    {% if bookings %}
+    <div class="table-scroll">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>Дугаар</th>
+                    <th>Өрөө</th>
+                    <th>Огноо</th>
+                    <th>Цаг</th>
+                    <th>Хүний тоо</th>
+                    <th>Төлөв</th>
+                    <th>Үйлдэл</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                {% for booking in bookings %}
+                <tr id="booking-{{ booking.id }}">
+                    <td>#{{ booking.id }}</td>
+                    <td>{{ booking.room_name }}</td>
+                    <td>{{ booking.booking_date }}</td>
+                    <td>
+                        {{ booking.start_text }}–{{ booking.end_text }}
+                    </td>
+                    <td>{{ booking.attendees }}</td>
+                    <td>
+                        <span class="status {{ booking.status }}">
+                            {{ booking.status_name }}
+                        </span>
+                    </td>
+                    <td>
+                        {% if booking.can_cancel %}
+                        <form method="post"
+                              action="{{ url_for(
+                                'booking.cancel',
+                                booking_id=booking.id
+                              ) }}">
+                            <input type="hidden" name="csrf_token"
+                                   value="{{ csrf_token() }}">
+                            <button class="cancel-button" type="submit">
+                                Цуцлах
+                            </button>
+                        </form>
+                        {% else %}
+                        —
+                        {% endif %}
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    {% else %}
+        <h2>Таны захиалгын түүх хоосон байна.</h2>
+        <p>Сургалтын өрөөгөө сонгон захиалаарай.</p>
+    {% endif %}
+</section>
+{% endblock %}

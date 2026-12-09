@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block title %}Бүртгүүлэх — StudyRoom{% endblock %}
+
+{% block content %}
+<section class="auth-card">
+    <p class="eyebrow">StudyRoom</p>
+    <h1>Бүртгэл үүсгэх</h1>
+    <p class="muted">Сургалтын өрөө захиалах эрхтэй болоорой.</p>
+
+    <form method="post">
+        <input type="hidden" name="csrf_token"
+               value="{{ csrf_token() }}">
+
+        <label for="display_name">Таны нэр</label>
+        <input id="display_name" name="display_name"
+               required minlength="2" maxlength="80"
+               autocomplete="name">
+
+        <label for="username">Хэрэглэгчийн нэр</label>
+        <input id="username" name="username"
+               required minlength="3" maxlength="32"
+               pattern="[A-Za-z0-9_.]{3,32}"
+               autocomplete="username">
+
+        <label for="password">Нууц үг</label>
+        <input id="password" name="password" type="password"
+               required minlength="15" maxlength="128"
+               autocomplete="new-password">
+
+        <p class="hint">Хамгийн багадаа 15 тэмдэгт оруулна уу.</p>
+
+        <button type="submit">Бүртгүүлэх</button>
+    </form>
+
+    <p class="bottom-link">
+        Бүртгэлтэй юу?
+        <a href="{{ url_for('auth.login') }}">Нэвтрэх</a>
+    </p>
+</section>
+{% endblock %}

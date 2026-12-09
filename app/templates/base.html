@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="mn">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}StudyRoom{% endblock %}</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/main.css') }}">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a class="brand" href="{{ url_for('index') }}">StudyRoom</a>
+
+            <div class="nav-links">
+                {% if g.user %}
+                    <a href="{{ url_for('dashboard') }}">Нүүр</a>
+                    {% if g.user.role == 'student' %}
+                        <a href="{{ url_for('booking.rooms') }}">Өрөө хайх</a>
+                        <a href="{{ url_for('booking.my_bookings') }}">Миний захиалга</a>
+                    {% endif %}
+                    {% if g.user.role == 'admin' %}
+                        <a href="{{ url_for('admin') }}">Удирдлага</a>
+                    {% endif %}
+                    <form method="post" action="{{ url_for('auth.logout') }}">
+                        <input type="hidden" name="csrf_token"
+                               value="{{ csrf_token() }}">
+                        <button class="secondary" type="submit">Гарах</button>
+                    </form>
+                {% else %}
+                    <a href="{{ url_for('auth.login') }}">Нэвтрэх</a>
+                    <a href="{{ url_for('auth.register') }}">Бүртгүүлэх</a>
+                {% endif %}
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        {% for message in get_flashed_messages() %}
+            <div class="notice" role="status">{{ message }}</div>
+        {% endfor %}
+
+        {% if error %}
+            <div class="error" role="alert">{{ error }}</div>
+        {% endif %}
+
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>StudyRoom · Сургалтын өрөө захиалгын систем</footer>
+</body>
+</html>

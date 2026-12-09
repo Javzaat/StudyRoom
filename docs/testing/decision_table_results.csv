@@ -1,0 +1,9 @@
+test_id,rule,scenario,expected_http,result
+WEB-003,Baseline,No previous booking,303,PASS
+WEB-004,D4,Overlapping pending,409,PASS
+WEB-009,D3,Cancelled slot reused,303,PASS
+DT-001,D2,Adjacent time,303,PASS
+DT-002,D1,Different room,303,PASS
+DT-003,D1,Different date,303,PASS
+DT-004,D4,Overlapping approved,409,PASS
+DT-005,D3,Overlapping rejected,303,PASS

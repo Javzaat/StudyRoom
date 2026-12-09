@@ -1,0 +1,212 @@
+﻿test_id,level,test_node,result,duration_s,requirement_ids,evidence_path
+UT-001,unit,tests.unit.test_booking_policy::test_individual_duration[UT-001],PASS,0.001,FR-07,evidence/final_acceptance/regression.xml
+UT-002,unit,tests.unit.test_booking_policy::test_individual_duration[UT-002],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+UT-003,unit,tests.unit.test_booking_policy::test_individual_duration[UT-003],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+UT-004,unit,tests.unit.test_booking_policy::test_individual_duration[UT-004],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+UT-005,unit,tests.unit.test_booking_policy::test_individual_duration[UT-005],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+UT-006,unit,tests.unit.test_booking_policy::test_individual_duration[UT-006],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+UT-007,unit,tests.unit.test_booking_policy::test_group_duration[UT-007],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+UT-008,unit,tests.unit.test_booking_policy::test_group_duration[UT-008],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+UT-009,unit,tests.unit.test_booking_policy::test_group_duration[UT-009],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+UT-010,unit,tests.unit.test_booking_policy::test_group_duration[UT-010],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+UT-011,unit,tests.unit.test_booking_policy::test_group_duration[UT-011],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+UT-012,unit,tests.unit.test_booking_policy::test_group_duration[UT-012],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+UT-035,unit,tests.unit.test_booking_request::test_booking_request[UT-035],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+UT-036,unit,tests.unit.test_booking_request::test_booking_request[UT-036],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+UT-037,unit,tests.unit.test_booking_request::test_booking_request[UT-037],PASS,0.000,FR-07; FR-08,evidence/final_acceptance/regression.xml
+UT-038,unit,tests.unit.test_booking_request::test_booking_request[UT-038],PASS,0.000,FR-07; FR-08,evidence/final_acceptance/regression.xml
+UT-039,unit,tests.unit.test_booking_request::test_booking_request[UT-039],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+UT-040,unit,tests.unit.test_booking_request::test_booking_request[UT-040],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+UT-041,unit,tests.unit.test_booking_request::test_booking_request[UT-041],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+UT-042,unit,tests.unit.test_booking_request::test_booking_request[UT-042],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+UT-043,unit,tests.unit.test_booking_request::test_booking_request[UT-043],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+UT-044,unit,tests.unit.test_booking_request::test_booking_request[UT-044],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+UT-045,unit,tests.unit.test_booking_request::test_booking_request[UT-045],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+UT-046,unit,tests.unit.test_booking_request::test_booking_request[UT-046],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+UT-047,unit,tests.unit.test_booking_request::test_booking_request[UT-047],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+UT-048,unit,tests.unit.test_booking_request::test_booking_request[UT-048],PASS,0.000,FR-08,evidence/final_acceptance/regression.xml
+UT-049,unit,tests.unit.test_booking_request::test_booking_request[UT-049],PASS,0.000,FR-08,evidence/final_acceptance/regression.xml
+UT-050,unit,tests.unit.test_booking_request::test_booking_request[UT-050],PASS,0.000,FR-08,evidence/final_acceptance/regression.xml
+UT-051,unit,tests.unit.test_booking_request::test_booking_request[UT-051],PASS,0.000,FR-08,evidence/final_acceptance/regression.xml
+UT-052,unit,tests.unit.test_booking_request::test_booking_request[UT-052],PASS,0.000,FR-08,evidence/final_acceptance/regression.xml
+UT-053,unit,tests.unit.test_booking_request::test_booking_request[UT-053],PASS,0.000,FR-08,evidence/final_acceptance/regression.xml
+UT-054,unit,tests.unit.test_booking_request::test_booking_request[UT-054],PASS,0.000,FR-08,evidence/final_acceptance/regression.xml
+UT-055,unit,tests.unit.test_booking_request::test_booking_request[UT-055],PASS,0.000,FR-08,evidence/final_acceptance/regression.xml
+UT-056,unit,tests.unit.test_booking_request::test_booking_request[UT-056],PASS,0.000,FR-08,evidence/final_acceptance/regression.xml
+UT-057,unit,tests.unit.test_booking_request::test_booking_request[UT-057],PASS,0.000,FR-08,evidence/final_acceptance/regression.xml
+MS-001,unit,tests.unit.test_booking_service_mock::test_MS_001_successful_booking,PASS,0.004,FR-06,evidence/final_acceptance/regression.xml
+MS-002,unit,tests.unit.test_booking_service_mock::test_MS_002_conflict_prevents_insert,PASS,0.004,FR-09,evidence/final_acceptance/regression.xml
+MS-003,unit,tests.unit.test_booking_service_mock::test_MS_003_invalid_request_prevents_insert,PASS,0.004,FR-08,evidence/final_acceptance/regression.xml
+UT-058,unit,tests.unit.test_booking_state::test_booking_state_transition[UT-058],PASS,0.000,FR-14,evidence/final_acceptance/regression.xml
+UT-059,unit,tests.unit.test_booking_state::test_booking_state_transition[UT-059],PASS,0.000,FR-14,evidence/final_acceptance/regression.xml
+UT-060,unit,tests.unit.test_booking_state::test_booking_state_transition[UT-060],PASS,0.000,FR-11,evidence/final_acceptance/regression.xml
+UT-061,unit,tests.unit.test_booking_state::test_booking_state_transition[UT-061],PASS,0.000,FR-15,evidence/final_acceptance/regression.xml
+UT-062,unit,tests.unit.test_booking_state::test_booking_state_transition[UT-062],PASS,0.000,FR-14,evidence/final_acceptance/regression.xml
+UT-063,unit,tests.unit.test_booking_state::test_booking_state_transition[UT-063],PASS,0.000,FR-14,evidence/final_acceptance/regression.xml
+UT-064,unit,tests.unit.test_booking_state::test_booking_state_transition[UT-064],PASS,0.000,FR-11,evidence/final_acceptance/regression.xml
+UT-065,unit,tests.unit.test_booking_state::test_booking_state_transition[UT-065],PASS,0.000,FR-15,evidence/final_acceptance/regression.xml
+UT-066,unit,tests.unit.test_booking_state::test_booking_state_transition[UT-066],PASS,0.000,FR-14,evidence/final_acceptance/regression.xml
+UT-067,unit,tests.unit.test_booking_state::test_booking_state_transition[UT-067],PASS,0.000,FR-14,evidence/final_acceptance/regression.xml
+UT-068,unit,tests.unit.test_booking_state::test_booking_state_transition[UT-068],PASS,0.000,FR-11,evidence/final_acceptance/regression.xml
+UT-069,unit,tests.unit.test_booking_state::test_booking_state_transition[UT-069],PASS,0.000,FR-15,evidence/final_acceptance/regression.xml
+UT-070,unit,tests.unit.test_booking_state::test_booking_state_transition[UT-070],PASS,0.000,FR-14,evidence/final_acceptance/regression.xml
+UT-071,unit,tests.unit.test_booking_state::test_booking_state_transition[UT-071],PASS,0.000,FR-14,evidence/final_acceptance/regression.xml
+UT-072,unit,tests.unit.test_booking_state::test_booking_state_transition[UT-072],PASS,0.000,FR-11,evidence/final_acceptance/regression.xml
+UT-073,unit,tests.unit.test_booking_state::test_booking_state_transition[UT-073],PASS,0.000,FR-15,evidence/final_acceptance/regression.xml
+UT-074,unit,tests.unit.test_booking_state::test_booking_state_transition[UT-074],PASS,0.000,FR-14,evidence/final_acceptance/regression.xml
+UT-075,unit,tests.unit.test_booking_state::test_booking_state_transition[UT-075],PASS,0.000,FR-14,evidence/final_acceptance/regression.xml
+UT-076,unit,tests.unit.test_booking_state::test_booking_state_transition[UT-076],PASS,0.000,FR-11,evidence/final_acceptance/regression.xml
+UT-077,unit,tests.unit.test_booking_state::test_booking_state_transition[UT-077],PASS,0.000,FR-15,evidence/final_acceptance/regression.xml
+UT-078,unit,tests.unit.test_booking_state::test_booking_state_transition[UT-078],PASS,0.000,NFR-06,evidence/final_acceptance/regression.xml
+UT-079,unit,tests.unit.test_booking_state::test_booking_state_transition[UT-079],PASS,0.000,NFR-06,evidence/final_acceptance/regression.xml
+UT-013,unit,tests.unit.test_booking_validation::test_invalid_duration_type[UT-013],PASS,0.000,FR-07; NFR-06,evidence/final_acceptance/regression.xml
+UT-014,unit,tests.unit.test_booking_validation::test_invalid_duration_type[UT-014],PASS,0.000,FR-07; NFR-06,evidence/final_acceptance/regression.xml
+UT-015,unit,tests.unit.test_booking_validation::test_invalid_duration_type[UT-015],PASS,0.000,FR-07; NFR-06,evidence/final_acceptance/regression.xml
+UT-016,unit,tests.unit.test_booking_validation::test_invalid_duration_type[UT-016],PASS,0.000,FR-07; NFR-06,evidence/final_acceptance/regression.xml
+UT-017,unit,tests.unit.test_booking_validation::test_invalid_duration_type[UT-017],PASS,0.000,FR-07; NFR-06,evidence/final_acceptance/regression.xml
+UT-018,unit,tests.unit.test_booking_validation::test_invalid_duration_type[UT-018],PASS,0.000,FR-07; NFR-06,evidence/final_acceptance/regression.xml
+UT-019,unit,tests.unit.test_booking_validation::test_invalid_duration_type[UT-019],PASS,0.000,FR-07; NFR-06,evidence/final_acceptance/regression.xml
+UT-020,unit,tests.unit.test_booking_validation::test_invalid_duration_type[UT-020],PASS,0.000,FR-07; NFR-06,evidence/final_acceptance/regression.xml
+UT-021,unit,tests.unit.test_booking_validation::test_booking_overlap[UT-021],PASS,0.000,FR-09,evidence/final_acceptance/regression.xml
+UT-022,unit,tests.unit.test_booking_validation::test_booking_overlap[UT-022],PASS,0.000,FR-09,evidence/final_acceptance/regression.xml
+UT-023,unit,tests.unit.test_booking_validation::test_booking_overlap[UT-023],PASS,0.000,FR-09,evidence/final_acceptance/regression.xml
+UT-024,unit,tests.unit.test_booking_validation::test_booking_overlap[UT-024],PASS,0.000,FR-09,evidence/final_acceptance/regression.xml
+UT-025,unit,tests.unit.test_booking_validation::test_booking_overlap[UT-025],PASS,0.000,FR-09,evidence/final_acceptance/regression.xml
+UT-026,unit,tests.unit.test_booking_validation::test_booking_overlap[UT-026],PASS,0.000,FR-09,evidence/final_acceptance/regression.xml
+UT-027,unit,tests.unit.test_booking_validation::test_booking_overlap[UT-027],PASS,0.000,FR-09,evidence/final_acceptance/regression.xml
+UT-028,unit,tests.unit.test_booking_validation::test_booking_overlap[UT-028],PASS,0.000,FR-09,evidence/final_acceptance/regression.xml
+UT-029,unit,tests.unit.test_booking_validation::test_booking_overlap[UT-029],PASS,0.000,FR-09,evidence/final_acceptance/regression.xml
+UT-030,unit,tests.unit.test_booking_validation::test_invalid_time_interval[UT-030],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+UT-031,unit,tests.unit.test_booking_validation::test_invalid_time_interval[UT-031],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+UT-032,unit,tests.unit.test_booking_validation::test_invalid_time_interval[UT-032],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+UT-033,unit,tests.unit.test_booking_validation::test_invalid_time_interval[UT-033],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+UT-034,unit,tests.unit.test_booking_validation::test_invalid_time_interval[UT-034],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+INH-001,unit,tests.unit.test_inheritance::test_inherited_validation[INH-001],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+INH-002,unit,tests.unit.test_inheritance::test_inherited_validation[INH-002],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+INH-003,unit,tests.unit.test_inheritance::test_polymorphic_duration[INH-003],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+INH-004,unit,tests.unit.test_inheritance::test_polymorphic_duration[INH-004],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+INH-005,unit,tests.unit.test_inheritance::test_policy_used_by_booking_request[INH-005],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+INH-006,unit,tests.unit.test_inheritance::test_policy_used_by_booking_request[INH-006],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+WB-001,unit,tests.unit.test_whitebox_time::test_time_parser_whitebox[WB-001],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+WB-002,unit,tests.unit.test_whitebox_time::test_time_parser_whitebox[WB-002],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+WB-003,unit,tests.unit.test_whitebox_time::test_time_parser_whitebox[WB-003],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+WB-004,unit,tests.unit.test_whitebox_time::test_time_parser_whitebox[WB-004],PASS,0.000,FR-07,evidence/final_acceptance/regression.xml
+AD-001,component,tests.component.test_admin::test_AD_001_admin_dashboard,PASS,0.026,FR-13,evidence/final_acceptance/regression.xml
+AD-002,component,tests.component.test_admin::test_AD_002_create_room,PASS,0.014,FR-12,evidence/final_acceptance/regression.xml
+AD-003,component,tests.component.test_admin::test_AD_003_duplicate_room,PASS,0.016,FR-12,evidence/final_acceptance/regression.xml
+AD-004,component,tests.component.test_admin::test_AD_004_invalid_capacity,PASS,0.016,FR-12,evidence/final_acceptance/regression.xml
+AD-005,component,tests.component.test_admin::test_AD_005_rename_room_with_booking,PASS,0.022,FR-13,evidence/final_acceptance/regression.xml
+AD-006,component,tests.component.test_admin::test_AD_006_active_booking_blocks_capacity_change,PASS,0.015,FR-13,evidence/final_acceptance/regression.xml
+AD-007,component,tests.component.test_admin::test_AD_007_active_booking_blocks_deactivation,PASS,0.014,FR-13,evidence/final_acceptance/regression.xml
+AD-008,component,tests.component.test_admin::test_AD_008_update_free_room,PASS,0.014,FR-13,evidence/final_acceptance/regression.xml
+AD-009,component,tests.component.test_admin::test_admin_booking_decision[AD-009],PASS,0.013,FR-14,evidence/final_acceptance/regression.xml
+AD-010,component,tests.component.test_admin::test_admin_booking_decision[AD-010],PASS,0.013,FR-14,evidence/final_acceptance/regression.xml
+AD-011,component,tests.component.test_admin::test_AD_011_completion_time,PASS,0.017,FR-15,evidence/final_acceptance/regression.xml
+AD-012,component,tests.component.test_admin::test_AD_012_student_permission,PASS,0.016,FR-12; NFR-05,evidence/final_acceptance/regression.xml
+AD-013,component,tests.component.test_admin::test_AD_013_csrf_protection,PASS,0.011,NFR-06,evidence/final_acceptance/regression.xml
+AD-014,component,tests.component.test_admin::test_AD_014_unknown_booking,PASS,0.013,FR-14,evidence/final_acceptance/regression.xml
+AU-001,component,tests.component.test_auth::test_AU_001_registration_and_password_hash,PASS,0.110,FR-01; NFR-04,evidence/final_acceptance/regression.xml
+AU-002,component,tests.component.test_auth::test_AU_002_duplicate_username,PASS,0.109,FR-01,evidence/final_acceptance/regression.xml
+AU-003,component,tests.component.test_auth::test_invalid_registration[AU-003],PASS,0.010,FR-01; NFR-06,evidence/final_acceptance/regression.xml
+AU-004,component,tests.component.test_auth::test_invalid_registration[AU-004],PASS,0.010,FR-01; NFR-06,evidence/final_acceptance/regression.xml
+AU-005,component,tests.component.test_auth::test_invalid_registration[AU-005],PASS,0.010,FR-01; NFR-06,evidence/final_acceptance/regression.xml
+AU-006,component,tests.component.test_auth::test_invalid_registration[AU-006],PASS,0.011,FR-01; NFR-06,evidence/final_acceptance/regression.xml
+AU-007,component,tests.component.test_auth::test_AU_007_valid_login,PASS,0.114,FR-02; NFR-04,evidence/final_acceptance/regression.xml
+AU-008,component,tests.component.test_auth::test_invalid_login[AU-008],PASS,0.107,FR-02; NFR-04,evidence/final_acceptance/regression.xml
+AU-009,component,tests.component.test_auth::test_invalid_login[AU-009],PASS,0.110,FR-02; NFR-04,evidence/final_acceptance/regression.xml
+AU-010,component,tests.component.test_auth::test_AU_010_logout,PASS,0.115,FR-03,evidence/final_acceptance/regression.xml
+AU-011,component,tests.component.test_auth::test_AU_011_anonymous_access,PASS,0.005,NFR-05,evidence/final_acceptance/regression.xml
+AU-012,component,tests.component.test_auth::test_AU_012_student_admin_access,PASS,0.126,NFR-05,evidence/final_acceptance/regression.xml
+AU-013,component,tests.component.test_auth::test_AU_013_admin_access,PASS,0.115,NFR-05,evidence/final_acceptance/regression.xml
+AU-014,component,tests.component.test_auth::test_csrf_rejection[AU-014],PASS,0.009,NFR-06,evidence/final_acceptance/regression.xml
+AU-015,component,tests.component.test_auth::test_csrf_rejection[AU-015],PASS,0.009,NFR-06,evidence/final_acceptance/regression.xml
+AU-016,component,tests.component.test_auth::test_AU_016_logout_requires_post,PASS,0.112,FR-03,evidence/final_acceptance/regression.xml
+AU-017,component,tests.component.test_auth::test_AU_017_create_admin_cli,PASS,0.104,NFR-05,evidence/final_acceptance/regression.xml
+AU-018,component,tests.component.test_auth::test_password_length_boundaries[AU-018],PASS,0.010,FR-01; NFR-06,evidence/final_acceptance/regression.xml
+AU-019,component,tests.component.test_auth::test_password_length_boundaries[AU-019],PASS,0.104,FR-01,evidence/final_acceptance/regression.xml
+AU-020,component,tests.component.test_auth::test_password_length_boundaries[AU-020],PASS,0.116,FR-01,evidence/final_acceptance/regression.xml
+AU-021,component,tests.component.test_auth::test_password_length_boundaries[AU-021],PASS,0.010,FR-01; NFR-06,evidence/final_acceptance/regression.xml
+SV-001,component,tests.component.test_booking_service::test_SV_001_create_booking,PASS,0.003,FR-06,evidence/final_acceptance/regression.xml
+SV-002,component,tests.component.test_booking_service::test_invalid_booking[SV-002],PASS,0.003,FR-08,evidence/final_acceptance/regression.xml
+SV-003,component,tests.component.test_booking_service::test_invalid_booking[SV-003],PASS,0.003,FR-07,evidence/final_acceptance/regression.xml
+SV-004,component,tests.component.test_booking_service::test_invalid_booking[SV-004],PASS,0.003,FR-07,evidence/final_acceptance/regression.xml
+SV-005,component,tests.component.test_booking_service::test_invalid_booking[SV-005],PASS,0.003,FR-04,evidence/final_acceptance/regression.xml
+SV-006,component,tests.component.test_booking_service::test_invalid_booking[SV-006],PASS,0.003,FR-04,evidence/final_acceptance/regression.xml
+SV-007,component,tests.component.test_booking_service::test_SV_007_booking_conflict,PASS,0.003,FR-09,evidence/final_acceptance/regression.xml
+SV-008,component,tests.component.test_booking_service::test_SV_008_adjacent_booking,PASS,0.003,FR-09,evidence/final_acceptance/regression.xml
+SV-009,component,tests.component.test_booking_service::test_SV_009_cancel_other_users_booking,PASS,0.003,FR-11; NFR-05,evidence/final_acceptance/regression.xml
+SV-010,component,tests.component.test_booking_service::test_SV_010_student_cannot_approve,PASS,0.003,FR-14; NFR-05,evidence/final_acceptance/regression.xml
+SV-011,component,tests.component.test_booking_service::test_SV_011_approve_and_cancel,PASS,0.003,FR-11; FR-14,evidence/final_acceptance/regression.xml
+SV-012,component,tests.component.test_booking_service::test_SV_012_late_cancellation,PASS,0.003,FR-11,evidence/final_acceptance/regression.xml
+SV-013,component,tests.component.test_booking_service::test_SV_013_completion_time,PASS,0.003,FR-15,evidence/final_acceptance/regression.xml
+SV-014,component,tests.component.test_booking_service::test_SV_014_rejected_booking_releases_slot,PASS,0.003,FR-14,evidence/final_acceptance/regression.xml
+SV-015,component,tests.component.test_booking_service::test_SV_015_concurrent_booking,PASS,0.005,NFR-07,evidence/final_acceptance/regression.xml
+SV-016,component,tests.component.test_booking_service::test_SV_016_unknown_user,PASS,0.003,NFR-05,evidence/final_acceptance/regression.xml
+SV-017,component,tests.component.test_booking_service::test_SV_017_admin_booking_permission,PASS,0.002,NFR-05,evidence/final_acceptance/regression.xml
+SV-018,component,tests.component.test_booking_service::test_SV_018_late_rejection,PASS,0.003,FR-14,evidence/final_acceptance/regression.xml
+WEB-001,component,tests.component.test_booking_web::test_WEB_001_active_rooms,PASS,0.016,FR-04,evidence/final_acceptance/regression.xml
+WEB-002,component,tests.component.test_booking_web::test_WEB_002_availability_search,PASS,0.020,FR-04; FR-05,evidence/final_acceptance/regression.xml
+WEB-003,component,tests.component.test_booking_web::test_WEB_003_create_booking,PASS,0.018,FR-06; FR-10,evidence/final_acceptance/regression.xml
+WEB-004,component,tests.component.test_booking_web::test_WEB_004_conflicting_booking,PASS,0.016,FR-09,evidence/final_acceptance/regression.xml
+WEB-005,component,tests.component.test_booking_web::test_invalid_booking[WEB-005],PASS,0.015,NFR-06,evidence/final_acceptance/regression.xml
+WEB-006,component,tests.component.test_booking_web::test_invalid_booking[WEB-006],PASS,0.015,FR-08; NFR-06,evidence/final_acceptance/regression.xml
+WEB-007,component,tests.component.test_booking_web::test_invalid_booking[WEB-007],PASS,0.014,NFR-06,evidence/final_acceptance/regression.xml
+WEB-008,component,tests.component.test_booking_web::test_invalid_booking[WEB-008],PASS,0.013,NFR-06,evidence/final_acceptance/regression.xml
+WEB-009,component,tests.component.test_booking_web::test_WEB_009_cancel_booking,PASS,0.016,FR-09; FR-11,evidence/final_acceptance/regression.xml
+WEB-010,component,tests.component.test_booking_web::test_WEB_010_private_booking_history,PASS,0.017,FR-10; NFR-05,evidence/final_acceptance/regression.xml
+WEB-011,component,tests.component.test_booking_web::test_WEB_011_cancel_other_booking,PASS,0.015,FR-11; NFR-05,evidence/final_acceptance/regression.xml
+WEB-012,component,tests.component.test_booking_web::test_WEB_012_csrf_protection,PASS,0.011,NFR-06,evidence/final_acceptance/regression.xml
+WEB-013,component,tests.component.test_booking_web::test_WEB_013_anonymous_access,PASS,0.006,NFR-05,evidence/final_acceptance/regression.xml
+WEB-014,component,tests.component.test_booking_web::test_WEB_014_admin_booking_restriction,PASS,0.014,NFR-05,evidence/final_acceptance/regression.xml
+WEB-015,component,tests.component.test_booking_web::test_WEB_015_search_capacity,PASS,0.015,FR-05,evidence/final_acceptance/regression.xml
+WEB-016,component,tests.component.test_booking_web::test_search_invalid_attendees[WEB-016],PASS,0.011,FR-05; NFR-06,evidence/final_acceptance/regression.xml
+WEB-017,component,tests.component.test_booking_web::test_search_invalid_attendees[WEB-017],PASS,0.011,FR-05; NFR-06,evidence/final_acceptance/regression.xml
+WEB-018,component,tests.component.test_booking_web::test_search_invalid_attendees[WEB-018],PASS,0.012,FR-05; NFR-06,evidence/final_acceptance/regression.xml
+WEB-019,component,tests.component.test_booking_web::test_WEB_019_hidden_booking,PASS,0.016,NFR-05,evidence/final_acceptance/regression.xml
+DT-001,component,tests.component.test_booking_web::test_DT_001_adjacent_booking,PASS,0.015,FR-09,evidence/final_acceptance/regression.xml
+DT-002,component,tests.component.test_booking_web::test_DT_002_different_room,PASS,0.014,FR-09,evidence/final_acceptance/regression.xml
+DT-003,component,tests.component.test_booking_web::test_DT_003_different_date,PASS,0.014,FR-09,evidence/final_acceptance/regression.xml
+DT-004,component,tests.component.test_booking_web::test_decision_table_booking_status[DT-004],PASS,0.017,FR-09,evidence/final_acceptance/regression.xml
+DT-005,component,tests.component.test_booking_web::test_decision_table_booking_status[DT-005],PASS,0.016,FR-09,evidence/final_acceptance/regression.xml
+CON-001,component,tests.component.test_booking_web::test_CON_001_concurrent_http_booking,PASS,0.020,FR-09; NFR-07,evidence/final_acceptance/regression.xml
+DB-001,component,tests.component.test_database::test_DB_001_schema_and_integrity,PASS,0.003,NFR-07,evidence/final_acceptance/regression.xml
+DB-002,component,tests.component.test_database::test_DB_002_persistence,PASS,0.003,FR-06; NFR-07,evidence/final_acceptance/regression.xml
+DB-003,component,tests.component.test_database::test_database_constraints[DB-003],PASS,0.002,FR-01; NFR-07,evidence/final_acceptance/regression.xml
+DB-004,component,tests.component.test_database::test_database_constraints[DB-004],PASS,0.002,FR-12; NFR-07,evidence/final_acceptance/regression.xml
+DB-005,component,tests.component.test_database::test_database_constraints[DB-005],PASS,0.002,NFR-07,evidence/final_acceptance/regression.xml
+DB-006,component,tests.component.test_database::test_database_constraints[DB-006],PASS,0.002,NFR-07,evidence/final_acceptance/regression.xml
+DB-007,component,tests.component.test_database::test_database_constraints[DB-007],PASS,0.002,NFR-07,evidence/final_acceptance/regression.xml
+DB-008,component,tests.component.test_database::test_database_constraints[DB-008],PASS,0.002,NFR-07,evidence/final_acceptance/regression.xml
+DB-009,component,tests.component.test_database::test_database_constraints[DB-009],PASS,0.002,NFR-07,evidence/final_acceptance/regression.xml
+DB-010,component,tests.component.test_database::test_overlap_by_status[DB-010],PASS,0.002,FR-09; NFR-07,evidence/final_acceptance/regression.xml
+DB-011,component,tests.component.test_database::test_overlap_by_status[DB-011],PASS,0.002,FR-09; NFR-07,evidence/final_acceptance/regression.xml
+DB-012,component,tests.component.test_database::test_overlap_by_status[DB-012],PASS,0.003,FR-09; NFR-07,evidence/final_acceptance/regression.xml
+DB-013,component,tests.component.test_database::test_overlap_by_status[DB-013],PASS,0.002,FR-09; NFR-07,evidence/final_acceptance/regression.xml
+DB-014,component,tests.component.test_database::test_overlap_by_status[DB-014],PASS,0.003,FR-09; NFR-07,evidence/final_acceptance/regression.xml
+DB-015,component,tests.component.test_database::test_DB_015_adjacent_booking,PASS,0.002,FR-09; NFR-07,evidence/final_acceptance/regression.xml
+DB-016,component,tests.component.test_database::test_independent_booking[DB-016],PASS,0.003,FR-09; NFR-07,evidence/final_acceptance/regression.xml
+DB-017,component,tests.component.test_database::test_independent_booking[DB-017],PASS,0.002,FR-09; NFR-07,evidence/final_acceptance/regression.xml
+DB-018,component,tests.component.test_database::test_DB_018_update_conflict,PASS,0.003,FR-09; NFR-07,evidence/final_acceptance/regression.xml
+DB-019,component,tests.component.test_database::test_DB_019_transaction_rollback,PASS,0.002,NFR-07,evidence/final_acceptance/regression.xml
+HEALTH-001,component,tests.component.test_health::test_HEALTH_001_available,PASS,0.005,NFR-03,evidence/final_acceptance/regression.xml
+HEALTH-002,component,tests.component.test_health::test_HEALTH_002_missing_database,PASS,0.005,NFR-03,evidence/final_acceptance/regression.xml
+HEALTH-003,component,tests.component.test_health::test_HEALTH_003_incomplete_schema,PASS,0.004,NFR-03,evidence/final_acceptance/regression.xml
+SEC-001,component,tests.component.test_security::test_SEC_001_sql_injection,PASS,0.108,NFR-06,evidence/final_acceptance/regression.xml
+SEC-002,component,tests.component.test_security::test_SEC_002_html_escaping,PASS,0.108,NFR-06,evidence/final_acceptance/regression.xml
+SEC-003,component,tests.component.test_security::test_SEC_003_role_assignment,PASS,0.109,NFR-05,evidence/final_acceptance/regression.xml
+SEC-004,component,tests.component.test_security::test_SEC_004_cross_session_csrf,PASS,0.061,NFR-06,evidence/final_acceptance/regression.xml
+SEC-005,component,tests.component.test_security::test_SEC_005_security_headers,PASS,0.058,NFR-04,evidence/final_acceptance/regression.xml
+SEC-006,component,tests.component.test_security::test_SEC_006_secure_cookie,PASS,0.009,NFR-04,evidence/final_acceptance/regression.xml
+SEC-007,component,tests.component.test_security::test_SEC_007_request_size,PASS,0.010,NFR-06,evidence/final_acceptance/regression.xml
+SYS-01,system,tests.system.test_studyroom_system::test_SYS_01_registration_login_booking[chromium],PASS,1.736,FR-01; FR-02; FR-06; FR-08; FR-10,evidence/final_acceptance/regression.xml
+SYS-02,system,tests.system.test_studyroom_system::test_SYS_02_conflicting_booking[chromium],PASS,1.359,FR-09,evidence/final_acceptance/regression.xml
+SYS-03,system,tests.system.test_studyroom_system::test_SYS_03_approve_and_complete[chromium],PASS,1.356,FR-14; FR-15,evidence/final_acceptance/regression.xml
+SYS-04,system,tests.system.test_studyroom_system::test_SYS_04_cancel_booking[chromium],PASS,1.072,FR-11,evidence/final_acceptance/regression.xml
+SYS-05,system,tests.system.test_studyroom_system::test_SYS_05_reject_and_reuse_slot[chromium],PASS,1.530,FR-09; FR-14,evidence/final_acceptance/regression.xml
+SYS-06,system,tests.system.test_studyroom_system::test_SYS_06_invalid_duration[chromium],PASS,0.928,FR-07,evidence/final_acceptance/regression.xml
+SYS-07,system,tests.system.test_studyroom_system::test_SYS_07_invalid_login[chromium],PASS,0.767,FR-02,evidence/final_acceptance/regression.xml
+SYS-08,system,tests.system.test_studyroom_system::test_SYS_08_access_control[chromium],PASS,0.860,NFR-05,evidence/final_acceptance/regression.xml
+SYS-09,system,tests.system.test_studyroom_system::test_SYS_09_room_management[chromium],PASS,1.201,FR-04; FR-12; FR-13,evidence/final_acceptance/regression.xml
+SYS-10,system,tests.system.test_studyroom_system::test_SYS_10_logout[chromium],PASS,0.846,FR-03,evidence/final_acceptance/regression.xml
+UI-01,system,tests.system.test_studyroom_system::test_UI_registration_to_booking[chromium-UI-01],PASS,1.192,NFR-08,evidence/final_acceptance/regression.xml
+UI-02,system,tests.system.test_studyroom_system::test_UI_registration_to_booking[chromium-UI-02],PASS,1.176,NFR-08,evidence/final_acceptance/regression.xml

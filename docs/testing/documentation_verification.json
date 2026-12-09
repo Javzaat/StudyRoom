@@ -1,0 +1,29 @@
+{
+  "total_cases": 211,
+  "unique_ids": 211,
+  "matched_xml": 211,
+  "source_files": 15,
+  "missing_expected_checks": 0,
+  "levels": {
+    "unit": 92,
+    "component": 107,
+    "system": 12
+  },
+  "coverage": {
+    "covered_lines": 512,
+    "num_statements": 555,
+    "percent_covered": 89.58630527817404,
+    "percent_covered_display": "90",
+    "missing_lines": 43,
+    "excluded_lines": 0,
+    "percent_statements_covered": 92.25225225225225,
+    "percent_statements_covered_display": "92",
+    "num_branches": 146,
+    "num_partial_branches": 20,
+    "covered_branches": 116,
+    "missing_branches": 30,
+    "percent_branches_covered": 79.45205479452055,
+    "percent_branches_covered_display": "79"
+  },
+  "basis": "saved final acceptance XML and JSON; no new test execution"
+}

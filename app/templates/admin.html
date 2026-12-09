@@ -1,0 +1,187 @@
+{% extends "base.html" %}
+{% block title %}Удирдлага — StudyRoom{% endblock %}
+
+{% block content %}
+<div class="page-heading">
+    <div>
+        <h1>Системийн удирдлага</h1>
+        <p class="muted">Өрөө болон захиалгын мэдээлэл.</p>
+    </div>
+</div>
+
+<div class="room-grid admin-stats">
+    <section class="panel">
+        <p class="muted">Нийт өрөө</p>
+        <strong>{{ rooms|length }}</strong>
+    </section>
+    <section class="panel">
+        <p class="muted">Идэвхтэй өрөө</p>
+        <strong>{{ active_count }}</strong>
+    </section>
+    <section class="panel">
+        <p class="muted">Шийдвэрлэх захиалга</p>
+        <strong>{{ pending_count }}</strong>
+    </section>
+</div>
+
+<section class="panel admin-section">
+    <h2>Захиалгын удирдлага</h2>
+
+    {% if bookings %}
+    <div class="table-scroll">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>Дугаар</th>
+                    <th>Оюутан</th>
+                    <th>Өрөө</th>
+                    <th>Огноо, цаг</th>
+                    <th>Хүний тоо</th>
+                    <th>Төлөв</th>
+                    <th>Үйлдэл</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for b in bookings %}
+                <tr id="admin-booking-{{ b.id }}">
+                    <td>#{{ b.id }}</td>
+                    <td>
+                        {{ b.display_name }}
+                        <small class="muted">
+                            ({{ b.username }})
+                        </small>
+                    </td>
+                    <td>{{ b.room_name }}</td>
+                    <td>
+                        {{ b.booking_date }}
+                        <small>
+                            {{ b.start_text }}–{{ b.end_text }}
+                        </small>
+                    </td>
+                    <td>{{ b.attendees }}</td>
+                    <td>
+                        <span class="status {{ b.status }}">
+                            {{ b.status_name }}
+                        </span>
+                    </td>
+                    <td>
+                        <div class="action-row">
+                        {% if b.can_decide %}
+                            {% for action, label in [
+                                ('approve', 'Батлах'),
+                                ('reject', 'Татгалзах')
+                            ] %}
+                            <form method="post"
+                                  action="{{ url_for(
+                                    'management.change_booking_status',
+                                    booking_id=b.id,
+                                    action=action
+                                  ) }}">
+                                <input type="hidden" name="csrf_token"
+                                       value="{{ csrf_token() }}">
+                                <button class="secondary
+                                    {{ 'cancel-button' if action == 'reject' else '' }}"
+                                    type="submit">{{ label }}</button>
+                            </form>
+                            {% endfor %}
+                        {% elif b.can_complete %}
+                            <form method="post"
+                                  action="{{ url_for(
+                                    'management.change_booking_status',
+                                    booking_id=b.id,
+                                    action='complete'
+                                  ) }}">
+                                <input type="hidden" name="csrf_token"
+                                       value="{{ csrf_token() }}">
+                                <button class="secondary" type="submit">
+                                    Дуусгах
+                                </button>
+                            </form>
+                        {% else %}
+                            —
+                        {% endif %}
+                        </div>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    {% else %}
+        <p class="muted">Захиалгын жагсаалт хоосон байна.</p>
+    {% endif %}
+</section>
+
+<section class="panel admin-section">
+    <h2>Өрөө нэмэх</h2>
+
+    <form class="search-grid room-add" method="post"
+          action="{{ url_for('management.create_room') }}">
+        <input type="hidden" name="csrf_token"
+               value="{{ csrf_token() }}">
+
+        <div>
+            <label for="new-name">Өрөөний нэр</label>
+            <input id="new-name" name="name"
+                   maxlength="80" required>
+        </div>
+
+        <div>
+            <label for="new-capacity">Багтаамж</label>
+            <input id="new-capacity" name="capacity"
+                   type="number" min="1" required>
+        </div>
+
+        <button type="submit">Өрөө нэмэх</button>
+    </form>
+</section>
+
+<h2>Өрөөний удирдлага</h2>
+
+<div class="room-grid">
+    {% for room in rooms %}
+    <section class="panel room-card"
+             id="admin-room-{{ room.id }}">
+        <div class="room-heading">
+            <h2>{{ room.name }}</h2>
+            <span class="status
+                {{ 'available' if room.is_active else 'cancelled' }}">
+                {{ 'Идэвхтэй' if room.is_active else 'Идэвхгүй' }}
+            </span>
+        </div>
+
+        <form method="post"
+              action="{{ url_for(
+                'management.update_room', room_id=room.id
+              ) }}">
+            <input type="hidden" name="csrf_token"
+                   value="{{ csrf_token() }}">
+
+            <label for="room-name-{{ room.id }}">Өрөөний нэр</label>
+            <input id="room-name-{{ room.id }}"
+                   name="name" value="{{ room.name }}"
+                   maxlength="80" required>
+
+            <label for="capacity-{{ room.id }}">Багтаамж</label>
+            <input id="capacity-{{ room.id }}"
+                   name="capacity" value="{{ room.capacity }}"
+                   type="number" min="1" required>
+
+            <label for="active-{{ room.id }}">Төлөв</label>
+            <select id="active-{{ room.id }}" name="is_active">
+                <option value="1"
+                    {% if room.is_active %}selected{% endif %}>
+                    Идэвхтэй
+                </option>
+                <option value="0"
+                    {% if not room.is_active %}selected{% endif %}>
+                    Идэвхгүй
+                </option>
+            </select>
+
+            <button type="submit">Хадгалах</button>
+        </form>
+    </section>
+    {% endfor %}
+</div>
+{% endblock %}

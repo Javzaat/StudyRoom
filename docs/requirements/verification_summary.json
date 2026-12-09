@@ -1,0 +1,38 @@
+{
+  "requirements": 23,
+  "requirements_with_verified_evidence": 23,
+  "pytest_tests": 211,
+  "unique_ids": 211,
+  "tests_linked": 211,
+  "levels": {
+    "unit": 92,
+    "component": 107,
+    "system": 12
+  },
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "coverage": {
+    "covered_lines": 512,
+    "num_statements": 555,
+    "percent_covered": 89.58630527817404,
+    "percent_covered_display": "90",
+    "missing_lines": 43,
+    "excluded_lines": 0,
+    "percent_statements_covered": 92.25225225225225,
+    "percent_statements_covered_display": "92",
+    "num_branches": 146,
+    "num_partial_branches": 20,
+    "covered_branches": 116,
+    "missing_branches": 30,
+    "percent_branches_covered": 79.45205479452055,
+    "percent_branches_covered_display": "79"
+  },
+  "external_scenarios": {
+    "PERF-01": "5765 хүсэлт; 5665 унших; унших P95 13 ms; 0 алдаа; оргил 50 хэрэглэгч",
+    "REL-01": "88593 хүсэлт; 88493 унших; унших P95 16 ms; 0 алдаа; оргил 50 хэрэглэгч",
+    "REL-02": "1800/1800 HTTP 200; 100%; процессын өөрчлөлт 0; 30 минут",
+    "REC-01": "3/3; гар аргаар сэргээсэн; 36 HTTP 503; integrity ба мөрийн тоо хадгалагдсан"
+  },
+  "source_zip_sha256": "516538d2eb812ee8e02cbd86b2586dcc0d51d3ef1d02807b4186735b4857b959"
+}
